@@ -33,6 +33,15 @@ hours = 24                   # look-back window
 include_satire = 3           # short "Top satire" list at the bottom (0 = hide)
 folder = "rankings"          # daily copies saved as rankings/YYYY-MM-DD.md and .json
 
+[quick_hits]
+enabled = true
+count = 20
+features = 3
+per_category_max = 3
+candidates = 90
+use_ai = true
+thread_name = "QUICK HITS - {date}"
+
 [grouping]
 similarity = 0.30                 # higher = stricter grouping, lower = bigger groups
 duplicate_title_similarity = 0.90 # same-outlet headline match that counts as a duplicate

@@ -18,6 +18,8 @@ class State:
         self.forbid = False        # answer 403 to thread creation
         self.ai_mode = "ok"        # ok | fail | empty | 429once | garbage
         self.ai_calls = 0
+        self.qh_reply = None       # JSON the fake AI returns for the Quick Hits prompt (None = summary JSON)
+        self.qh_prompts = []
         self.errors = []           # validation problems found in requests
 
     def check(self, cond, msg):
@@ -48,6 +50,9 @@ def make_handler(st: State):
         def _validate_msg(self, m):
             if "content" in m:
                 st.check(len(m["content"]) <= 2000, f"content too long {len(m['content'])}")
+            st.check(len(m.get("embeds", [])) <= 10, "more than 10 embeds")
+            st.check(sum(len(e.get("title", "")) + len(e.get("description", "")) + len(e.get("footer", {}).get("text", ""))
+                         for e in m.get("embeds", [])) <= 6000, "embeds in one message > 6000")
             for e in m.get("embeds", []):
                 st.check(len(e.get("title", "")) <= 256, "embed title > 256")
                 st.check(len(e.get("description", "")) <= 4096, "embed description > 4096")
@@ -126,8 +131,13 @@ def make_handler(st: State):
             return self._send({"message": "Unknown"}, 404)
 
         def _ai(self):
-            self._body()
+            body = self._body()
             st.ai_calls += 1
+            prompt = (body.get("messages") or [{}])[0].get("content", "")
+            if "QUICK HITS" in prompt and st.qh_reply is not None:
+                st.qh_prompts.append(prompt)
+                return self._send({"choices": [{"message": {"content": json.dumps(st.qh_reply(prompt) if callable(st.qh_reply) else st.qh_reply)}}],
+                                   "usage": {"total_tokens": 1234}})
             if st.ai_mode == "fail":
                 return self._send({"error": "boom"}, 500)
             if st.ai_mode == "429once" and st.ai_calls == 1:

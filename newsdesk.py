@@ -10,6 +10,8 @@ bias tags, and per-group summaries.
   python newsdesk.py              run forever (polls every poll_minutes)
   python newsdesk.py --dry-run    no Discord; writes preview.md and rankings/<date>.md
   python newsdesk.py --ranking    post today's Top Stories ranking right now
+  python newsdesk.py --showprep   pre-show run: threads + Top 10 + Feature picks + Quick Hits
+  python newsdesk.py --collect    gather new articles only (no Discord, no AI) - cheap, run often
 
 Requires Python 3.11+ and:  pip install feedparser requests
 """
@@ -100,6 +102,15 @@ def load_config(path: Path) -> dict:
     rk.setdefault("hours", 24)
     rk.setdefault("include_satire", 3)          # extra "Top satire" list, 0 to hide
     rk.setdefault("folder", "rankings")
+    qh = cfg.setdefault("quick_hits", {})
+    qh.setdefault("enabled", True)
+    qh.setdefault("count", 20)               # quick-hit candidates in the post (you pick ~14)
+    qh.setdefault("features", 3)             # longer-look feature picks (title / thumbnail hooks)
+    qh.setdefault("per_category_max", 3)     # keep the rundown mixed
+    qh.setdefault("candidates", 90)          # how many stories the picker looks at
+    qh.setdefault("use_ai", True)            # uses the same AI key as summaries; falls back to keywords
+    qh.setdefault("ai_max_output_tokens", 6000)
+    qh.setdefault("thread_name", "QUICK HITS - {date}")
     gr = cfg.setdefault("grouping", {})
     gr.setdefault("similarity", 0.30)
     gr.setdefault("duplicate_title_similarity", 0.90)
@@ -203,6 +214,8 @@ def clean_source_name(title: str) -> str:
 
 
 PAYWALL: set[str] = set()   # outlets marked [PAYWALL] in feeds.opml
+ODD_SOURCES: set[str] = set()    # outlets marked [ODD] - weird/viral news, boosted for Quick Hits
+LOCAL_SOURCES: set[str] = set()  # outlets marked [LOCAL] - Nebraska news, boosted for Quick Hits
 
 
 def load_feeds(cfg: dict) -> list[Feed]:
@@ -219,6 +232,10 @@ def load_feeds(cfg: dict) -> list[Feed]:
             name = clean_source_name(raw)
             if "PAYWALL" in raw.upper():
                 PAYWALL.add(name)
+            if "[ODD]" in raw.upper():
+                ODD_SOURCES.add(name)
+            if "[LOCAL]" in raw.upper():
+                LOCAL_SOURCES.add(name)
             this_lean = lean
             if lean == "bluesky":
                 if not cfg["general"]["include_bluesky"]:
@@ -316,7 +333,8 @@ def prune(con, cfg):
     con.execute("DELETE FROM clusters WHERE updated<?", (cutoff,))
     day = datetime.fromtimestamp(cutoff).strftime("%Y-%m-%d")
     con.execute("DELETE FROM meta WHERE (k LIKE 'ranking_done_%' AND substr(k, 14, 10) < ?)"
-                " OR (k LIKE 'ranking_thread_%' AND substr(k, 16, 10) < ?)", (day, day))
+                " OR (k LIKE 'ranking_thread_%' AND substr(k, 16, 10) < ?)"
+                " OR (k LIKE 'quickhits_thread_%' AND substr(k, 18, 10) < ?)", (day, day, day))
     con.commit()
     if old:
         log.info("Pruned %d story groups older than %d days", len(old), cfg["general"]["keep_days"])
@@ -343,6 +361,11 @@ def fetch_feed(feed: Feed) -> tuple[Feed, list[dict]]:
                 ts = calendar.timegm(e[key])
                 break
         desc = strip_html(e.get("summary", "") or (e.get("content") or [{}])[0].get("value", ""))
+        m = re.match(r"https?://(?:www\.)?fark\.com/comments/(\d+)", link)
+        if m:   # Fark items point at the comment page; /go/<id> forwards to the real article
+            link = f"https://www.fark.com/go/{m.group(1)}"
+            title = re.sub(r"\s*\[[^\]]{1,20}\]\s*$", "", title)
+            desc = ""
         items.append({"url": link, "guid": e.get("id") or link, "title": title,
                       "description": desc[:1500], "published": ts})
     return feed, items
@@ -596,8 +619,10 @@ def summarize(cfg, arts: list[sqlite3.Row], pool: str) -> dict:
     return extractive_summary(arts)
 
 
-def _llm(cfg, prompt: str) -> str:
-    s = cfg["summary"]
+def _llm(cfg, prompt: str, max_tokens: int | None = None) -> str:
+    s = dict(cfg["summary"])
+    if max_tokens:
+        s["max_output_tokens"] = max_tokens
     if s["backend"] == "ollama":
         r = requests.post(f"{s['ollama_url'].rstrip('/')}/api/chat", timeout=s["timeout_seconds"], json={
             "model": s["model"], "stream": False, "format": "json",
@@ -1051,7 +1076,9 @@ def rank_stories(con, cfg, now=None) -> list[dict]:
         left = {a["source"] for a in arts if a["lean"] == "left"}
         right = {a["source"] for a in arts if a["lean"] == "right"}
         center = {a["source"] for a in arts if a["lean"] == "center"}
-        recent = {a["source"] for a in arts if a["seen"] > now - 6 * 3600}
+        # momentum uses the article's own publish time (capped at when we first saw it), so
+        # checking feeds every 2-3 hours instead of every 30 minutes doesn't change the score
+        recent = {a["source"] for a in arts if min(a["published"] or a["seen"], a["seen"]) > now - 6 * 3600}
         both = bool(left and right)
         score = 3 * len(srcs) + (4 if both else 0) + (1 if both and center else 0) + 1.5 * len(recent) + 0.5 * min(len(arts), 10)
         summ = json.loads(c["summary_json"]) if c["summary_json"] else {}
@@ -1126,11 +1153,22 @@ def ranking_report(con, cfg, dry_run=False, label=None) -> str:
             lines.append(f"- [{title}]({link(r)}) ({', '.join(r['sources'])})")
             md.append(f"- {r['headline']} ({', '.join(r['sources'])}) {r['url']}")
 
+    prep = show_prep(con, cfg, ranked, news) if cfg["quick_hits"]["enabled"] else {"features": [], "quick_hits": []}
+    ai_save(con)   # count the Quick Hits AI tokens toward today's budget
+    con.commit()
+    if prep["features"]:
+        md += ["", "## Feature picks (longer looks / title hooks)"]
+        md += [f"- **{f['hook']}** - {f['headline']} {f['url']}" for f in prep["features"]]
+    if prep["quick_hits"]:
+        md += ["", "## Quick hits"]
+        md += [f"{i}. [{q['category']}] {q['headline']} ({', '.join(q['sources'][:3])}) {q['url']}"
+               + (f"  \n   > {q['hook']}" if q.get("hook") else "") for i, q in enumerate(prep["quick_hits"], 1)]
+
     folder = HERE / rk["folder"]
     folder.mkdir(parents=True, exist_ok=True)
     (folder / f"{day}.md").write_text("\n".join(md), encoding="utf-8")
     (folder / f"{day}.json").write_text(json.dumps({"day": day, "generated": today.isoformat(),
-                                                    "news": news, "satire": sat}, indent=2), encoding="utf-8")
+                                                    "news": news, "satire": sat, **prep}, indent=2), encoding="utf-8")
     con.execute("INSERT OR REPLACE INTO meta VALUES('last_ranking_ids', ?)",
                 (json.dumps({"day": day, "pos": {r["id"]: i for i, r in enumerate(news, 1)}}),))
     con.commit()
@@ -1179,7 +1217,228 @@ def ranking_report(con, cfg, dry_run=False, label=None) -> str:
         log.info("Ranking posted to Discord")
     except RuntimeError as e:
         log.error("Ranking post failed: %s", e)
+    try:
+        post_show_prep(dc, con, cfg, prep, today, label, link)
+    except RuntimeError as e:
+        log.error("Quick Hits post failed: %s", e)
     return "\n".join(md)
+
+
+# -------------------------------------------------------- show prep ---------
+QH_CATEGORIES = ["Politics fails & gaffes", "Culture war", "Weird crime", "Tech & AI",
+                 "Money & economy", "Nebraska & local", "Sports meets politics"]
+QH_KEYWORDS = {
+    "Politics fails & gaffes": "gaffe flub blunder awkward mocked roasted ratioed meltdown backlash apologizes apology "
+                               "walks back hot mic confused slammed blasted clip viral heckled booed embarrassing",
+    "Culture war": "woke dei trans pronoun pronouns drag gender church school board activist activists boycott hollywood "
+                   "celebrity influencer tiktok protest protesters campus students professor",
+    "Weird crime": "arrested arrest police man woman charged stole stolen steals theft dui florida accused bizarre "
+                   "naked drunk cops deputies busted fraud scam ring",
+    "Tech & AI": "ai chatbot robot robots tesla musk openai google apple meta app crypto bitcoin drone drones "
+                 "hack hacked hackers algorithm",
+    "Money & economy": "price prices inflation tariff tariffs tax taxes billion million bank stocks wage wages costs "
+                       "grocery groceries gas rent mortgage salary",
+    "Nebraska & local": "nebraska nebraskan lincoln omaha pillen huskers husker unicameral fischer ricketts kearney "
+                        "grand island bellevue lancaster",
+    "Sports meets politics": "nfl nba mlb nhl ncaa football coach team stadium olympics espn athlete athletes "
+                             "anthem super bowl",
+}
+QH_SKIP = re.compile(r"\b(killed|dead|dies|died|death|deaths|murder|murdered|shooting|shot dead|stabbing|"
+                     r"obituary|funeral|massacre|suicide|overdose)\b", re.I)
+QUICKHIT_PROMPT = """You are the segment producer for a snarky, sarcastic, right-leaning news/politics livestream.
+The show has 3 FEATURE stories (15-20 minutes each; they become the episode title and thumbnail) and a list of QUICK HITS
+(60-90 seconds each: read the headline, react, move on).
+
+PART 1 - FEATURES. From the TOP STORIES list, pick the {nf} with the best hook for a title/thumbnail: big, clickable,
+something to argue about. For each, write a punchy hook of 3-7 words (title style, no hashtags).
+
+PART 2 - QUICK HITS. From the CANDIDATES list, pick up to {nq} quick hits. Great quick hits are: weird, ironic, absurd,
+hypocritical or "you can't make this up" stories; politician gaffes; culture-war flare-ups; dumb crimes; viral moments;
+Nebraska / Lincoln / Omaha local stories; sports colliding with politics. A headline that is the whole joke is ideal.
+Skip: tragedies and deaths, dry procedural news, anything needing 10 minutes of context, satire, and the features.
+Use each category at most {cap} times. Categories (copy exactly): {cats}.
+For each pick write a one-line on-air hook, max 14 words, snarky.
+
+TOP STORIES:
+{top}
+
+CANDIDATES:
+{cands}
+
+Return only JSON:
+{{"features": [{{"i": 0, "hook": "..."}}], "quick_hits": [{{"i": 12, "category": "Weird crime", "hook": "..."}}]}}
+"""
+
+
+def _qh_category(text: str) -> str | None:
+    words = set(tokens(text)) | set(re.findall(r"[a-z]+", text.lower()))
+    best, hits = None, 0
+    for cat, kw in QH_KEYWORDS.items():
+        n = sum(1 for k in kw.split() if k in words)
+        if n > hits:
+            best, hits = cat, n
+    return best
+
+
+def show_prep(con, cfg, ranked: list[dict], news: list[dict]) -> dict:
+    """Pick the 3 feature stories and ~20 quick-hit candidates for tonight's show."""
+    q = cfg["quick_hits"]
+    now = time.time()
+    top = news[: max(q["features"], len(news))]
+    pool = []
+    for r in ranked:
+        if r["pool"] != "news" or QH_SKIP.search(r["headline"]):
+            continue
+        odd = any(s in ODD_SOURCES for s in r["sources"])
+        local = any(s in LOCAL_SOURCES for s in r["sources"])
+        cat = "Nebraska & local" if local else _qh_category(f"{r['headline']} {r['summary']}")
+        pre = 0.5 * min(r["score"], 20) + (6 if odd else 0) + (4 if local else 0) + (2 if cat else 0)
+        pool.append({**r, "odd": odd, "local": local, "category": cat, "pre": pre})
+    pool.sort(key=lambda r: -r["pre"])
+    cands = pool[: q["candidates"]]
+
+    feats, hits, engine = [], [], "keywords"
+    cap = cfg["summary"]["max_ai_tokens_per_day"]
+    ai_ok = now >= AI_BUDGET["paused_until"] and not (cap and AI_BUDGET["tokens"] >= cap)  # ignores the per-run summary cap
+    if q["use_ai"] and cfg["summary"]["backend"] in ("ollama", "openai") and ai_ok and cands:
+        prompt = QUICKHIT_PROMPT.format(
+            nf=q["features"], nq=q["count"], cap=q["per_category_max"], cats=", ".join(QH_CATEGORIES),
+            top="\n".join(f"{i}. {r['headline']} ({r['outlets']} outlets)" for i, r in enumerate(top)),
+            cands="\n".join(f"{i}. {r['headline']} [{', '.join(r['sources'][:2])}]" for i, r in enumerate(cands)))
+        try:
+            data = _parse_json(_llm(cfg, prompt, max_tokens=q["ai_max_output_tokens"]))
+            seen = set()
+            for f in data.get("features") or []:
+                i = f.get("i") if isinstance(f, dict) else None
+                if isinstance(i, int) and 0 <= i < len(top) and i not in seen and len(feats) < q["features"]:
+                    seen.add(i)
+                    feats.append({**top[i], "hook": str(f.get("hook") or "").strip()[:80]})
+            fids = {f["id"] for f in feats}
+            used = set()
+            for h in data.get("quick_hits") or []:
+                i = h.get("i") if isinstance(h, dict) else None
+                if not (isinstance(i, int) and 0 <= i < len(cands)) or i in used or cands[i]["id"] in fids:
+                    continue
+                cat = h.get("category") if h.get("category") in QH_CATEGORIES else (cands[i]["category"] or "Politics fails & gaffes")
+                used.add(i)
+                hits.append({**cands[i], "category": cat, "hook": str(h.get("hook") or "").strip()[:140]})
+            if feats or hits:
+                engine = cfg["summary"]["model"]
+        except AILimit as e:
+            if e.daily:
+                _ai_pause(e.retry or 3600, "AI daily limit reached")
+            log.info("AI busy for Quick Hits (%s); using keyword picks", e)
+        except Exception as e:  # noqa: BLE001
+            log.warning("AI Quick Hits failed, using keyword picks: %s", redact(str(e))[:300])
+
+    # fill / fallback with the keyword picker
+    if len(feats) < q["features"]:
+        have = {f["id"] for f in feats}
+        for r in top:
+            if len(feats) >= q["features"]:
+                break
+            if r["id"] not in have:
+                feats.append({**r, "hook": r["headline"][:80]})
+    fids = {f["id"] for f in feats}
+    per: dict[str, int] = {}
+    out = []
+    for h in hits:
+        if h["id"] in fids or per.get(h["category"], 0) >= q["per_category_max"]:
+            continue
+        per[h["category"]] = per.get(h["category"], 0) + 1
+        out.append(h)
+    have = {h["id"] for h in out}
+    for r in cands:
+        if len(out) >= q["count"]:
+            break
+        if r["id"] in fids or r["id"] in have or not r["category"]:
+            continue
+        if per.get(r["category"], 0) >= q["per_category_max"]:
+            continue
+        per[r["category"]] = per.get(r["category"], 0) + 1
+        out.append({**r, "hook": ""})
+        have.add(r["id"])
+    out = out[: q["count"]]
+
+    def slim(r):
+        return {k: r.get(k) for k in ("id", "headline", "url", "sources", "outlets", "topic", "category", "hook",
+                                      "thread_id", "score", "summary")}
+    log.info("Show prep (%s): %d features, %d quick hits from %d candidates", engine, len(feats), len(out), len(cands))
+    return {"features": [slim(f) for f in feats], "quick_hits": [slim(h) for h in out], "prep_engine": engine}
+
+
+def _md_safe(t: str) -> str:
+    return (t or "").replace("[", "(").replace("]", ")")
+
+
+def post_show_prep(dc, con, cfg, prep: dict, today, label, link):
+    """One 'QUICK HITS - <date>' forum thread per day; later runs post a refreshed list as a reply."""
+    if not (prep["features"] or prep["quick_hits"]):
+        return
+    feat_lines = [f"**{i}. {_md_safe(f['hook'])}**\n[{_md_safe(f['headline'])[:150]}]({link(f)}) - {f['outlets']} outlets"
+                  for i, f in enumerate(prep["features"], 1)]
+    qh_lines = [f"**{i}. [{_md_safe(h['headline'])[:120]}]({h['url']})**\n{h['category']} - {', '.join(h['sources'][:2])}"
+                + (f"\n> {h['hook'][:120]}" if h.get("hook") else "") for i, h in enumerate(prep["quick_hits"], 1)]
+
+    def pack(lines, limit):
+        out, n = [], 0
+        for ln in lines:
+            if n + len(ln) + 2 > limit:
+                break
+            out.append(ln)
+            n += len(ln) + 2
+        return "\n\n".join(out), len(out)
+
+    when = label or today.strftime("%I:%M %p")
+    embeds = []
+    if feat_lines:
+        d, _ = pack(feat_lines, 1500)
+        embeds.append({"title": "Feature picks - the 3 title / thumbnail hooks", "description": d, "color": 0xA06BFF})
+    rest = qh_lines
+    msgs = []
+    budget = 5600 - sum(len(e["title"]) + len(e["description"]) for e in embeds)
+    while rest:
+        d, n = pack(rest, min(4000, budget))
+        if not n:
+            break
+        start = len(qh_lines) - len(rest) + 1
+        embeds.append({"title": f"Quick hits {start}-{start + n - 1} of {len(qh_lines)}", "description": d,
+                       "color": 0x42FCC6})
+        rest = rest[n:]
+        msgs.append({"embeds": embeds, "allowed_mentions": {"parse": []}})
+        embeds, budget = [], 5600
+    if embeds:
+        msgs.append({"embeds": embeds, "allowed_mentions": {"parse": []}})
+    msgs[0]["embeds"][-1]["footer"] = {"text": f"Updated {when} - picked by {prep.get('prep_engine', 'keywords')}. "
+                                               "React or reply with the ones you want."}
+
+    forum = cfg["discord"]["news_forum_id"]
+    day = today.strftime("%Y-%m-%d")
+    key = f"quickhits_thread_{day}"
+    row = con.execute("SELECT v FROM meta WHERE k=?", (key,)).fetchone()
+    if row:
+        try:
+            dc.req("PATCH", f"/channels/{row[0]}", json={"archived": False})
+        except DiscordError as e:
+            if e.status != 404:
+                raise
+            con.execute("DELETE FROM meta WHERE k=?", (key,))
+            row = None
+    if row:
+        dc.req("POST", f"/channels/{row[0]}/messages",
+               json={"content": f"Refreshed list ({when}):", "allowed_mentions": {"parse": []}})
+        for m in msgs:
+            dc.req("POST", f"/channels/{row[0]}/messages", json=m)
+    else:
+        tags = dc.forum_tags(forum)
+        tag = [tags["Daily Ranking"]] if "Daily Ranking" in tags else []
+        name = cfg["quick_hits"]["thread_name"].replace("{date}", today.strftime("%a %b %d, %Y"))[:100]
+        th = dc.req("POST", f"/channels/{forum}/threads", json={"name": name, "applied_tags": tag, "message": msgs[0]})
+        con.execute("INSERT OR REPLACE INTO meta VALUES(?,?)", (key, th["id"]))
+        con.commit()
+        for m in msgs[1:]:
+            dc.req("POST", f"/channels/{th['id']}/messages", json=m)
+    log.info("Quick Hits posted to Discord (%d features, %d quick hits)", len(prep["features"]), len(prep["quick_hits"]))
 
 
 RANKING_TITLE = re.compile(r"^TOP \d+ STORIES - ")
@@ -1381,6 +1640,10 @@ def main():
     ap.add_argument("--once", action="store_true", help="run one cycle and exit")
     ap.add_argument("--dry-run", action="store_true", help="no Discord; write preview.md")
     ap.add_argument("--ranking", action="store_true", help="build and post today's ranking now, then exit")
+    ap.add_argument("--showprep", action="store_true",
+                    help="pre-show run: post threads, Top 10, Feature picks and Quick Hits now, then exit")
+    ap.add_argument("--collect", action="store_true",
+                    help="only gather new articles (no Discord posts, no AI), then exit")
     args = ap.parse_args()
     cfg_path = Path(args.config)
     if not cfg_path.exists():
@@ -1405,6 +1668,22 @@ def main():
         if cfg["discord"]["satire_forum_id"] != cfg["discord"]["news_forum_id"]:
             sat = dc.ensure_tags(cfg["discord"]["satire_forum_id"], ["Satire"])
             log.info("Satire forum tags ready: %s", ", ".join(sat))
+        return 0
+
+    if args.showprep:
+        args.ranking = True
+    if args.collect:
+        con = db_open(cfg)
+        feeds = load_feeds(cfg)
+        try:
+            ingest(con, cfg, feeds)
+            prune(con, cfg)
+        except Exception:  # noqa: BLE001
+            log.exception("Collect run failed")
+            return 1
+        finally:
+            con.close()
+        log.info("Collect run done (articles saved; they post at the next full or show-prep run)")
         return 0
 
     if not args.dry_run and (not cfg["discord"]["bot_token"] or "PASTE" in cfg["discord"]["bot_token"]):

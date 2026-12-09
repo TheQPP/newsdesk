@@ -40,6 +40,7 @@
   <outline type="rss" text="The Root" title="The Root" xmlUrl="https://www.theroot.com/rss"/>
   <outline type="rss" text="Truthout" title="Truthout" xmlUrl="https://truthout.org/feed/"/>
   <outline type="rss" text="AlterNet" title="AlterNet" xmlUrl="https://www.alternet.org/feeds/feed.rss"/>
+  <outline type="rss" text="The Daily Dot [ODD]" title="The Daily Dot [ODD]" xmlUrl="https://www.dailydot.com/feed/"/>
 </outline>
 <outline text="Center (AllSides-rated Center)" title="Center (AllSides-rated Center)">
   <outline type="rss" text="Bloomberg [PAYWALL]" title="Bloomberg [PAYWALL]" xmlUrl="https://feeds.bloomberg.com/politics/news.rss"/>
@@ -52,6 +53,14 @@
   <outline type="rss" text="Straight Arrow News" title="Straight Arrow News" xmlUrl="https://san.com/feed/"/>
   <outline type="rss" text="Financial Times [PAYWALL]" title="Financial Times [PAYWALL]" xmlUrl="https://www.ft.com/world/us?format=rss"/>
   <outline type="rss" text="Tangle" title="Tangle" xmlUrl="https://www.readtangle.com/rss/"/>
+</outline>
+<outline text="Center - Odd, viral and Nebraska local (Quick Hits sources)" title="Center - Odd, viral and Nebraska local (Quick Hits sources)">
+  <outline type="rss" text="Fark [ODD]" title="Fark [ODD]" xmlUrl="https://www.fark.com/fark.rss"/>
+  <outline type="rss" text="Mirror Weird News [ODD]" title="Mirror Weird News [ODD]" xmlUrl="https://www.mirror.co.uk/news/weird-news/?service=rss"/>
+  <outline type="rss" text="Nebraska Examiner [LOCAL]" title="Nebraska Examiner [LOCAL]" xmlUrl="https://nebraskaexaminer.com/feed/"/>
+  <outline type="rss" text="KETV Omaha [LOCAL]" title="KETV Omaha [LOCAL]" xmlUrl="https://www.ketv.com/local-news-rss"/>
+  <outline type="rss" text="10/11 NOW Lincoln [LOCAL]" title="10/11 NOW Lincoln [LOCAL]" xmlUrl="https://www.1011now.com/arc/outboundfeeds/rss/?outputType=xml"/>
+  <outline type="rss" text="KLKN Lincoln [LOCAL]" title="KLKN Lincoln [LOCAL]" xmlUrl="https://www.klkntv.com/feed/"/>
 </outline>
 <outline text="Right-Leaning News" title="Right-Leaning News">
   <outline type="rss" text="Fox News Politics" title="Fox News Politics" xmlUrl="https://moxie.foxnews.com/google-publisher/politics.xml"/>
@@ -92,6 +101,8 @@
   <outline type="rss" text="American Greatness" title="American Greatness" xmlUrl="https://amgreatness.com/feed/"/>
   <outline type="rss" text="Louder with Crowder" title="Louder with Crowder" xmlUrl="https://www.louderwithcrowder.com/feeds/feed.rss"/>
   <outline type="rss" text="Newsmax" title="Newsmax" xmlUrl="https://www.newsmax.com/rss/Politics/1/"/>
+  <outline type="rss" text="Twitchy [ODD]" title="Twitchy [ODD]" xmlUrl="https://twitchy.com/feed/"/>
+  <outline type="rss" text="NY Post [ODD]" title="NY Post [ODD]" xmlUrl="https://nypost.com/feed/"/>
 </outline>
 <outline text="Satire (label on air as SATIRE)" title="Satire (label on air as SATIRE)">
   <outline type="rss" text="The Onion [SATIRE]" title="The Onion [SATIRE]" xmlUrl="https://theonion.com/feed/"/>

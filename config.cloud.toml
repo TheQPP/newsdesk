@@ -14,7 +14,7 @@ log_file = ""                       # GitHub keeps the run logs
 timezone = "America/Chicago"
 max_article_age_hours = 12
 group_window_hours = 36
-hold_minutes = 0                    # runs are already 15-30 minutes apart
+hold_minutes = 0                    # no hold needed on GitHub
 min_sources_to_post = 2
 first_run_max_threads = 25
 first_run_max_satire = 8
@@ -22,11 +22,22 @@ keep_days = 7
 
 [ranking]
 enabled = true
-times = ["07:00", "17:00"]
+times = ["07:00", "19:30"]       # 7:30 PM = pre-show "showprep" run (show is 9 PM)
 top_n = 10
 hours = 24
 include_satire = 3
 folder = "state/rankings"
+
+[quick_hits]
+# Built with every ranking (the morning run and the pre-show "showprep" run) and posted as its own
+# "QUICK HITS - <date>" thread: the 3 Feature picks for the title/thumbnail plus ~20 quick-hit stories.
+enabled = true
+count = 20               # quick-hit candidates to list (the show uses about 14)
+features = 3             # longer-look feature picks
+per_category_max = 3     # at most 3 from any one category, so the rundown stays mixed
+candidates = 90          # stories the picker looks at
+use_ai = true            # one extra AI call per ranking (uses the same Groq key); keyword picks without it
+thread_name = "QUICK HITS - {date}"
 
 [grouping]
 similarity = 0.30
@@ -40,7 +51,7 @@ openai_base_url = "https://api.groq.com/openai/v1"
 model = "openai/gpt-oss-120b"
 json_mode = true
 min_sources = 2
-max_ai_per_cycle = 12            # AI summaries per run (runs are every 30 minutes)
+max_ai_per_cycle = 30            # AI summaries per full run (only 2 full runs a day now; collect runs use no AI)
 max_ai_tokens_per_day = 600000   # Groq Developer plan: about $0.36/day worst case (~$11/month).
                                  # On Groq's FREE plan use 170000 (its limit is 200,000/day).
 max_output_tokens = 2000         # caps each AI reply so one runaway answer can't run up the bill

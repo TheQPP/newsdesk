@@ -538,3 +538,128 @@ def test_invalid_header_token_message_hides_token(env, monkeypatch):
     with pytest.raises(nd.DiscordError) as e:
         dc.req("GET", "/users/@me")
     assert FAKE not in str(e.value)
+
+
+# ------------------------------------------------------------------ show prep / quick hits
+ODD = [("Florida man arrested for riding alligator into drive-thru", "https://fark.com/go/1", "", 30),
+       ("Senator's hot mic gaffe goes viral after awkward speech", "https://fark.com/go/2", "", 40),
+       ("Psychic takes action to find strip club in elementary school", "https://fark.com/go/3", "", 50),
+       ("Man killed in highway crash", "https://fark.com/go/4", "", 50)]
+LOCAL = [("Lincoln city council fights over pothole budget again", "https://local.example/1", "", 30)]
+
+
+def prep_day(env, cfg):
+    setup_tags(cfg)
+    two_sided(env)
+    env.feed("msnbc", [(FED, "https://msnbc.com/fed", FED_D, 20)])
+    env.feed("fark", ODD)
+    env.feed("local", LOCAL)
+    return run_cycle(env, cfg)
+
+
+def qh_threads(env):
+    return [t for t in env.st.threads.values() if t["name"].startswith("QUICK HITS")]
+
+
+def test_quick_hits_keyword_fallback(env):
+    cfg = env.config()
+    con, _ = prep_day(env, cfg)
+    nd.ranking_report(con, cfg, label="05:00 PM")
+    (th,) = qh_threads(env)
+    embeds = th["messages"][0]["embeds"]
+    assert embeds[0]["title"].startswith("Feature picks")
+    text = " ".join(e["description"] for m in th["messages"] for e in m["embeds"])
+    assert "alligator" in text and "pothole" in text
+    day = nd.local_now(cfg).strftime("%Y-%m-%d")
+    data = json.loads((env.tmp / "rankings" / f"{day}.json").read_text())
+    assert not any("highway crash" in q["headline"] for q in data["quick_hits"])   # tragedies are never quick hits
+    assert len(data["features"]) >= 1 and data["features"][0]["headline"] == data["news"][0]["headline"]
+    cats = [q["category"] for q in data["quick_hits"]]
+    assert "Nebraska & local" in cats and "Weird crime" in cats
+    assert all(cats.count(c) <= 3 for c in cats)
+    fids = {f["id"] for f in data["features"]}
+    assert not fids & {q["id"] for q in data["quick_hits"]}   # features are never repeated as quick hits
+    # second ranking the same day -> same thread, refreshed list as replies
+    nd.ranking_report(con, cfg, label="06:00 PM")
+    (th,) = qh_threads(env)
+    assert any("Refreshed list" in (m.get("content") or "") for m in th["messages"])
+
+
+def test_quick_hits_use_ai_picks_and_hooks(env):
+    def reply(prompt):
+        cands = prompt.split("CANDIDATES", 1)[-1]
+        idx = lambda word: next(int(l.split(".")[0]) for l in cands.splitlines() if word in l and l[:1].isdigit())
+        return {"features": [{"i": 0, "hook": "The Jury Said Nope"}],
+                "quick_hits": [{"i": idx("alligator"), "category": "Weird crime", "hook": "Gator gets the combo meal."},
+                               {"i": 999, "category": "Culture war", "hook": "bad index"},
+                               {"i": idx("pothole"), "category": "Not a category", "hook": "Potholes win again."}]}
+    env.st.qh_reply = reply
+    cfg = ai_cfg(env)
+    con, _ = prep_day(env, cfg)
+    nd.ranking_report(con, cfg, label="05:00 PM")
+    assert env.st.qh_prompts, "Quick Hits AI prompt was not sent"
+    day = nd.local_now(cfg).strftime("%Y-%m-%d")
+    data = json.loads((env.tmp / "rankings" / f"{day}.json").read_text())
+    assert data["features"][0]["hook"] == "The Jury Said Nope"
+    hooks = [q["hook"] for q in data["quick_hits"]]
+    assert "Gator gets the combo meal." in hooks and "bad index" not in hooks
+    assert all(q["category"] in nd.QH_CATEGORIES for q in data["quick_hits"])
+    assert data["prep_engine"] == "test-model"
+    (th,) = qh_threads(env)
+    assert "The Jury Said Nope" in th["messages"][0]["embeds"][0]["description"]
+
+
+def test_quick_hits_fit_discord_limits(env):
+    cfg = env.config()
+    setup_tags(cfg)
+    long = [(f"Bizarre viral story number {i} " + "about a very strange thing " * 8, f"https://fark.com/go/{100 + i}",
+             "", 30) for i in range(40)]
+    env.feed("fark", long)
+    two_sided(env)
+    con, _ = run_cycle(env, cfg)
+    nd.ranking_report(con, cfg, label="05:00 PM")
+    (th,) = qh_threads(env)
+    assert len(th["messages"]) >= 1          # mock server checks every message against Discord's limits
+
+
+def test_collect_mode_saves_articles_without_discord(env, monkeypatch):
+    env.config()
+    env.feed("fark", ODD)
+    before = len(env.st.calls)
+    monkeypatch.setattr("sys.argv", ["newsdesk.py", "--config", str(env.tmp / "config.toml"), "--collect"])
+    assert nd.main() == 0
+    assert len(env.st.calls) == before          # no Discord requests at all
+    con = sqlite3.connect(env.tmp / "nd.db")
+    assert con.execute("SELECT COUNT(*) FROM articles").fetchone()[0] == len(ODD)
+
+
+def test_showprep_cli_posts_ranking_and_quick_hits(env, monkeypatch):
+    cfg = env.config()
+    prep_day(env, cfg)
+    monkeypatch.setattr("sys.argv", ["newsdesk.py", "--config", str(env.tmp / "config.toml"), "--showprep"])
+    assert nd.main() == 0
+    assert [t for t in env.st.threads.values() if t["name"].startswith("TOP 10 STORIES")]
+    assert qh_threads(env)
+
+
+def test_fark_links_point_to_story_and_tags_dropped(env):
+    raw = ('<?xml version="1.0"?><rss version="2.0"><channel><title>f</title><item>'
+           '<title>Active shooter alert downgraded to gender reveal party [Murica]</title>'
+           '<link>https://www.fark.com/comments/14286700?utm_source=feed</link>'
+           '<description>&lt;a href="x"&gt;[link]&lt;/a&gt;</description></item></channel></rss>')
+    env.feed("fark", [], raw=raw)
+    cfg = env.config()
+    feed = [f for f in nd.load_feeds(cfg) if f.name == "Fark"][0]
+    _, items = nd.fetch_feed(feed)
+    assert items[0]["url"] == "https://www.fark.com/go/14286700"
+    assert items[0]["title"] == "Active shooter alert downgraded to gender reveal party"
+
+
+def test_momentum_uses_publish_time(env):
+    cfg = env.config()
+    setup_tags(cfg)
+    env.feed("cnn", [(FED, "https://cnn.com/fed", FED_D, 60 * 10)])          # published 10 hours ago
+    env.feed("dw", [(FED + " again", "https://dw.com/fed", FED_D, 60 * 10)])
+    con, _ = run_cycle(env, cfg)
+    r = [x for x in nd.rank_stories(con, cfg) if "Federal Reserve" in x["headline"]][0]
+    assert r["recent_outlets"] == 0             # first seen just now, but published 10h ago -> no momentum

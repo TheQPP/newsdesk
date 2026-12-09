@@ -11,7 +11,8 @@ import newsdesk  # noqa: E402
 from mockserver import start  # noqa: E402
 
 FEEDS = [("Left", [("CNN", "cnn"), ("MSNBC", "msnbc"), ("HuffPost", "huff")]),
-         ("Center (AllSides-rated Center)", [("The Hill", "hill"), ("Bloomberg [PAYWALL]", "bloomberg")]),
+         ("Center (AllSides-rated Center)", [("The Hill", "hill"), ("Bloomberg [PAYWALL]", "bloomberg"),
+                                             ("Fark [ODD]", "fark"), ("Lincoln Local [LOCAL]", "local")]),
          ("Right", [("Fox News Politics", "foxpol"), ("Fox News Latest", "foxlatest"),
                     ("Daily Wire", "dw"), ("RedState", "redstate"), ("PJ Media", "pjm"),
                     ("Not the Bee (news, NOT satire)", "ntb")]),

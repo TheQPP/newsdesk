@@ -2,16 +2,16 @@ name: NewsDesk
 
 on:
   schedule:
-    # Every 15 minutes (public repo = free). For a PRIVATE repo change to "*/30 * * * *"
-    # to stay under the 2,000 free minutes a month.
-      - cron: "17 * * * *"
+    # Backup "collect" run every 2 hours (gathers articles only - no Discord posts, no AI).
+    # The posting runs come from cron-job.org: "showprep" before the show, optional "cycle" in the morning.
+      - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
       mode:
         description: "What to run"
         type: choice
         default: cycle
-        options: [cycle, ranking, check, setup, test-post]
+        options: [collect, showprep, cycle, ranking, check, setup, test-post]
 
 permissions:
   contents: write   # needed to save the database to the "state" branch
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       NEWSDESK_CONFIG: config.cloud.toml
       NEWSDESK_BOT_TOKEN: ${{ secrets.NEWSDESK_BOT_TOKEN }}
@@ -56,7 +56,11 @@ jobs:
       - name: Run NewsDesk
         run: |
           MODE="${{ github.event.inputs.mode || 'cycle' }}"
+          if [ "${{ github.event_name }}" = "schedule" ]; then MODE=collect; fi
+          echo "Mode: $MODE"
           case "$MODE" in
+            collect)   python newsdesk.py --collect ;;
+            showprep)  python newsdesk.py --showprep ;;
             cycle)     python newsdesk.py --once ;;
             ranking)   python newsdesk.py --ranking ;;
             check)     python newsdesk.py --check ;;

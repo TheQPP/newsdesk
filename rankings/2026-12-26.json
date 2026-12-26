@@ -1,0 +1,730 @@
+{
+  "day": "2026-12-26",
+  "generated": "2026-12-26T12:06:27.315356-06:00",
+  "news": [
+    {
+      "id": 63321,
+      "pool": "news",
+      "score": 41.0,
+      "outlets": 10,
+      "left": 0,
+      "center": 2,
+      "right": 8,
+      "both": false,
+      "articles": 10,
+      "recent_outlets": 4,
+      "headline": "Russian missile strike hits Kyiv minutes after US\u2011brokered Christmas ceasefire ends",
+      "topic": "World",
+      "summary": "A Russian ballistic missile attack struck Kyiv shortly after a two\u2011day Christmas ceasefire, brokered by the United States, expired. Ukrainian officials said at least 11 people were injured and a residential building was damaged. Kyiv Mayor Vitali Klitschko reported the city was under attack and warned residents to seek shelter. The incident highlights ongoing hostilities despite diplomatic efforts to pause fighting.",
+      "thread_id": "1586384581068853281",
+      "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+      "sources": [
+        "American Greatness",
+        "Bloomberg",
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "OAN",
+        "The Daily Wire",
+        "The Hill",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 63906,
+      "pool": "news",
+      "score": 37.5,
+      "outlets": 7,
+      "left": 1,
+      "center": 2,
+      "right": 4,
+      "both": true,
+      "articles": 8,
+      "recent_outlets": 5,
+      "headline": "U.S. Navy warship USS Hershel \"Woody\" Williams spotted off Cuba on Dec. 24",
+      "topic": "World",
+      "summary": "A cruise ship passenger video captured the USS Hershel \"Woody\" Williams near Cuba on Christmas Eve. The sighting has prompted discussion in Congress and media about possible U.S. military action toward the island. Officials have not confirmed any imminent operation. The incident highlights ongoing tensions between the United States and Cuba.",
+      "thread_id": "1586384706373681214",
+      "url": "https://www.newsnationnow.com/politics/us-warship-spotted-near-cuba-wow-this-is-crazy/",
+      "sources": [
+        "Fox News",
+        "NY Post",
+        "NewsNation",
+        "OAN",
+        "The Hill",
+        "The Independent",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 63826,
+      "pool": "news",
+      "score": 34.0,
+      "outlets": 8,
+      "left": 0,
+      "center": 0,
+      "right": 8,
+      "both": false,
+      "articles": 8,
+      "recent_outlets": 4,
+      "headline": "Texas senator-elect's church alters Christmas hymn lyrics to remove references to Jesus as king and lord",
+      "topic": "Culture",
+      "summary": "Senator-elect James Talarico's Austin Presbyterian congregation changed the wording of several traditional Christmas carols during its Christmas Eve service, replacing references to Jesus as \"king,\" \"lord,\" and \"savior\" with more gender\u2011neutral language. The revisions were presented as part of the church's inclusive\u2011language policy. The changes have drawn attention on social media and from news outlets across the political spectrum. The story highlights tensions between religious tradition and modern inclusivity efforts.",
+      "thread_id": "1586188334642757714",
+      "url": "https://www.breitbart.com/faith/2026/12/25/james-talaricos-church-rewrites-christmas-hymns-removing-references-to-jesus-as-king-lord-and-savior/",
+      "sources": [
+        "Breitbart",
+        "Not the Bee",
+        "PJ Media",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The Post Millennial",
+        "Townhall",
+        "Twitchy"
+      ]
+    },
+    {
+      "id": 63705,
+      "pool": "news",
+      "score": 34.0,
+      "outlets": 7,
+      "left": 1,
+      "center": 1,
+      "right": 5,
+      "both": true,
+      "articles": 7,
+      "recent_outlets": 3,
+      "headline": "Iran threatens to destroy U.S. AI infrastructure if conflict resumes",
+      "topic": "World",
+      "summary": "Iran's Islamic Revolutionary Guard Corps spokesperson said the country would target U.S. artificial intelligence infrastructure in the Middle East if the United States resumes military action. The statement references potential U.S. strikes under President Trump. The threat raises concerns about cyber and data security in the region. It highlights escalating rhetoric between Tehran and Washington.",
+      "thread_id": "1586173235442225235",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill"
+      ]
+    },
+    {
+      "id": 62131,
+      "pool": "news",
+      "score": 30.0,
+      "outlets": 5,
+      "left": 1,
+      "center": 0,
+      "right": 4,
+      "both": true,
+      "articles": 11,
+      "recent_outlets": 4,
+      "headline": "HBO launches new Harry Potter series amid debate over J.K. Rowling's views",
+      "topic": "Culture",
+      "summary": "HBO premiered the first two episodes of its eight\u2011part adaptation of \"Harry Potter and the Philosopher's Stone\" on Christmas Day. The series features a new cast and creative team, with author J.K. Rowling credited for input on the adaptation. Coverage highlights both the show's production details and the ongoing controversy surrounding Rowling's gender\u2011identity statements. The launch is notable for its cultural impact and the media attention it has attracted.",
+      "thread_id": "1585660604838842430",
+      "url": "https://decider.com/2026/12/25/harry-potter-episode-1-recap/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "NewsBusters",
+        "PJ Media",
+        "The Daily Dot"
+      ]
+    },
+    {
+      "id": 64237,
+      "pool": "news",
+      "score": 30.0,
+      "outlets": 5,
+      "left": 1,
+      "center": 1,
+      "right": 3,
+      "both": true,
+      "articles": 5,
+      "recent_outlets": 5,
+      "headline": "U.N. Ambassador Mike Waltz says Cuban regime is losing footing amid U.S. pressure",
+      "topic": "Politics",
+      "summary": "U.N. Ambassador Mike Waltz stated that Cuba's government is increasingly isolated and unstable. He linked the situation to heightened U.S. diplomatic and military pressure, including the recent sighting of a U.S. Navy warship near Cuba. The remarks come as the Trump administration has discussed possible military options. The comments have sparked debate over U.S. policy toward Cuba.",
+      "thread_id": "1586429919125315638",
+      "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+      "sources": [
+        "Fox News",
+        "MS NOW",
+        "NY Post",
+        "The Hill",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 61380,
+      "pool": "news",
+      "score": 26.0,
+      "outlets": 6,
+      "left": 3,
+      "center": 1,
+      "right": 2,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 0,
+      "headline": "DOJ faces deadline to release unredacted Epstein files amid partisan clash",
+      "topic": "Politics",
+      "summary": "Attorney General Todd Blanche must comply with a Thursday deadline to turn over unredacted Epstein-related documents to Congress under the Epstein Files Transparency Act. The request, led by Rep. Robert Garcia, includes communications that may involve former President Trump. Democrats allege the Justice Department is withholding information, while the DOJ cites selective redactions. The dispute raises concerns about transparency and victims' rights.",
+      "thread_id": "1585660481576636477",
+      "url": "https://www.mediaite.com/politics/top-democrat-accuses-doj-of-cover-up-after-it-refuses-his-epstein-files-request/",
+      "sources": [
+        "Fox News",
+        "Mediaite",
+        "NBC News",
+        "NY Post",
+        "The Daily Beast",
+        "The Hill"
+      ]
+    },
+    {
+      "id": 63367,
+      "pool": "news",
+      "score": 26.0,
+      "outlets": 6,
+      "left": 3,
+      "center": 1,
+      "right": 2,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 0,
+      "headline": "Finland says it shot down likely Russian cruise missile over its airspace",
+      "topic": "Politics",
+      "summary": "Finland's air force intercepted an unmanned object in Finnish airspace on Dec. 23, which officials said was highly likely a Russian cruise missile carrying explosives. President Alexander Stubb described the incident as serious but not a direct military threat. The event highlights tensions between NATO members and Russia over airspace violations. Finnish authorities notified allies and the United States about the interception.",
+      "thread_id": "1586022884172636303",
+      "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+      "sources": [
+        "Breitbart",
+        "Fark",
+        "Raw Story",
+        "TIME",
+        "The Daily Beast",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 63763,
+      "pool": "news",
+      "score": 22.0,
+      "outlets": 5,
+      "left": 0,
+      "center": 0,
+      "right": 5,
+      "both": false,
+      "articles": 5,
+      "recent_outlets": 3,
+      "headline": "California Governor Gavin Newsur's Holiday Post Sparks Social Media Backlash",
+      "topic": "Politics",
+      "summary": "Governor Gavin Newsom posted a Christmas-themed message that referenced his recent legislation on artificial intelligence. The post drew criticism on social media, with some users mocking him and calling for criticism. The controversy highlights the political sensitivity surrounding AI regulation and the governor's public communications.",
+      "thread_id": "1586173242484330529",
+      "url": "https://townhall.com/news/amy-curtis/2026/12/25/newsom-death-penalty-is-barbaric-n2688633",
+      "sources": [
+        "NY Post",
+        "PJ Media",
+        "Townhall",
+        "Twitchy",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 62484,
+      "pool": "news",
+      "score": 21.5,
+      "outlets": 4,
+      "left": 1,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 5,
+      "recent_outlets": 2,
+      "headline": "James Carville comments on Trump, Rubio and potential 2028 presidential bids",
+      "topic": "Politics",
+      "summary": "Democratic strategist James Carville has spoken about former President Donald Trump's declining influence, praised Senator Marco Rubio's political skill, and advised Senator Jon Ossoff on his possible 2028 run. His remarks appear across multiple media outlets as the 2028 election cycle gains attention. The comments highlight intra\u2011party dynamics and speculation about future presidential contenders. They are being reported by both left\u2011leaning and right\u2011leaning sources.",
+      "thread_id": "1585690393708732421",
+      "url": "https://nypost.com/2026/12/25/us-news/surging-jon-ossoff-weighs-2028-white-house-run-weeks-after-insisting-he-had-zero-interest-in-presidency/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "PJ Media",
+        "Raw Story"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 63715,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "BREAKING: Google office quarantined after someone was wished a \u2018Merry Christmas\u2019",
+      "topic": "Tech",
+      "summary": "MOUNTAIN VIEW, CA\u2014The Google Headquarters shut down Monday after a delivery man cheerfully wished a... The post BREAKING: Google office quarantined after someone was wished a \u2018Merry Christmas\u2019 appeared first on Genesius Times .",
+      "thread_id": "1586112886768533556",
+      "url": "https://genesiustimes.com/google-office-quarantined-after-employee-accidentally-wished-a-merry-christmas/",
+      "sources": [
+        "Genesius Times"
+      ]
+    },
+    {
+      "id": 63848,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Sydney to Hobart interrupted by drowning streaker",
+      "topic": "Politics",
+      "summary": "The man attempted to go across the race fully nude before being stopped by some waves. The annual Sydney to Hobart race has been disrupted by a streaking hooligan drowning.",
+      "thread_id": "1586173271525691533",
+      "url": "https://chaser.com.au/sport/sydney-to-hobart-interrupted-by-drowning-streaker/",
+      "sources": [
+        "The Chaser"
+      ]
+    },
+    {
+      "id": 63984,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Dad Says Names of Several Porn Stars While Trying to Remember Name of Celebrity He Likes",
+      "topic": "Culture",
+      "summary": "Get the full story The post Dad Says Names of Several Porn Stars While Trying to Remember Name of Celebrity He Likes appeared first on HARDTIMES . DAYTON, Ohio \u2014 Local father Jeffie Colson said a long string of pornographic actresses while trying to remember the name of a...",
+      "thread_id": "1586384972577513556",
+      "url": "https://thehardtimes.net/culture/dad-says-names-of-several-porn-stars-while-trying-to-remember-name-of-celebrity-he-likes/",
+      "sources": [
+        "The Hard Times"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 63321,
+      "headline": "Russian missile strike hits Kyiv minutes after US\u2011brokered Christmas ceasefire ends",
+      "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+      "sources": [
+        "American Greatness",
+        "Bloomberg",
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "OAN",
+        "The Daily Wire",
+        "The Hill",
+        "Washington Examiner"
+      ],
+      "outlets": 10,
+      "topic": "World",
+      "category": null,
+      "hook": "Missile hits Kyiv after ceasefire\u2014peace dead",
+      "thread_id": "1586384581068853281",
+      "score": 41.0,
+      "summary": "A Russian ballistic missile attack struck Kyiv shortly after a two\u2011day Christmas ceasefire, brokered by the United States, expired. Ukrainian officials said at least 11 people were injured and a residential building was damaged. Kyiv Mayor Vitali Klitschko reported the city was under attack and warned residents to seek shelter. The incident highlights ongoing hostilities despite diplomatic efforts to pause fighting."
+    },
+    {
+      "id": 63826,
+      "headline": "Texas senator-elect's church alters Christmas hymn lyrics to remove references to Jesus as king and lord",
+      "url": "https://www.breitbart.com/faith/2026/12/25/james-talaricos-church-rewrites-christmas-hymns-removing-references-to-jesus-as-king-lord-and-savior/",
+      "sources": [
+        "Breitbart",
+        "Not the Bee",
+        "PJ Media",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The Post Millennial",
+        "Townhall",
+        "Twitchy"
+      ],
+      "outlets": 8,
+      "topic": "Culture",
+      "category": null,
+      "hook": "Texas church erases Jesus from hymn",
+      "thread_id": "1586188334642757714",
+      "score": 34.0,
+      "summary": "Senator-elect James Talarico's Austin Presbyterian congregation changed the wording of several traditional Christmas carols during its Christmas Eve service, replacing references to Jesus as \"king,\" \"lord,\" and \"savior\" with more gender\u2011neutral language. The revisions were presented as part of the church's inclusive\u2011language policy. The changes have drawn attention on social media and from news outlets across the political spectrum. The story highlights tensions between religious tradition and modern inclusivity efforts."
+    },
+    {
+      "id": 62131,
+      "headline": "HBO launches new Harry Potter series amid debate over J.K. Rowling's views",
+      "url": "https://decider.com/2026/12/25/harry-potter-episode-1-recap/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "NewsBusters",
+        "PJ Media",
+        "The Daily Dot"
+      ],
+      "outlets": 5,
+      "topic": "Culture",
+      "category": null,
+      "hook": "Harry Potter returns, Rowling controversy reignites",
+      "thread_id": "1585660604838842430",
+      "score": 30.0,
+      "summary": "HBO premiered the first two episodes of its eight\u2011part adaptation of \"Harry Potter and the Philosopher's Stone\" on Christmas Day. The series features a new cast and creative team, with author J.K. Rowling credited for input on the adaptation. Coverage highlights both the show's production details and the ongoing controversy surrounding Rowling's gender\u2011identity statements. The launch is notable for its cultural impact and the media attention it has attracted."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 63906,
+      "headline": "U.S. Navy warship USS Hershel \"Woody\" Williams spotted off Cuba on Dec. 24",
+      "url": "https://www.newsnationnow.com/politics/us-warship-spotted-near-cuba-wow-this-is-crazy/",
+      "sources": [
+        "Fox News",
+        "NY Post",
+        "NewsNation",
+        "OAN",
+        "The Hill",
+        "The Independent",
+        "Washington Examiner"
+      ],
+      "outlets": 7,
+      "topic": "World",
+      "category": "Politics fails & gaffes",
+      "hook": "Warship cruises Cuba, Biden\u2019s \u2018Freedom\u2019 parade on a budget",
+      "thread_id": "1586384706373681214",
+      "score": 37.5,
+      "summary": "A cruise ship passenger video captured the USS Hershel \"Woody\" Williams near Cuba on Christmas Eve. The sighting has prompted discussion in Congress and media about possible U.S. military action toward the island. Officials have not confirmed any imminent operation. The incident highlights ongoing tensions between the United States and Cuba."
+    },
+    {
+      "id": 63763,
+      "headline": "California Governor Gavin Newsur's Holiday Post Sparks Social Media Backlash",
+      "url": "https://townhall.com/news/amy-curtis/2026/12/25/newsom-death-penalty-is-barbaric-n2688633",
+      "sources": [
+        "NY Post",
+        "PJ Media",
+        "Townhall",
+        "Twitchy",
+        "Washington Examiner"
+      ],
+      "outlets": 5,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Newsom\u2019s festive selfie sparks liberal outrage, as usual",
+      "thread_id": "1586173242484330529",
+      "score": 22.0,
+      "summary": "Governor Gavin Newsom posted a Christmas-themed message that referenced his recent legislation on artificial intelligence. The post drew criticism on social media, with some users mocking him and calling for criticism. The controversy highlights the political sensitivity surrounding AI regulation and the governor's public communications."
+    },
+    {
+      "id": 62456,
+      "headline": "Packers star Micah Parsons dresses as Grinch after commenting on Santa for kids",
+      "url": "https://www.mediaite.com/media/sports/micah-parsons-shows-up-to-stadium-dressed-as-the-grinch-after-saying-he-doesnt-let-his-kids-believe-in-santa/",
+      "sources": [
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "Not the Bee"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Parsons dons Grinch, pretends Santa\u2019s too \u2018woke\u2019",
+      "thread_id": "1585661411210563676",
+      "score": 19.5,
+      "summary": "Micah Parsons said he does not let his children believe in Santa, crediting his mother as the source of gifts. Two days later he arrived at the Packers' Christmas Day game against the Chicago Bears wearing a full Grinch costume. The incident went viral on social media, sparking discussion about parenting and holiday traditions. The moment was covered by both left\u2011leaning and right\u2011leaning outlets."
+    },
+    {
+      "id": 51815,
+      "headline": "Sportsbooks Release Promotional Bonuses for Upcoming NBA and NFL Games",
+      "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-seahawks-vs-rams-bet-up-1500-celebrate-christmas-day",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "Sportsbooks dangle cash, hoping you\u2019ll bet against the left",
+      "thread_id": "1583124035892551722",
+      "score": 17.0,
+      "summary": "Several right\u2011leaning media outlets reported that major online sportsbooks have launched bonus codes offering up to $1,500 in first\u2011bet coverage or $1,000 in match\u2011up credits for upcoming NBA matchups and Thursday Night Football. The promotions are tied to specific games such as the Spurs\u2011Cavaliers, Nuggets\u2011Trail Blazers, Celtics\u2011Wizards, and Chargers\u201149ers contests. These offers aim to attract new users by providing free picks and cash matches. The coverage highlights the growing integration of betting incentives with major sports events."
+    },
+    {
+      "id": 64237,
+      "headline": "U.N. Ambassador Mike Waltz says Cuban regime is losing footing amid U.S. pressure",
+      "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+      "sources": [
+        "Fox News",
+        "MS NOW",
+        "NY Post",
+        "The Hill",
+        "Washington Times"
+      ],
+      "outlets": 5,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "U.N. envoy warns Cuba, U.S. pressure finally \u2018working\u2019",
+      "thread_id": "1586429919125315638",
+      "score": 30.0,
+      "summary": "U.N. Ambassador Mike Waltz stated that Cuba's government is increasingly isolated and unstable. He linked the situation to heightened U.S. diplomatic and military pressure, including the recent sighting of a U.S. Navy warship near Cuba. The remarks come as the Trump administration has discussed possible military options. The comments have sparked debate over U.S. policy toward Cuba."
+    },
+    {
+      "id": 62750,
+      "headline": "Bills defeat Broncos 24-20 on Christmas Day in comeback victory",
+      "url": "https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed",
+      "sources": [
+        "ABC News",
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Bills upset Broncos, Christmas miracle for NFL\u2019s underdogs",
+      "thread_id": "1586384743266652333",
+      "score": 20.0,
+      "summary": "The Buffalo Bills rallied in the fourth quarter to beat the Denver Broncos 24-20 on Christmas Day. Quarterback Josh Allen threw a 46-yard touchdown to DJ Moore, securing the win. The victory improves the Bills' position in the AFC playoff race. The game featured a dramatic finish after Moore appeared injured earlier in the contest."
+    },
+    {
+      "id": 63459,
+      "headline": "Bears running back Kyle Monangai injured after late hit by Packers linebacker Zaire Franklin",
+      "url": "https://nypost.com/2026/12/25/sports/bears-kyle-monangai-gets-carted-off-after-bizarre-move-by-packers-zaire-franklin/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "Bears RB injured, blame the \u2018woke\u2019 linebacker",
+      "thread_id": "1586173227917508611",
+      "score": 15.5,
+      "summary": "During a Christmas Day game between the Chicago Bears and Green Bay Packers, Bears running back Kyle Monangi was carted off after a late hit by Packers linebacker Zaire Franklin. The injury occurred late in the fourth quarter and sparked immediate reactions from players and fans. The incident has raised concerns about player safety and on-field conduct. Both teams will address the matter in the aftermath of the game."
+    },
+    {
+      "id": 63705,
+      "headline": "Iran threatens to destroy U.S. AI infrastructure if conflict resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill"
+      ],
+      "outlets": 7,
+      "topic": "World",
+      "category": "Tech & AI",
+      "hook": "Iran threatens U.S. AI, says \u2018we\u2019ll reboot your servers\u2019",
+      "thread_id": "1586173235442225235",
+      "score": 34.0,
+      "summary": "Iran's Islamic Revolutionary Guard Corps spokesperson said the country would target U.S. artificial intelligence infrastructure in the Middle East if the United States resumes military action. The statement references potential U.S. strikes under President Trump. The threat raises concerns about cyber and data security in the region. It highlights escalating rhetoric between Tehran and Washington."
+    },
+    {
+      "id": 64025,
+      "headline": "Congress to Debate Credit Card Interest Rate Policy in 2025",
+      "url": "https://www.ms.now/opinion/congress-credit-card-interest-rate-cap",
+      "sources": [
+        "AlterNet",
+        "MS NOW",
+        "RealClearPolitics"
+      ],
+      "outlets": 3,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "Congress debates credit card rates, because inflation isn\u2019t scary enough",
+      "thread_id": "1586384963958218894",
+      "score": 17.5,
+      "summary": "Lawmakers will consider changes to credit card interest rates in the upcoming congressional session. The discussion involves both Democratic and Republican leaders, including Senator Elizabeth Warren and former President Donald Trump. Wall Street firms have expressed opposition to proposed reforms. The outcome could affect borrowing costs for consumers nationwide."
+    },
+    {
+      "id": 63964,
+      "headline": "Deported migrant sought in Texas fatal hit-and-run killing father of four",
+      "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Crime",
+      "category": "Nebraska & local",
+      "hook": "Deported migrant wanted for hit\u2011and\u2011run, Texas justice \u2018delayed\u2019",
+      "thread_id": "1586384958975639616",
+      "score": 7.0,
+      "summary": "A man who was deported from the United States in 2018 is now the subject of a felony warrant for failing to stop and render aid after a December 7 crash in Spring, Texas that killed Braeden Jacob, a father of four. Authorities say the suspect, David Vazquez Solis, fled the scene and is currently wanted. The case has drawn attention to immigration enforcement and road safety concerns. Law enforcement continues to search for the suspect while the victim's family mourns."
+    },
+    {
+      "id": 64129,
+      "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their \u2018No Soliciting\u2019 Sign and Finds a Clever Way to Hit Back",
+      "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
+      "sources": [
+        "The Daily Dot"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Homeowner fights salesmen, installs \u2018no\u2011solicit\u2019 cannon",
+      "thread_id": null,
+      "score": 5.0,
+      "summary": ""
+    },
+    {
+      "id": 62789,
+      "headline": "Man in Santa costume arrested for DUI after sleigh crash near Christmas",
+      "url": "https://www.fark.com/go/14303636",
+      "sources": [
+        "Fark"
+      ],
+      "outlets": 1,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Santa DUI, sleigh crashes into holiday morals",
+      "thread_id": "1586097741447168122",
+      "score": 3.5,
+      "summary": "A driver wearing a Santa suit was arrested on suspicion of driving under the influence after his sleigh crashed on a snowy road. The incident occurred days before Christmas. Police cited safety concerns and the driver faces standard DUI charges. The case highlights holiday traffic safety issues."
+    },
+    {
+      "id": 63683,
+      "headline": "LA podcast host busted in brazen $2.3M burglary spree targeting high-end stores",
+      "url": "https://nypost.com/2026/12/25/us-news/no-jumper-podcast-host-arrested-in-2m-la-burglary-spree/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Podcast host robs boutiques, claims \u2018just testing security\u2019",
+      "thread_id": null,
+      "score": 3.5,
+      "summary": ""
+    },
+    {
+      "id": 63750,
+      "headline": "Wrongly accused Brooklyn man and three family members die in crash after jail release",
+      "url": "https://nypost.com/2026/12/25/us-news/tragic-twist-for-wrongly-accused-nyc-man-killed-with-kin-in-crash-on-way-home-from-jail/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Crime",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1586188326157942889",
+      "score": 10.5,
+      "summary": "Jordy Lopez, 26, who had been mistakenly accused of rape, was released from a New York City jail and was being driven home by his parents and brother. The vehicle crashed, killing Lopez, his mother, father and brother. The incident highlights concerns about wrongful accusations and the tragic consequences for families. It is being reported by outlets across the political spectrum."
+    },
+    {
+      "id": 61635,
+      "headline": "Bronny James to face father LeBron in first NBA father\u2011son matchup on Christmas Day",
+      "url": "https://nypost.com/2026/12/25/sports/jj-redick-lebron-james-lakers-exit/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "",
+      "thread_id": "1585705256472412344",
+      "score": 12.5,
+      "summary": "Bronny James and LeBron James will play against each other for the first time in an NBA game on Christmas Day. The matchup follows Bronny's recent appearance at a Los Angeles party with influencer Aaliyah Smith. Both players have spoken about the game, with Bronny calling it \"just another game\" and LeBron dealing with age\u2011related health issues. The event draws attention as a rare father\u2011son contest in professional sports."
+    },
+    {
+      "id": 60976,
+      "headline": "Russia launches large drone and missile attack on Kyiv ahead of holiday ceasefire",
+      "url": "https://nypost.com/2026/12/25/world-news/two-killed-in-russian-attacks-on-ukraine-during-christmas-ceasefire-agreement-officials/",
+      "sources": [
+        "Fark",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Tech & AI",
+      "hook": "",
+      "thread_id": "1585358176474243245",
+      "score": 8.5,
+      "summary": "Russia carried out a massive drone and missile strike on Kyiv and other Ukrainian regions just before a holiday ceasefire arranged by the United States was set to begin. Ukrainian officials say the attack targeted energy and strategic infrastructure, while Russia claims it is responding to Ukrainian actions. The timing raises concerns about the durability of the ceasefire and the broader conflict. Both sides are trading accusations over compliance with the truce."
+    },
+    {
+      "id": 63842,
+      "headline": "Pink and ex\u2011husband Carey Hart reunite for Christmas after filing divorce",
+      "url": "https://pagesix.com/2026/12/25/celebrity-news/pink-posts-cryptic-message-from-the-universe-weeks-after-carey-hart-split/",
+      "sources": [
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "",
+      "thread_id": "1586384948527501445",
+      "score": 7.5,
+      "summary": "Singer Pink and former husband Carey Hart, who filed for divorce in early December after more than 20 years of marriage, appeared together with their children for a Christmas celebration. The reunion was shared on social media shortly after Pink posted a cryptic, spiritual message. The couple\u2019s brief public appearance has drawn attention to their personal lives and the timing of the divorce. It highlights how celebrity relationships are scrutinized in the media."
+    },
+    {
+      "id": 64233,
+      "headline": "Emma Watson celebrates major career milestone away from Hollywood",
+      "url": "https://pagesix.com/2026/12/26/celebrity-news/harry-potter-star-emma-watson-earns-masters-degree-from-oxford-university/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Culture war",
+      "hook": "",
+      "thread_id": null,
+      "score": 5.0,
+      "summary": ""
+    },
+    {
+      "id": 59914,
+      "headline": "Merriam\u2011Webster Announces \u201cAgency\u201d as 2026 Word of the Year",
+      "url": "https://www.fark.com/go/14303718",
+      "sources": [
+        "Fark"
+      ],
+      "outlets": 1,
+      "topic": "Culture",
+      "category": "Tech & AI",
+      "hook": "",
+      "thread_id": "1585298220148461659",
+      "score": 3.5,
+      "summary": "Merriam\u2011Webster selected the term \u201cagency\u201d as its Word of the Year for 2026, saying it reflects a widespread sense of cultural unease and a desire for individual empowerment. The announcement was made by lexicographer Peter Sokolowski and highlighted the word\u2019s relevance amid AI developments, scandals and other headline\u2011making events. The choice has drawn commentary from both right\u2011leaning outlets that emphasize cultural rebellion and left\u2011leaning voices that focus on systemic power dynamics. The story illustrates how a language\u2011focused decision can become a flashpoint for broader political narratives."
+    },
+    {
+      "id": 63123,
+      "headline": "Knicks extend Karl-Anthony Towns with four-year, $220\u202fmillion contract",
+      "url": "https://nypost.com/2026/12/25/sports/karl-anthony-towns-explains-motivation-behind-taking-knicks-discount/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1585826023155441685",
+      "score": 3.5,
+      "summary": "The New York Knicks have signed forward Karl-Anthony Towns to a four-year extension worth $220\u202fmillion. The deal keeps the All\u2011Star player with the team through the 2027\u201128 season. It represents a major financial commitment by the franchise as it seeks to build a competitive roster. The extension will affect the Knicks' salary\u2011cap planning and future roster moves."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,716 @@
+{
+  "day": "2026-12-25",
+  "generated": "2026-12-25T19:06:10.361644-06:00",
+  "news": [
+    {
+      "id": 63367,
+      "pool": "news",
+      "score": 44.5,
+      "outlets": 10,
+      "left": 4,
+      "center": 2,
+      "right": 4,
+      "both": true,
+      "articles": 10,
+      "recent_outlets": 3,
+      "headline": "Finland says it shot down likely Russian cruise missile over its airspace",
+      "topic": "Politics",
+      "summary": "Finland's air force intercepted an unmanned object in Finnish airspace on Dec. 23, which officials said was highly likely a Russian cruise missile carrying explosives. President Alexander Stubb described the incident as serious but not a direct military threat. The event highlights tensions between NATO members and Russia over airspace violations. Finnish authorities notified allies and the United States about the interception.",
+      "thread_id": "1586022884172636303",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "sources": [
+        "Bloomberg",
+        "Breitbart",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "TIME",
+        "The Daily Beast",
+        "The Gateway Pundit",
+        "The Hill",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 63529,
+      "pool": "news",
+      "score": 38.0,
+      "outlets": 9,
+      "left": 4,
+      "center": 2,
+      "right": 3,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 1,
+      "headline": "Trump posts Christmas message condemning criminals and 'sickos'",
+      "topic": "Politics",
+      "summary": "President Donald Trump used his Truth Social account on Christmas Day to wish a happy holiday before denouncing robbers, murderers, 'sickos' and 'barbarians.' The post tied his message to a focus on crime and referenced the Republican Party's recent midterm losses. The rhetoric sparked discussion about his tone and political strategy ahead of upcoming elections. It highlights the administration's emphasis on law\u2011and\u2011order themes.",
+      "thread_id": "1586052380892332045",
+      "url": "https://www.rawstory.com/trump-christmas-sickos/",
+      "sources": [
+        "AlterNet",
+        "Daily Mail",
+        "Mediaite",
+        "NewsNation",
+        "OAN",
+        "Raw Story",
+        "The Daily Beast",
+        "The Hill",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 61380,
+      "pool": "news",
+      "score": 37.5,
+      "outlets": 7,
+      "left": 5,
+      "center": 1,
+      "right": 1,
+      "both": true,
+      "articles": 8,
+      "recent_outlets": 5,
+      "headline": "DOJ faces deadline to release unredacted Epstein files amid partisan clash",
+      "topic": "Politics",
+      "summary": "Attorney General Todd Blanche must comply with a Thursday deadline to turn over unredacted Epstein-related documents to Congress under the Epstein Files Transparency Act. The request, led by Rep. Robert Garcia, includes communications that may involve former President Trump. Democrats allege the Justice Department is withholding information, while the DOJ cites selective redactions. The dispute raises concerns about transparency and victims' rights.",
+      "thread_id": "1585660481576636477",
+      "url": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
+      "sources": [
+        "AlterNet",
+        "Mediaite",
+        "NBC News",
+        "NY Post",
+        "Raw Story",
+        "The Daily Beast",
+        "The Hill"
+      ]
+    },
+    {
+      "id": 63358,
+      "pool": "news",
+      "score": 36.5,
+      "outlets": 9,
+      "left": 3,
+      "center": 1,
+      "right": 5,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 0,
+      "headline": "Pope Leo XIV urges global conscience awakening amid AI and war crises in Christmas address",
+      "topic": "World",
+      "summary": "In his annual Urbi et Orbi Christmas address, Pope Leo XIV called for an awakening of conscience in response to rapid technological advances and ongoing humanitarian crises. He highlighted suffering in Ukraine, Gaza and Sudan and warned about the risks of artificial intelligence. The message emphasizes moral responsibility in a world facing both war and tech disruption. The remarks were widely reported across the political spectrum.",
+      "thread_id": "1586037577247625350",
+      "url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address",
+      "sources": [
+        "Breitbart",
+        "Business Insider",
+        "Daily Caller",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "The Daily Beast",
+        "The Hill",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 63348,
+      "pool": "news",
+      "score": 29.0,
+      "outlets": 6,
+      "left": 3,
+      "center": 1,
+      "right": 2,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 2,
+      "headline": "Winter storms cause widespread travel delays and power outages on Christmas Day",
+      "topic": "World",
+      "summary": "A powerful winter storm system swept across the United States on Christmas Day, bringing heavy snow, strong winds, and flooding. Flight tracking data showed hundreds of flights canceled and thousands delayed, while power outages affected hundreds of thousands of customers. The disruptions impacted holiday travel plans for many Americans and raised concerns about infrastructure resilience during severe weather.",
+      "thread_id": "1586082619299209229",
+      "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
+      "sources": [
+        "Business Insider",
+        "Fox News",
+        "HuffPost",
+        "OAN",
+        "TIME",
+        "The Hill"
+      ]
+    },
+    {
+      "id": 57152,
+      "pool": "news",
+      "score": 26.5,
+      "outlets": 6,
+      "left": 4,
+      "center": 0,
+      "right": 2,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 1,
+      "headline": "PETA asks NORAD to remove reindeer imagery from its annual Santa Tracker",
+      "topic": "Culture",
+      "summary": "Animal rights group People for the Ethical Treatment of Animals (PETA) has publicly requested that NORAD stop depicting reindeer in its yearly Santa Tracker display and consider an electric sleigh instead. NORAD, which tracks Santa's journey each Christmas Eve, responded that inquiries about the reindeer are referred to the North Pole. The request highlights a clash between animal\u2011rights advocacy and a long\u2011standing holiday tradition. The debate raises questions about the role of symbolic animal images in public media.",
+      "thread_id": "1584210678405664819",
+      "url": "https://www.thedailybeast.com/melania-trump-hit-with-devastating-christmas-diss-from-small-child",
+      "sources": [
+        "AlterNet",
+        "Breitbart",
+        "Daily Mail",
+        "Raw Story",
+        "The Daily Beast",
+        "The Independent"
+      ]
+    },
+    {
+      "id": 62131,
+      "pool": "news",
+      "score": 23.5,
+      "outlets": 4,
+      "left": 2,
+      "center": 0,
+      "right": 2,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 2,
+      "headline": "HBO launches new Harry Potter series amid debate over author\u2019s views",
+      "topic": "Culture",
+      "summary": "HBO premiered the first two episodes of its eight\u2011part adaptation of \"Harry Potter and the Philosopher's Stone\" on Christmas Day. The series features a new cast and expands the story beyond the original films. Critics note that discussion of J.K. Rowling\u2019s gender\u2011identity comments has accompanied coverage of the show. The launch is significant for fans and for the streaming platform\u2019s programming slate.",
+      "thread_id": "1585660604838842430",
+      "url": "https://pagesix.com/2026/12/24/entertainment/how-to-watch-the-new-harry-potter-series-premiere-for-free/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "TIME",
+        "The Atlantic"
+      ]
+    },
+    {
+      "id": 63220,
+      "pool": "news",
+      "score": 21.0,
+      "outlets": 6,
+      "left": 0,
+      "center": 0,
+      "right": 6,
+      "both": false,
+      "articles": 6,
+      "recent_outlets": 0,
+      "headline": "Senator-elect Peggy Flanagan shares painting depicting Holy Family as migrants",
+      "topic": "Politics",
+      "summary": "Senator-elect Peggy Flanagan posted a Christmas Eve artwork that reimagines the Holy Family as modern-day migrants. The image shows baby Jesus, Mary and Joseph portrayed as refugees crossing a desert. Flanagan said the post was meant to encourage seeing Christ in immigrants and refugees. The post quickly generated a backlash on social media.",
+      "thread_id": "1586022573034967203",
+      "url": "https://nypost.com/2026/12/24/us-news/sen-elect-peggy-flanagan-shares-christmas-eve-painting-of-baby-jesus-as-a-migrant-sparking-outrage/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "Twitchy",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 62395,
+      "pool": "news",
+      "score": 19.5,
+      "outlets": 4,
+      "left": 3,
+      "center": 0,
+      "right": 1,
+      "both": true,
+      "articles": 4,
+      "recent_outlets": 1,
+      "headline": "Netflix announces final season of 'Emily in Paris' amid mixed reactions",
+      "topic": "Culture",
+      "summary": "The streaming series 'Emily in Paris' is releasing its sixth and final season. The show follows American marketing executive Emily and her friends navigating life in Paris. The conclusion marks the end of the series after six seasons, prompting discussion about its cultural impact and reception. Viewers and critics are debating the show's legacy as it wraps up.",
+      "thread_id": "1585661400347320332",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/?utm_source=feed",
+      "sources": [
+        "MS NOW",
+        "NY Post",
+        "The Atlantic",
+        "The Daily Beast"
+      ]
+    },
+    {
+      "id": 62456,
+      "pool": "news",
+      "score": 19.5,
+      "outlets": 4,
+      "left": 1,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 4,
+      "recent_outlets": 1,
+      "headline": "Packers pass rusher Micah Parsons sparks debate over Santa Claus with kids",
+      "topic": "Culture",
+      "summary": "Packers star Micah Parsons said he tells his children that he provides their gifts, crediting his single mother as the original Santa. The comments came ahead of the team's Christmas Day game against the Chicago Bears. His remarks have generated viral attention and discussion on social media. The story highlights differing views on holiday traditions and parental choices.",
+      "thread_id": "1585661411210563676",
+      "url": "https://www.dailymail.com/sport/nfl/article-16394141/micah-parsons-grinch-christmas-santa.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "NY Post"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 63715,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "BREAKING: Google office quarantined after someone was wished a \u2018Merry Christmas\u2019",
+      "topic": "Tech",
+      "summary": "MOUNTAIN VIEW, CA\u2014The Google Headquarters shut down Monday after a delivery man cheerfully wished a... The post BREAKING: Google office quarantined after someone was wished a \u2018Merry Christmas\u2019 appeared first on Genesius Times .",
+      "thread_id": "1586112886768533556",
+      "url": "https://genesiustimes.com/google-office-quarantined-after-employee-accidentally-wished-a-merry-christmas/",
+      "sources": [
+        "Genesius Times"
+      ]
+    },
+    {
+      "id": 63848,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "Sydney to Hobart interrupted by drowning streaker",
+      "topic": "Politics",
+      "summary": "The man attempted to go across the race fully nude before being stopped by some waves. The annual Sydney to Hobart race has been disrupted by a streaking hooligan drowning.",
+      "thread_id": "1586173271525691533",
+      "url": "https://chaser.com.au/sport/sydney-to-hobart-interrupted-by-drowning-streaker/",
+      "sources": [
+        "The Chaser"
+      ]
+    },
+    {
+      "id": 63249,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Santa Hospitalized After Consuming Raw Milk and Cookies Left Out by RFK Jr.",
+      "topic": "Health",
+      "summary": "NORTH POLE \u2014 Santa Claus was rushed to Walter Read Medical Center late Christmas Eve following a severe gastrointestinal episode linked to... Read more nonsense The post Santa Hospitalized After Consuming Raw Milk and Cookies Left Out by RFK Jr. appeared first on HARDTIMES .",
+      "thread_id": "1586022891906932871",
+      "url": "https://thehardtimes.net/culture/santa-hospitalized-after-consuming-raw-milk-and-cookies-left-out-by-rfk-jr/",
+      "sources": [
+        "The Hard Times"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 63367,
+      "headline": "Finland says it shot down likely Russian cruise missile over its airspace",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+      "sources": [
+        "Bloomberg",
+        "Breitbart",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "TIME",
+        "The Daily Beast",
+        "The Gateway Pundit",
+        "The Hill",
+        "Washington Examiner"
+      ],
+      "outlets": 10,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Finland Downs Suspected Russian Missile",
+      "thread_id": "1586022884172636303",
+      "score": 44.5,
+      "summary": "Finland's air force intercepted an unmanned object in Finnish airspace on Dec. 23, which officials said was highly likely a Russian cruise missile carrying explosives. President Alexander Stubb described the incident as serious but not a direct military threat. The event highlights tensions between NATO members and Russia over airspace violations. Finnish authorities notified allies and the United States about the interception."
+    },
+    {
+      "id": 63529,
+      "headline": "Trump posts Christmas message condemning criminals and 'sickos'",
+      "url": "https://www.rawstory.com/trump-christmas-sickos/",
+      "sources": [
+        "AlterNet",
+        "Daily Mail",
+        "Mediaite",
+        "NewsNation",
+        "OAN",
+        "Raw Story",
+        "The Daily Beast",
+        "The Hill",
+        "Washington Examiner"
+      ],
+      "outlets": 9,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Trump\u2019s Christmas Threat to \u2018Criminals\u2019",
+      "thread_id": "1586052380892332045",
+      "score": 38.0,
+      "summary": "President Donald Trump used his Truth Social account on Christmas Day to wish a happy holiday before denouncing robbers, murderers, 'sickos' and 'barbarians.' The post tied his message to a focus on crime and referenced the Republican Party's recent midterm losses. The rhetoric sparked discussion about his tone and political strategy ahead of upcoming elections. It highlights the administration's emphasis on law\u2011and\u2011order themes."
+    },
+    {
+      "id": 63358,
+      "headline": "Pope Leo XIV urges global conscience awakening amid AI and war crises in Christmas address",
+      "url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address",
+      "sources": [
+        "Breitbart",
+        "Business Insider",
+        "Daily Caller",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "The Daily Beast",
+        "The Hill",
+        "Washington Examiner"
+      ],
+      "outlets": 9,
+      "topic": "World",
+      "category": null,
+      "hook": "Pope Warns AI\u2011Driven Apocalypse",
+      "thread_id": "1586037577247625350",
+      "score": 36.5,
+      "summary": "In his annual Urbi et Orbi Christmas address, Pope Leo XIV called for an awakening of conscience in response to rapid technological advances and ongoing humanitarian crises. He highlighted suffering in Ukraine, Gaza and Sudan and warned about the risks of artificial intelligence. The message emphasizes moral responsibility in a world facing both war and tech disruption. The remarks were widely reported across the political spectrum."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 63158,
+      "headline": "Trump signs 100% tariff on anthracite coal imports",
+      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/",
+      "sources": [
+        "Fox Business",
+        "NY Post",
+        "OAN",
+        "Townhall",
+        "Washington Examiner"
+      ],
+      "outlets": 5,
+      "topic": "Economy",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump slaps 100% tariff on anthracite coal",
+      "thread_id": "1586022557721829467",
+      "score": 19.0,
+      "summary": "President Donald Trump signed documents imposing a 100 percent tariff on imports of anthracite coal, a high\u2011grade coal used in steelmaking. The Commerce Department announced the action, citing national\u2011security and domestic\u2011industry concerns. The tariff aims to protect U.S. coal miners and reduce reliance on foreign sources. The move will affect imports from several coal\u2011exporting nations."
+    },
+    {
+      "id": 63224,
+      "headline": "Trump backs potential GOP 2028 candidate John McEntee, warns on Iran stance",
+      "url": "https://nypost.com/2026/12/24/us-news/trump-praises-potential-2028-gop-candidate-john-mcentee/",
+      "sources": [
+        "NY Post",
+        "The Independent"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump backs John\u202fMcEntee for 2028, warns on Iran",
+      "thread_id": "1586022850483986516",
+      "score": 11.0,
+      "summary": "Former President Donald Trump expressed support for John McEntee as a possible 2028 Republican presidential contender. Trump praised McEntee as a \"good guy\" but said they differ sharply on Iran policy. The comment highlights internal GOP debate over foreign policy direction. The remarks may influence the early positioning of candidates ahead of the next election cycle."
+    },
+    {
+      "id": 63243,
+      "headline": "Trump jokes about preferring \"Home Alone 2\" over Melania's Christmas movie pick",
+      "url": "https://nypost.com/2026/12/25/us-news/trump-tells-troops-he-prefers-home-alone-2-to-melanias-pick-because-im-in-it/",
+      "sources": [
+        "NY Post",
+        "The Independent",
+        "Twitchy"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump prefers Home\u202fAlone\u202f2 over Melania\u2019s Christmas flick",
+      "thread_id": "1586022855936843857",
+      "score": 14.5,
+      "summary": "During a holiday phone call, President Trump said he liked the film \"Home Alone 2\" more than the movie his wife Melania chose, prompting both to laugh. An 8\u2011year\u2011old boy on the call admitted he didn't know who Melania was, adding to the light\u2011hearted exchange. The incident was shared publicly by multiple media outlets, highlighting the president's informal holiday banter. It illustrates how even casual remarks can become fodder for political commentary."
+    },
+    {
+      "id": 62131,
+      "headline": "HBO launches new Harry Potter series amid debate over author\u2019s views",
+      "url": "https://pagesix.com/2026/12/24/entertainment/how-to-watch-the-new-harry-potter-series-premiere-for-free/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "TIME",
+        "The Atlantic"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "HBO revives Harry Potter amid author controversy",
+      "thread_id": "1585660604838842430",
+      "score": 23.5,
+      "summary": "HBO premiered the first two episodes of its eight\u2011part adaptation of \"Harry Potter and the Philosopher's Stone\" on Christmas Day. The series features a new cast and expands the story beyond the original films. Critics note that discussion of J.K. Rowling\u2019s gender\u2011identity comments has accompanied coverage of the show. The launch is significant for fans and for the streaming platform\u2019s programming slate."
+    },
+    {
+      "id": 63220,
+      "headline": "Senator-elect Peggy Flanagan shares painting depicting Holy Family as migrants",
+      "url": "https://nypost.com/2026/12/24/us-news/sen-elect-peggy-flanagan-shares-christmas-eve-painting-of-baby-jesus-as-a-migrant-sparking-outrage/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "Twitchy",
+        "Washington Times"
+      ],
+      "outlets": 6,
+      "topic": "Politics",
+      "category": "Culture war",
+      "hook": "Sen\u2011elect paints Holy Family as migrant refugees",
+      "thread_id": "1586022573034967203",
+      "score": 21.0,
+      "summary": "Senator-elect Peggy Flanagan posted a Christmas Eve artwork that reimagines the Holy Family as modern-day migrants. The image shows baby Jesus, Mary and Joseph portrayed as refugees crossing a desert. Flanagan said the post was meant to encourage seeing Christ in immigrants and refugees. The post quickly generated a backlash on social media."
+    },
+    {
+      "id": 57152,
+      "headline": "PETA asks NORAD to remove reindeer imagery from its annual Santa Tracker",
+      "url": "https://www.thedailybeast.com/melania-trump-hit-with-devastating-christmas-diss-from-small-child",
+      "sources": [
+        "AlterNet",
+        "Breitbart",
+        "Daily Mail",
+        "Raw Story",
+        "The Daily Beast",
+        "The Independent"
+      ],
+      "outlets": 6,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "PETA demands NORAD ditch reindeer from Santa Tracker",
+      "thread_id": "1584210678405664819",
+      "score": 26.5,
+      "summary": "Animal rights group People for the Ethical Treatment of Animals (PETA) has publicly requested that NORAD stop depicting reindeer in its yearly Santa Tracker display and consider an electric sleigh instead. NORAD, which tracks Santa's journey each Christmas Eve, responded that inquiries about the reindeer are referred to the North Pole. The request highlights a clash between animal\u2011rights advocacy and a long\u2011standing holiday tradition. The debate raises questions about the role of symbolic animal images in public media."
+    },
+    {
+      "id": 62789,
+      "headline": "Man in Santa costume arrested for DUI after sleigh crash near Christmas",
+      "url": "https://www.fark.com/go/14303636",
+      "sources": [
+        "Fark"
+      ],
+      "outlets": 1,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Santa\u2011clad DUI arrest after sleigh crash",
+      "thread_id": "1586097741447168122",
+      "score": 3.5,
+      "summary": "A driver wearing a Santa suit was arrested on suspicion of driving under the influence after his sleigh crashed on a snowy road. The incident occurred days before Christmas. Police cited safety concerns and the driver faces standard DUI charges. The case highlights holiday traffic safety issues."
+    },
+    {
+      "id": 63065,
+      "headline": "Woman arrested for indecent exposure after flashing neighbors in red dress",
+      "url": "https://nypost.com/2026/12/25/us-news/woman-nabbed-for-flashing-neighbors-to-show-what-the-good-lord-gave-her-back-behind-bars-after-drug-bust/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Woman flashes neighbors in red dress, gets arrested",
+      "thread_id": "1586022797648592947",
+      "score": 3.5,
+      "summary": "Police detained JoMarie L. Hall, 32, after she lifted her dress in a public area, exposing herself to nearby residents. She was subsequently placed on the sex offenders' register. The incident occurred amid a broader drug investigation. Authorities say the exposure violated public decency laws."
+    },
+    {
+      "id": 63490,
+      "headline": "Amazon cargo thief caught hauling $400K in stolen goods through Orange County",
+      "url": "https://nypost.com/2026/12/25/us-news/amazon-cargo-thief-busted-after-allegedly-stealing-400k-trailer-and-fleeing-across-southern-california/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Amazon thief nabbed with $400K of stolen goods",
+      "thread_id": null,
+      "score": 3.5,
+      "summary": ""
+    },
+    {
+      "id": 63596,
+      "headline": "King Charles warns AI should not eclipse humanity in 2026 Christmas address",
+      "url": "https://nypost.com/video/watch-king-charles-full-2026-christmas-message/",
+      "sources": [
+        "Business Insider",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "King Charles warns AI must not eclipse humanity",
+      "thread_id": "1586127885503045866",
+      "score": 12.5,
+      "summary": "In his annual Christmas message, King Charles cautioned that the rapid advancement of artificial intelligence must not outweigh human values. He urged society to keep technology in service of humanity. The remarks echo similar concerns voiced by other leaders about the ethical implications of AI. The speech highlights the monarchy's engagement with contemporary technological debates."
+    },
+    {
+      "id": 61410,
+      "headline": "Gospel Singer Claims Divine Guidance to Use AI for Recording Songs",
+      "url": "https://www.fark.com/go/14302802",
+      "sources": [
+        "Fark",
+        "National Review",
+        "The American Conservative",
+        "Washington Times"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Tech & AI",
+      "hook": "Gospel singer claims AI\u2011guided divine recordings",
+      "thread_id": "1586022441266970816",
+      "score": 14.0,
+      "summary": "A gospel singer announced she is using artificial intelligence to record her music, saying she received instruction from God. The claim has sparked discussion across media outlets. The story highlights tensions between religious expression and emerging AI technology. It raises questions about authenticity and the role of faith in digital creation."
+    },
+    {
+      "id": 61671,
+      "headline": "Silicon Valley firms launch high\u2011pay retail role amid AI\u2011driven uncertainty",
+      "url": "https://nypost.com/business/openai-offers-423k-salary-for-retail-executive-ahead-of-jony-ive-hardware-launch/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Economy",
+      "category": "Tech & AI",
+      "hook": "Silicon Valley rolls out high\u2011pay AI retail jobs",
+      "thread_id": "1585675220914536500",
+      "score": 3.5,
+      "summary": "Tech companies in Silicon Valley announced a new retail position with a six\u2011figure salary. The role reflects growing concerns among workers about AI's impact on career stability. Companies are expanding beyond California, signaling broader market ambitions. The development highlights tensions between tech optimism and workforce anxiety."
+    },
+    {
+      "id": 63606,
+      "headline": "Gas Prices Surge in California During Holiday Season",
+      "url": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
+      "sources": [
+        "Daily Caller",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "California gas prices skyrocket over holiday",
+      "thread_id": "1586143072461263093",
+      "score": 8.5,
+      "summary": "Gasoline prices in several Southern California counties rose above $5 per gallon on Christmas Day. Drivers are facing higher costs at the pump as the holiday period continues. The price increase is notable amid broader national fuel price trends. The situation draws attention to consumer expenses during the holiday season."
+    },
+    {
+      "id": 61528,
+      "headline": "Trump weighs signing AI chip export bill amid extended US\u2011China trade truce",
+      "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+      "sources": [
+        "American Greatness",
+        "Fox Business",
+        "The Independent",
+        "Washington Examiner"
+      ],
+      "outlets": 4,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "Trump mulls AI chip export ban, extends China truce",
+      "thread_id": "1585660088042000445",
+      "score": 18.0,
+      "summary": "President Donald Trump is considering whether to sign or veto a bipartisan bill that would tighten U.S. restrictions on advanced AI chip exports to China. The United States and China have agreed to extend their trade truce for six months, delaying the expiration of low tariff rates and export restrictions. The decision comes as Beijing threatens countermeasures, including possible rare\u2011earth export bans. The outcome will affect technology trade, national security, and bilateral economic relations."
+    },
+    {
+      "id": 61635,
+      "headline": "Bronny James to face father LeBron in first NBA father\u2011son matchup on Christmas Day",
+      "url": "https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-time",
+      "sources": [
+        "NY Post",
+        "The New Yorker"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Bronny vs. LeBron: first NBA father\u2011son Christmas showdown",
+      "thread_id": "1585705256472412344",
+      "score": 12.5,
+      "summary": "Bronny James and LeBron James will play against each other for the first time in an NBA game on Christmas Day. The matchup follows Bronny's recent appearance at a Los Angeles party with influencer Aaliyah Smith. Both players have spoken about the game, with Bronny calling it \"just another game\" and LeBron dealing with age\u2011related health issues. The event draws attention as a rare father\u2011son contest in professional sports."
+    },
+    {
+      "id": 63475,
+      "headline": "Eagles coach Nick Sirianni apologizes after Zach Ertz receives no passes in loss",
+      "url": "https://www.dailymail.com/sport/nfl/article-16394039/eagles-nick-sirianni-apology-zach-ertz.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "Eagles coach apologizes as Zach Ertz gets zero passes",
+      "thread_id": "1586052424748113991",
+      "score": 10.5,
+      "summary": "Philadelphia Eagles head coach Nick Sirianni issued an apology after wide receiver Zach Ertz was targeted on only four snaps and recorded no catches in the team's defeat to Houston. Sirianni took full responsibility for the decision not to throw to Ertz, who is on the cusp of becoming the franchise's all-time receptions leader. The incident has sparked criticism from fans and former players, raising questions about coaching decisions and player respect. The matter is notable because it involves a veteran player nearing a team record and a coach's public acknowledgment of error."
+    },
+    {
+      "id": 62705,
+      "headline": "Texans host Eagles in Thursday Night Football matchup",
+      "url": "https://www.foxnews.com/outkick-sports/eagles-texans-eliminated-nfl-playoffs-facing-brutal-christmas-eve-game-forecast",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Texans host Eagles in Thursday Night political showdown",
+      "thread_id": "1585705439192948888",
+      "score": 10.5,
+      "summary": "The Houston Texans will play the Philadelphia Eagles on Thursday Night Football in Week 15. Both teams have losing records, with the Texans at 5-9 and the Eagles at 4-10. The game could affect Houston's slim playoff hopes and offers a late\u2011season contest for fans. Betting lines show the Texans favored by more than a touchdown."
+    },
+    {
+      "id": 63123,
+      "headline": "Knicks extend Karl-Anthony Towns with four-year, $220\u202fmillion contract",
+      "url": "https://nypost.com/2026/12/24/sports/karl-anthony-towns-message-after-signing-220-million-knicks-contract/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1585826023155441685",
+      "score": 7.0,
+      "summary": "The New York Knicks have signed forward Karl-Anthony Towns to a four-year extension worth $220\u202fmillion. The deal keeps the All\u2011Star player with the team through the 2027\u201128 season. It represents a major financial commitment by the franchise as it seeks to build a competitive roster. The extension will affect the Knicks' salary\u2011cap planning and future roster moves."
+    },
+    {
+      "id": 63714,
+      "headline": "Baby pygmy hippo born at Metro Richmond Zoo in Virginia",
+      "url": "https://www.1011now.com/2026/12/25/zoo-welcomes-baby-pygmy-hippo-time-christmas/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "BBC News"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1586127899696570429",
+      "score": 10.0,
+      "summary": "A newborn pygmy hippo was delivered at the Metro Richmond Zoo on December 21. The calf is the offspring of resident hippos Iris and Corwin. The birth adds to the zoo's conservation efforts for the endangered species. It coincides with the holiday season, drawing public interest."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}

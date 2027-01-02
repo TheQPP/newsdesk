@@ -1,0 +1,782 @@
+{
+  "day": "2026-12-30",
+  "generated": "2026-12-30T19:07:26.701854-06:00",
+  "news": [
+    {
+      "id": 68031,
+      "pool": "news",
+      "score": 56.5,
+      "outlets": 14,
+      "left": 5,
+      "center": 2,
+      "right": 7,
+      "both": true,
+      "articles": 16,
+      "recent_outlets": 3,
+      "headline": "Meta AI chief apologizes after leaked remarks calling humans a slur",
+      "topic": "Tech",
+      "summary": "Meta's chief AI officer Alexandr Wang made comments at a private summer retreat describing humans as \"stupid\" and using a derogatory term. The remarks, recorded and later leaked, suggested AI would replace human workers and outperform them financially. Wang issued an apology, saying the language was \"dumb and wrong\" and that his comments were taken out of context. The incident has sparked debate over corporate responsibility and the future impact of AI on employment.",
+      "thread_id": "1587638144864616652",
+      "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+      "sources": [
+        "BBC News",
+        "Breitbart",
+        "Business Insider",
+        "Daily Caller",
+        "Daily Mail",
+        "Fox Business",
+        "MS NOW",
+        "Mother Jones",
+        "OAN",
+        "Raw Story",
+        "The Daily Beast",
+        "The Hill",
+        "Townhall",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 68645,
+      "pool": "news",
+      "score": 56.5,
+      "outlets": 13,
+      "left": 4,
+      "center": 1,
+      "right": 8,
+      "both": true,
+      "articles": 13,
+      "recent_outlets": 5,
+      "headline": "Former WilmerHale lawyer under DOJ probe for alleged Chinese intelligence honey\u2011trap",
+      "topic": "Courts & Law",
+      "summary": "The U.S. Department of Justice is investigating Tingting Liu, a former attorney at WilmerHale, for allegedly using her position to cultivate sexual relationships with American diplomats in Beijing on behalf of Chinese intelligence. The law firm fired Liu in 2024 and is cooperating with the investigation. Authorities say Liu\u2019s actions could have compromised diplomatic communications, raising concerns about foreign espionage within elite U.S. institutions.",
+      "thread_id": "1587879868576571424",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+      "sources": [
+        "Breitbart",
+        "Daily Caller",
+        "Daily Mail",
+        "Financial Times",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The New Republic",
+        "The New York Times",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 67153,
+      "pool": "news",
+      "score": 54.0,
+      "outlets": 12,
+      "left": 5,
+      "center": 0,
+      "right": 7,
+      "both": true,
+      "articles": 13,
+      "recent_outlets": 6,
+      "headline": "Sen. John Fetterman appointed to Senate Foreign Relations Committee amid intra\u2011party backlash",
+      "topic": "Politics",
+      "summary": "Senate Majority Leader-designate Chuck Schumer assigned Democrat John Fetterman to the Senate Foreign Relations Committee for the 120th Congress. The decision bypassed Michigan Senator\u2011elect Abdul El\u2011Sayed, who had sought the seat and is known for his criticism of U.S. policy toward Israel. Fetterman's appointment has sparked criticism from progressive Democrats who view him as a frequent breakaway on foreign\u2011policy votes. The move highlights tensions within the Democratic caucus over Israel\u2011related policy and committee representation.",
+      "thread_id": "1587562644783628379",
+      "url": "https://www.rawstory.com/outrage-as-schumer-names-no-women-to-powerful-senate-foreign-relations-committee/",
+      "sources": [
+        "Fox News",
+        "Mediaite",
+        "OAN",
+        "Raw Story",
+        "The Gateway Pundit",
+        "The Independent",
+        "The Intercept",
+        "The Western Journal",
+        "Townhall",
+        "Truthout",
+        "Twitchy",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 67860,
+      "pool": "news",
+      "score": 44.5,
+      "outlets": 11,
+      "left": 5,
+      "center": 1,
+      "right": 5,
+      "both": true,
+      "articles": 11,
+      "recent_outlets": 1,
+      "headline": "Federal judge says Trump\u2019s paid early\u2011access Truth Social service likely unconstitutional",
+      "topic": "Courts & Law",
+      "summary": "A U.S. District Judge in New York ruled that the Truth Social subscription that offers early access to President Trump\u2019s posts for up to $100,000 a month likely violates the First and Fifth Amendments. The decision came after a lawsuit filed by The Intercept and the Freedom of the Press Foundation. The ruling could affect how political figures monetize online communications. It highlights tensions between commercial interests and constitutional protections for press and speech.",
+      "thread_id": "1587607832923078720",
+      "url": "https://www.thedailybeast.com/judge-shreds-trumps-truth-social-side-hustle",
+      "sources": [
+        "Common Dreams",
+        "Daily Caller",
+        "Daily Mail",
+        "Fox News",
+        "NewsNation",
+        "Reason",
+        "TIME",
+        "Talking Points Memo",
+        "The Daily Beast",
+        "The New Republic",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 65438,
+      "pool": "news",
+      "score": 44.5,
+      "outlets": 9,
+      "left": 3,
+      "center": 3,
+      "right": 3,
+      "both": true,
+      "articles": 10,
+      "recent_outlets": 5,
+      "headline": "Pope Leo XIV Welcomes New Chow Chow Puppy Named Max",
+      "topic": "Culture",
+      "summary": "Pope Leo XIV received a six\u2011month\u2011old white Chow Chow puppy, Max, as a gift from an anonymous donor after his return from Peru. The Vatican announced the puppy will live in the papal household and be cared for by staff. The pope\u2019s office clarified that Max is not the pontiff\u2019s personal pet. The arrival has generated widespread public interest online.",
+      "thread_id": "1587200170053865503",
+      "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+      "sources": [
+        "Bloomberg",
+        "Fark",
+        "Fox News",
+        "HuffPost",
+        "Mediaite",
+        "NY Post",
+        "The Gateway Pundit",
+        "The Hill",
+        "The New Republic"
+      ]
+    },
+    {
+      "id": 68113,
+      "pool": "news",
+      "score": 41.0,
+      "outlets": 9,
+      "left": 4,
+      "center": 1,
+      "right": 4,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 3,
+      "headline": "North Korean leader vows nuclear expansion after U.S. strike on Cuba",
+      "topic": "World",
+      "summary": "Kim Jong Un condemned the United States' military strike on Cuba and announced plans to expand North Korea's nuclear and long\u2011range missile capabilities. State media reported his remarks were made in a speech to parliament, linking the U.S. action to perceived aggression. The statements come amid heightened tensions between Washington and Pyongyang and raise concerns about regional security.",
+      "thread_id": "1587834462224388159",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/n-korea-s-kim-cites-good-trump-feelings-slams-cuba-strike",
+      "sources": [
+        "Bloomberg",
+        "Breitbart",
+        "Fox News",
+        "MS NOW",
+        "Mediaite",
+        "Raw Story",
+        "The Independent",
+        "Washington Examiner",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 67166,
+      "pool": "news",
+      "score": 40.0,
+      "outlets": 7,
+      "left": 4,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 7,
+      "headline": "New Mexico commission releases report on alleged Jeffrey Epstein abuse at Zorro Ranch",
+      "topic": "Courts & Law",
+      "summary": "A New Mexico legislative commission issued a 300\u2011page report detailing alleged sexual abuse by Jeffrey Epstein at his Zorro Ranch between 1994 and 2010. The report cites institutional failures, calls for legal reforms, and names several high\u2011profile visitors. It is slated to be made public later this week. The findings could prompt further investigations and policy changes.",
+      "thread_id": "1587955277976567879",
+      "url": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "HuffPost",
+        "MS NOW",
+        "NPR",
+        "NY Post",
+        "Raw Story",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 68938,
+      "pool": "news",
+      "score": 38.5,
+      "outlets": 7,
+      "left": 2,
+      "center": 1,
+      "right": 4,
+      "both": true,
+      "articles": 7,
+      "recent_outlets": 6,
+      "headline": "NYC LGBTQ Bar Apologizes After Death Threats Over Harry Potter Screening",
+      "topic": "Culture",
+      "summary": "An LGBTQ bar in New York City's East Village showed HBO's new Harry Potter series and subsequently received death threats. The bar issued an apology to its transgender and non\u2011binary patrons and staff. The incident highlights ongoing tensions surrounding J.K. Rowling's public statements. The controversy has drawn attention to safety concerns for LGBTQ venues.",
+      "thread_id": "1587940000241287169",
+      "url": "https://thepostmillennial.com/culture/lgbtq-nyc-bar-issues-lengthy-apology-for-playing-harry-potter-during-happy-hour-after-receiving",
+      "sources": [
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Blaze",
+        "The Hill",
+        "The Post Millennial"
+      ]
+    },
+    {
+      "id": 65953,
+      "pool": "news",
+      "score": 36.0,
+      "outlets": 7,
+      "left": 1,
+      "center": 0,
+      "right": 6,
+      "both": true,
+      "articles": 7,
+      "recent_outlets": 5,
+      "headline": "Washington Supreme Court blocks enforcement of voter-approved ban on trans athletes in girls' sports",
+      "topic": "Politics",
+      "summary": "A Washington Supreme Court commissioner denied an emergency motion to enforce Initiative 638, a voter\u2011approved law that would bar biological males from competing in girls' sports. The decision leaves the law on hold while lower\u2011court rulings that blocked similar bans remain in effect. The case pits state officials and advocacy groups supporting the ban against civil\u2011rights groups defending transgender athletes. The outcome will influence how states can regulate participation in school sports and may prompt further legal challenges.",
+      "thread_id": "1587547536229400609",
+      "url": "https://www.thegatewaypundit.com/2026/12/washington-supreme-court-commissioner-refuses-let-voter-approved/",
+      "sources": [
+        "Breitbart",
+        "MS NOW",
+        "Not the Bee",
+        "The Gateway Pundit",
+        "The Post Millennial",
+        "Twitchy",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 67896,
+      "pool": "news",
+      "score": 33.5,
+      "outlets": 7,
+      "left": 3,
+      "center": 1,
+      "right": 3,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 2,
+      "headline": "Joyce Carol Oates calls Seth Rogen 'thoroughly unattractive' and his mother responds on X",
+      "topic": "Culture",
+      "summary": "Author Joyce Carol Oates described actor Seth Rogen as \"thoroughly unattractive\" while reviewing his film The Invite. Rogen's 71\u2011year\u2011old mother replied on the social platform X, calling Oates \"not a nice person\". The exchange has been reported by multiple outlets. The incident highlights tensions between celebrities and critics in the age of social media.",
+      "thread_id": "1587834597197090827",
+      "url": "https://www.mediaite.com/media/seth-rogens-mom-gets-into-x-spat-with-famous-writer-who-branded-her-son-thoroughly-unattractive/",
+      "sources": [
+        "Daily Mail",
+        "Fark",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Daily Beast",
+        "Twitchy"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 69027,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "Trump Announces All Cuban Cigars Will Now Be Made In America",
+      "topic": "Politics",
+      "summary": "WASHINGTON, D.C. \u2014 President Donald Trump signed an executive order on Wednesday mandating that all Cuban cigars be manufactured exclusively in the United States.",
+      "thread_id": "1587925171786875031",
+      "url": "https://babylonbee.com/news/trump-announces-all-cuban-cigars-will-now-be-made-in-america/",
+      "sources": [
+        "The Babylon Bee"
+      ]
+    },
+    {
+      "id": 69188,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "Israelites In Awe Of Solomon\u2019s Wisdom After He Uses A Semicolon Correctly",
+      "topic": "Politics",
+      "summary": "JERUSALEM \u2014 The people of Israel found themselves in awe of their ruler's wisdom once again, after witnessing King Solomon use a semicolon correctly.",
+      "thread_id": "1587955464421904385",
+      "url": "https://babylonbee.com/news/israelites-in-awe-of-solomons-wisdom-after-he-uses-a-semicolon-correctly/",
+      "sources": [
+        "The Babylon Bee"
+      ]
+    },
+    {
+      "id": 68086,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Banning Dickheads From Jet Skis Would End the Industry, Insiders Warn",
+      "topic": "Politics",
+      "summary": "This would have devastating consequences for the sector\u201d The post Banning Dickheads From Jet Skis Would End the Industry, Insiders Warn appeared first on The Shovel . \u201cThey're our core customer base.",
+      "thread_id": "1587835863205806211",
+      "url": "https://theshovel.com.au/2026/12/30/banning-dickheads-from-jet-skis-would-close-the-industry/",
+      "sources": [
+        "The Shovel"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 68031,
+      "headline": "Meta AI chief apologizes after leaked remarks calling humans a slur",
+      "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+      "sources": [
+        "BBC News",
+        "Breitbart",
+        "Business Insider",
+        "Daily Caller",
+        "Daily Mail",
+        "Fox Business",
+        "MS NOW",
+        "Mother Jones",
+        "OAN",
+        "Raw Story",
+        "The Daily Beast",
+        "The Hill",
+        "Townhall",
+        "Washington Examiner"
+      ],
+      "outlets": 14,
+      "topic": "Tech",
+      "category": null,
+      "hook": "Meta AI chief slams humanity",
+      "thread_id": "1587638144864616652",
+      "score": 56.5,
+      "summary": "Meta's chief AI officer Alexandr Wang made comments at a private summer retreat describing humans as \"stupid\" and using a derogatory term. The remarks, recorded and later leaked, suggested AI would replace human workers and outperform them financially. Wang issued an apology, saying the language was \"dumb and wrong\" and that his comments were taken out of context. The incident has sparked debate over corporate responsibility and the future impact of AI on employment."
+    },
+    {
+      "id": 67860,
+      "headline": "Federal judge says Trump\u2019s paid early\u2011access Truth Social service likely unconstitutional",
+      "url": "https://www.thedailybeast.com/judge-shreds-trumps-truth-social-side-hustle",
+      "sources": [
+        "Common Dreams",
+        "Daily Caller",
+        "Daily Mail",
+        "Fox News",
+        "NewsNation",
+        "Reason",
+        "TIME",
+        "Talking Points Memo",
+        "The Daily Beast",
+        "The New Republic",
+        "Washington Times"
+      ],
+      "outlets": 11,
+      "topic": "Courts & Law",
+      "category": null,
+      "hook": "Trump's Truth Social likely illegal",
+      "thread_id": "1587607832923078720",
+      "score": 44.5,
+      "summary": "A U.S. District Judge in New York ruled that the Truth Social subscription that offers early access to President Trump\u2019s posts for up to $100,000 a month likely violates the First and Fifth Amendments. The decision came after a lawsuit filed by The Intercept and the Freedom of the Press Foundation. The ruling could affect how political figures monetize online communications. It highlights tensions between commercial interests and constitutional protections for press and speech."
+    },
+    {
+      "id": 65953,
+      "headline": "Washington Supreme Court blocks enforcement of voter-approved ban on trans athletes in girls' sports",
+      "url": "https://www.thegatewaypundit.com/2026/12/washington-supreme-court-commissioner-refuses-let-voter-approved/",
+      "sources": [
+        "Breitbart",
+        "MS NOW",
+        "Not the Bee",
+        "The Gateway Pundit",
+        "The Post Millennial",
+        "Twitchy",
+        "Washington Examiner"
+      ],
+      "outlets": 7,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Court blocks trans athletes ban",
+      "thread_id": "1587547536229400609",
+      "score": 36.0,
+      "summary": "A Washington Supreme Court commissioner denied an emergency motion to enforce Initiative 638, a voter\u2011approved law that would bar biological males from competing in girls' sports. The decision leaves the law on hold while lower\u2011court rulings that blocked similar bans remain in effect. The case pits state officials and advocacy groups supporting the ban against civil\u2011rights groups defending transgender athletes. The outcome will influence how states can regulate participation in school sports and may prompt further legal challenges."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 68524,
+      "headline": "Trump says he feels Putin wants peace in Ukraine war after phone call",
+      "url": "https://www.rawstory.com/trump-putin-2678893074/",
+      "sources": [
+        "MS NOW",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Hill",
+        "The Western Journal"
+      ],
+      "outlets": 6,
+      "topic": "World",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump claims Putin wants peace after call",
+      "thread_id": "1587849589913034885",
+      "score": 29.5,
+      "summary": "President Donald Trump posted on Truth Social that he spoke with Russian President Vladimir Putin and expressed a \"strong feeling\" that Putin wants to end the war in Ukraine. He referenced a recent prisoner release and hinted at possible ceasefires. The statement has drawn attention from both supporters and critics as the conflict continues. It highlights ongoing diplomatic speculation about a resolution to the five-year war."
+    },
+    {
+      "id": 67982,
+      "headline": "Trump briefed on Israeli intel alleging Iranian drones in Cuba",
+      "url": "https://www.breitbart.com/politics/2026/12/29/report-trump-was-briefed-on-israeli-intelligence-warning-iranian-drones-in-cuba-could-target-mar-a-lago/",
+      "sources": [
+        "Breitbart",
+        "HuffPost",
+        "NY Post",
+        "The New Republic",
+        "Washington Examiner"
+      ],
+      "outlets": 5,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump briefed on alleged Iranian drones over Cuba",
+      "thread_id": "1587834865305260035",
+      "score": 21.5,
+      "summary": "President Donald Trump was reportedly briefed last year on Israeli intelligence that Iran had supplied drones to Cuba capable of reaching the United States. Three sources with direct knowledge told Reuters the briefing included a warning that the drones could target the U.S., including Trump's Mar-a-Lago estate. The claim has been reported by multiple outlets, but the intelligence remains uncorroborated. The story raises concerns about potential threats to U.S. security and the reliability of foreign intelligence."
+    },
+    {
+      "id": 68348,
+      "headline": "Trump administration pushes plan for Lincoln Memorial promenade project",
+      "url": "https://www.rawstory.com/lincoln-memorial-promenade/",
+      "sources": [
+        "NY Post",
+        "Raw Story",
+        "The New Republic"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Lincoln Memorial promenade plan sparks outrage",
+      "thread_id": "1587864809691418707",
+      "score": 16.0,
+      "summary": "The White House is seeking approval for a pedestrian walkway and plaza, called \"The Promenade,\" to be built behind the Lincoln Memorial. The project would create a stone promenade with a fountain and views of a proposed triumphal arch. Officials are moving quickly on the plan as Congress prepares for a new Democratic majority. The proposal raises questions about the use of federal resources for a high\u2011profile construction near a historic monument."
+    },
+    {
+      "id": 67896,
+      "headline": "Joyce Carol Oates calls Seth Rogen 'thoroughly unattractive' and his mother responds on X",
+      "url": "https://www.mediaite.com/media/seth-rogens-mom-gets-into-x-spat-with-famous-writer-who-branded-her-son-thoroughly-unattractive/",
+      "sources": [
+        "Daily Mail",
+        "Fark",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Daily Beast",
+        "Twitchy"
+      ],
+      "outlets": 7,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Joyce Carol Oates slams Seth Rogen, mother fires back",
+      "thread_id": "1587834597197090827",
+      "score": 33.5,
+      "summary": "Author Joyce Carol Oates described actor Seth Rogen as \"thoroughly unattractive\" while reviewing his film The Invite. Rogen's 71\u2011year\u2011old mother replied on the social platform X, calling Oates \"not a nice person\". The exchange has been reported by multiple outlets. The incident highlights tensions between celebrities and critics in the age of social media."
+    },
+    {
+      "id": 65428,
+      "headline": "Theranos founder Elizabeth Holmes seeks appeal after lawyers withdraw",
+      "url": "https://www.thedailybeast.com/obsessed/elizabeth-holmes-fiance-billy-evans-sucks-up-to-new-trumpy-legal-team-kasowitz",
+      "sources": [
+        "Breitbart",
+        "NY Post",
+        "The Daily Beast",
+        "The Hill"
+      ],
+      "outlets": 4,
+      "topic": "Courts & Law",
+      "category": "Culture war",
+      "hook": "NYC LGBTQ bar apologizes after Harry Potter death threats",
+      "thread_id": "1587109654125744271",
+      "score": 20.5,
+      "summary": "Elizabeth Holmes, the former CEO of Theranos, has filed a request to appeal her 2022 fraud conviction. Her longtime law firm Williams & Connolly withdrew, and new counsel, including former Trump lawyer Marc Kasowitz, has been retained. The appeal argues that evidence was concealed during the original trial. A federal judge has allowed the appeal to proceed, though prosecutors say the filing may be procedurally late."
+    },
+    {
+      "id": 67646,
+      "headline": "CNN's Dana Bash Calls White House Reporters from Right-Wing Outlets 'Conservative Activists'",
+      "url": "https://www.thegatewaypundit.com/2026/12/pure-projection-cnns-dana-bash-says-white-house/",
+      "sources": [
+        "The Gateway Pundit",
+        "The Post Millennial",
+        "Twitchy"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Culture war",
+      "hook": "CNN's Dana Bash calls right\u2011wing reporters \u2018activists\u2019",
+      "thread_id": "1587834826260742236",
+      "score": 12.0,
+      "summary": "CNN political reporter Dana Bash said on a podcast that journalists from right\u2011leaning outlets in the White House press pool act as \"conservative activists.\" She made the comment during a conversation with commentator Ana Navarro. The remark has drawn criticism from right\u2011wing media, which accuse Bash of partisan bias. The exchange highlights ongoing tensions over media access and perceived partisanship in the White House press corps."
+    },
+    {
+      "id": 68122,
+      "headline": "80-Year-Old Driver Crashes SUV Through Colorado Hobby Lobby Store, Injuring Three",
+      "url": "https://www.1011now.com/2026/12/30/car-travels-nearly-length-hobby-lobby-crash-3-treated-hospital/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Daily Mail",
+        "NY Post",
+        "Not the Bee",
+        "The Daily Wire",
+        "The Western Journal"
+      ],
+      "outlets": 6,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "80\u2011year\u2011old crashes SUV through Colorado Hobby Lobby",
+      "thread_id": "1587895035163185233",
+      "score": 24.0,
+      "summary": "An 80-year-old driver steered a white SUV into a Hobby Lobby store in Wheat Ridge, Colorado, traveling nearly the length of the aisle. Police reported three people were injured, with two taken to the hospital and one leaving on their own. The incident caused extensive damage to the store's interior and merchandise. Authorities are investigating the cause of the crash."
+    },
+    {
+      "id": 68009,
+      "headline": "Idaho Amazon driver charged with felony sexual battery of a minor",
+      "url": "https://nypost.com/2026/12/30/us-news/amazon-driver-repeatedly-sneaked-into-underage-boys-home-for-sex-court-docs/",
+      "sources": [
+        "NY Post",
+        "The Daily Wire"
+      ],
+      "outlets": 2,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Idaho Amazon driver charged with felony sexual battery of minor",
+      "thread_id": "1587849572334571642",
+      "score": 7.0,
+      "summary": "A 27-year\u2011old Amazon delivery driver in Idaho has been charged with felony sexual battery of a 16\u2011year\u2011old boy after prosecutors say she entered the teen's home repeatedly and engaged in sexual activity. Court documents allege the driver also threatened to report the boy's mother to ICE to keep the abuse hidden. The case is being prosecuted in Idaho, where the age of consent is 18. The allegations raise concerns about employee conduct and immigration\u2011related intimidation tactics."
+    },
+    {
+      "id": 69163,
+      "headline": "Maniac who brutally beat West Hollywood tourist with metal pipe linked to string of vicious attacks across LA",
+      "url": "https://nypost.com/2026/12/30/us-news/west-hollywood-pipe-attack-suspect-linked-to-string-of-la-assaults/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Maniac beats West Hollywood tourist with metal pipe",
+      "thread_id": null,
+      "score": 5.5,
+      "summary": ""
+    },
+    {
+      "id": 67800,
+      "headline": "Google reports theft of code from two Gemini AI models in holiday cyber intrusion",
+      "url": "https://www.huffpost.com/entry/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach_n_6b33c964e4b01dd576d7e305",
+      "sources": [
+        "Breitbart",
+        "Daily Caller",
+        "Fark",
+        "HuffPost",
+        "OAN",
+        "The Hill"
+      ],
+      "outlets": 6,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "Google says holiday hack stole Gemini AI code",
+      "thread_id": "1587834840756256849",
+      "score": 28.0,
+      "summary": "Google disclosed that a hacker accessed a testing environment and stole code from two of its Gemini 4 AI models during a Christmas\u2011time intrusion. The breach was enabled by a compromised employee credential and did not affect unreleased models. Google is working with law enforcement, including the FBI, to investigate and identify the attacker. The incident raises concerns about the security of advanced AI development platforms."
+    },
+    {
+      "id": 68274,
+      "headline": "AI Model Demonstrates Real-World Driving Capability in Test",
+      "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+      "sources": [
+        "Axios",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "AI model drives itself in real\u2011world test",
+      "thread_id": "1587925141638357053",
+      "score": 12.5,
+      "summary": "Researchers used a general-purpose AI model to control a Toyota Corolla on a closed-course test with orange cones. The vehicle achieved a perfect driving score, though at a very slow speed. The experiment challenges assumptions about AI's ability to navigate physical environments. It raises questions about future autonomous vehicle development and safety."
+    },
+    {
+      "id": 64728,
+      "headline": "Minimum wage hikes set for 16 states and Nebraska in early 2027",
+      "url": "https://www.businessinsider.com/where-state-minimum-wages-are-increasing-in-2027-2026-12",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Business Insider",
+        "Fox Business",
+        "KLKN Lincoln"
+      ],
+      "outlets": 4,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "Minimum wage hikes slated for 16 states and Nebraska",
+      "thread_id": "1587109753341874329",
+      "score": 22.5,
+      "summary": "Starting Jan. 1, 2027, minimum wages will rise in 16 states and in Nebraska, affecting over 6 million workers. The changes are driven by state legislation and voter initiatives aimed at boosting earnings. Proponents argue the raises will improve living standards, while critics warn they could increase costs for businesses. The moves are part of broader debates over wage policy ahead of upcoming elections."
+    },
+    {
+      "id": 68036,
+      "headline": "Kering CEO apologizes after likening top Gucci buyers to cows",
+      "url": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark",
+      "sources": [
+        "Fox Business",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "Kering CEO likens Gucci buyers to cows",
+      "thread_id": "1587985327606333501",
+      "score": 10.0,
+      "summary": "Kering CEO Luca de\u202fMeo was recorded describing the brand's highest\u2011spending customers as being \"milked like cows\" and later issued an apology. The remarks, captured in a leaked town\u2011hall video, sparked backlash against the luxury group. Shares of Kering fell in early Paris trading following the incident. The episode highlights sensitivity around language used to describe affluent consumers."
+    },
+    {
+      "id": 66669,
+      "headline": "Lincoln forecast calls for mild temperatures through 2026 with weekend rain",
+      "url": "https://www.1011now.com/2026/12/30/mild-dry-end-2026-wet-windy-part-weekend/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "KLKN Lincoln"
+      ],
+      "outlets": 2,
+      "topic": "World",
+      "category": "Nebraska & local",
+      "hook": "Lincoln forecast: mild temps, rain through 2026",
+      "thread_id": "1587472577004179532",
+      "score": 10.5,
+      "summary": "The weather service reports that high temperatures in Lincoln will remain well above average through the end of 2026, with sunny conditions expected on Tuesday. A high-pressure system will bring sunshine before partly to mostly cloudy skies return by New Year's Eve, and a wet weekend is forecast. Occasional wintry mix and light snow have been observed, but the airport recorded no significant accumulation."
+    },
+    {
+      "id": 69093,
+      "headline": "Nebraska men's basketball defeats New Haven 93-53 as Frager scores 31 points",
+      "url": "https://www.klkntv.com/husker-basketball-connor-essegian-hits-1000-career-points/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "KLKN Lincoln"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Nebraska & local",
+      "hook": "Nebraska men\u2019s basketball blows out New Haven 93\u201153",
+      "thread_id": "1587970453421686785",
+      "score": 10.5,
+      "summary": "Nebraska's No. 20 men's basketball team beat New Haven 93-53. Senior guard Connor Essegian reached the 1,000\u2011point milestone in the first half, while teammate Braden Frager scored 31 points and matched his career\u2011high with eight rebounds. The win continues Nebraska's strong start to the 2025\u201126 season. The performance highlights the team's offensive depth and early-season momentum."
+    },
+    {
+      "id": 69240,
+      "headline": "Nebraska Governor Pillen Rejects Proposal for Expedited Capitol Access for Lobbyists",
+      "url": "https://www.klkntv.com/gov-pillen-opposes-new-proposal-to-expedite-entry-into-the-capitol-for-lobbyists/",
+      "sources": [
+        "KLKN Lincoln",
+        "Nebraska Examiner"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Nebraska & local",
+      "hook": "Gov. Pillen rejects fast\u2011track lobbyist Capitol access",
+      "thread_id": "1587985541415313512",
+      "score": 10.0,
+      "summary": "Governor Jim Pillen publicly opposed a legislative proposal that would allow paid lobbyists to receive expedited security screenings and entry into the Nebraska State Capitol. The proposal was advanced by the Legislature's Executive Board, which voted to negotiate the changes. Pillen argued the measure creates a \"lobbyist loophole\" that gives special privileges to corporate interests over ordinary citizens. The dispute highlights tensions between the executive branch and legislative leaders over lobbying transparency."
+    },
+    {
+      "id": 68329,
+      "headline": "ESPN cuts away from Pop\u2011Tarts Bowl postgame mascot ceremony",
+      "url": "https://www.mediaite.com/media/sports/fans-furious-after-espn-cuts-away-from-pop-tarts-bowl-postgame-mascot-snackrifice/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "NY Post"
+      ],
+      "outlets": 4,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "ESPN cuts away from Pop\u2011Tarts Bowl mascot ceremony",
+      "thread_id": "1587864516866220064",
+      "score": 18.0,
+      "summary": "During the Pop\u2011Tarts Bowl, Oklahoma State defeated Clemson while a planned mascot\u2011eating ceremony was scheduled after the game. ESPN switched the broadcast to the Alamo Bowl before the ceremony aired, directing viewers to ESPN+. The cut left fans unable to see the planned postgame segment, prompting criticism of the network's handling of the event."
+    },
+    {
+      "id": 64625,
+      "headline": "Warriors trade Draymond Green to Wizards for Anthony Davis",
+      "url": "https://nypost.com/2026/12/29/sports/lakers-star-reaction-warriors-trade-anthony-davis/",
+      "sources": [
+        "NY Post",
+        "OAN"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Warriors trade Draymond Green for Anthony Davis",
+      "thread_id": "1587547513341349949",
+      "score": 12.5,
+      "summary": "Golden State sent veteran forward Draymond Green to the Washington Wizards in exchange for All-Star big man Anthony Davis. The deal also moved Moses Moody and Kristaps Porzingis. The trade ends Green's 14-year tenure with the Warriors and adds Davis to a roster already featuring Stephen Curry. Both teams hope the move improves their chances in the Western and Eastern Conferences respectively."
+    },
+    {
+      "id": 68743,
+      "headline": "Travis Kelce flips off Nick Bosa after on-field scuffle during Chiefs win",
+      "url": "https://nypost.com/2026/12/30/sports/nick-bosas-mom-cheryl-mocks-travis-kelce-for-flipping-off-her-son/",
+      "sources": [
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "Travis Kelce flips off Nick Bosa after on\u2011field scuffle",
+      "thread_id": "1587910077136900148",
+      "score": 7.0,
+      "summary": "During the Kansas City Chiefs' victory over the San Francisco 49ers, a scuffle broke out between tight end Travis Kelce and defensive end Nick Bosa. Kelce responded by giving Bosa the middle finger, which was captured on video and quickly spread online. Bosa's mother, Cheryl Bosa, publicly criticized Kelce's gesture. The incident has drawn attention to player conduct and fan reactions in the NFL."
+    },
+    {
+      "id": 64026,
+      "headline": "Nick Cannon faces $6.6\u202fmillion tax lien amid reality show and large family",
+      "url": "https://www.theroot.com/nick-cannon-on-why-he-divorced-mariah-carey-in-new-docu-2000140979",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "Not the Bee",
+        "The Root"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1586490434098692229",
+      "score": 23.0,
+      "summary": "Nick Cannon's new Netflix series \"Raising the Cannons\" debuted this month. At the same time, the IRS disclosed a $6.6\u202fmillion tax lien covering unpaid taxes from 2020\u20112024. Cannon is a father to 12 children with multiple partners, which has drawn public attention. The financial and personal issues are being reported across the media."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}

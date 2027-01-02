@@ -1,0 +1,780 @@
+{
+  "day": "2027-01-01",
+  "generated": "2027-01-01T19:06:10.483978-06:00",
+  "news": [
+    {
+      "id": 71261,
+      "pool": "news",
+      "score": 71.5,
+      "outlets": 14,
+      "left": 4,
+      "center": 3,
+      "right": 7,
+      "both": true,
+      "articles": 17,
+      "recent_outlets": 13,
+      "headline": "U.S. and Israel Conduct Missile and Drone Strikes on Iran",
+      "topic": "World",
+      "summary": "The United States and Israel carried out coordinated missile, aerial and drone attacks against multiple targets in Iran on Friday, as confirmed by President Donald Trump and Israeli officials. Explosions were reported across several Iranian cities, including Tehran. The strikes mark a significant escalation in the ongoing regional conflict and have prompted concerns about possible retaliation. Both governments say the operation targeted Iranian military assets.",
+      "thread_id": "1588709849280155772",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "sources": [
+        "Axios",
+        "Bloomberg",
+        "Breitbart",
+        "Business Insider",
+        "Daily Mail",
+        "Financial Times",
+        "NBC News",
+        "OAN",
+        "PJ Media",
+        "Raw Story",
+        "The American Conservative",
+        "The Daily Wire",
+        "The Hill",
+        "The Western Journal"
+      ]
+    },
+    {
+      "id": 70186,
+      "pool": "news",
+      "score": 70.0,
+      "outlets": 19,
+      "left": 4,
+      "center": 3,
+      "right": 12,
+      "both": true,
+      "articles": 23,
+      "recent_outlets": 2,
+      "headline": "California Supreme Court rejects Gov. Newsom's bid to commute death row sentences",
+      "topic": "Politics",
+      "summary": "Governor Gavin Newsom sought to commute the death sentences of hundreds of inmates in California before leaving office. The state Supreme Court denied the request, citing the requirement that at least four justices approve such commutations. The decision leaves the death row population unchanged and highlights the legal limits on gubernatorial clemency. Victims' families and advocacy groups have voiced strong reactions.",
+      "thread_id": "1588362751548326071",
+      "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+      "sources": [
+        "Breitbart",
+        "CBS News",
+        "Daily Caller",
+        "Daily Mail",
+        "Fox News",
+        "Los Angeles Times",
+        "MS NOW",
+        "NY Post",
+        "NewsNation",
+        "PJ Media",
+        "RedState",
+        "The Daily Beast",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Wall Street Journal",
+        "The Western Journal",
+        "Townhall",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 71264,
+      "pool": "news",
+      "score": 45.0,
+      "outlets": 8,
+      "left": 3,
+      "center": 2,
+      "right": 3,
+      "both": true,
+      "articles": 8,
+      "recent_outlets": 8,
+      "headline": "Explosions reported in multiple Iranian cities amid U.S. strike considerations",
+      "topic": "Politics",
+      "summary": "Explosions were heard in Tehran, Mashhad and other Iranian cities. U.S. officials are debating new strikes against Iran as President Trump signals possible action. Democrats are poised to take control of the House and Senate. The events raise the risk of wider regional conflict.",
+      "thread_id": "1588694897634840681",
+      "url": "https://www.newsnationnow.com/politics/explosions-iran-reports-us-strikes/",
+      "sources": [
+        "AlterNet",
+        "Daily Mail",
+        "Financial Times",
+        "MS NOW",
+        "NewsNation",
+        "Raw Story",
+        "The Gateway Pundit",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 70322,
+      "pool": "news",
+      "score": 43.5,
+      "outlets": 9,
+      "left": 5,
+      "center": 0,
+      "right": 4,
+      "both": true,
+      "articles": 10,
+      "recent_outlets": 5,
+      "headline": "Trump appoints EPA Administrator Lee Zeldin as acting UN ambassador",
+      "topic": "Politics",
+      "summary": "President Donald Trump announced that EPA head Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, replacing Mike Waltz. The appointment was made public on Trump\u2019s Truth Social platform. Zeldin will retain his EPA duties while taking on the diplomatic role. The move occurs amid a broader reshuffling of senior staff in the administration.",
+      "thread_id": "1588317268494917723",
+      "url": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+      "sources": [
+        "ABC News",
+        "Breitbart",
+        "Daily Mail",
+        "NPR",
+        "OAN",
+        "Raw Story",
+        "The American Conservative",
+        "The Daily Beast",
+        "The Independent"
+      ]
+    },
+    {
+      "id": 71036,
+      "pool": "news",
+      "score": 42.5,
+      "outlets": 9,
+      "left": 2,
+      "center": 2,
+      "right": 5,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 4,
+      "headline": "Truck explosion in Manhattan's East Village injures eight people",
+      "topic": "Crime",
+      "summary": "A box truck exploded around 11:30 a.m. on New Year's Day in the East Village neighborhood of Manhattan, injuring at least eight people and causing debris and broken windows. Police say a portable stove inside the vehicle malfunctioned, and investigators are probing the incident. The blast was heard blocks away and prompted a large emergency response. The event raises concerns about safety in densely populated urban areas.",
+      "thread_id": "1588619514281726148",
+      "url": "https://www.dailymail.com/news/article-16405911/explosion-nyc-east-village-residents-screaming.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "BBC News",
+        "Daily Mail",
+        "Mediaite",
+        "OAN",
+        "Raw Story",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The Hill",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 70936,
+      "pool": "news",
+      "score": 41.0,
+      "outlets": 9,
+      "left": 4,
+      "center": 3,
+      "right": 2,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 3,
+      "headline": "U.S. intelligence chiefs warn Congress of Cuba's expanding drone program",
+      "topic": "Military",
+      "summary": "Four senior U.S. intelligence officials sent a declassified letter to congressional leaders outlining Cuba's accelerated development of military drones. The memo notes increased ties with China and describes the program as largely defensive but lacking advanced components. The warning follows a recent U.S. airstrike on a Havana weapons facility. The disclosure is intended to inform lawmakers about potential security implications.",
+      "thread_id": "1588589319298490619",
+      "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+      "sources": [
+        "Axios",
+        "Bloomberg",
+        "Financial Times",
+        "MS NOW",
+        "Mediaite",
+        "NewsNation",
+        "RedState",
+        "The Gateway Pundit",
+        "The Independent"
+      ]
+    },
+    {
+      "id": 68059,
+      "pool": "news",
+      "score": 36.0,
+      "outlets": 8,
+      "left": 1,
+      "center": 1,
+      "right": 6,
+      "both": true,
+      "articles": 8,
+      "recent_outlets": 2,
+      "headline": "Michigan and California Governors Opt Into Federal Scholarship Tax Credit Program",
+      "topic": "Economy",
+      "summary": "Outgoing Michigan Governor Gretchen Whitmer and California Governor Gavin Newsom announced that their states will participate in the federal scholarship tax credit program backed by the Trump administration. Both governors said the move expands education options for students. The decisions have drawn criticism from teachers unions and some members of their own parties, while some school leaders have praised the initiative. The program is part of a broader school\u2011choice effort that allows tax\u2011credit\u2011funded scholarships for private schooling.",
+      "thread_id": "1587835758641946648",
+      "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+      "sources": [
+        "Daily Caller",
+        "Fox News",
+        "MS NOW",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Post Millennial",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 69849,
+      "pool": "news",
+      "score": 36.0,
+      "outlets": 8,
+      "left": 3,
+      "center": 0,
+      "right": 5,
+      "both": true,
+      "articles": 18,
+      "recent_outlets": 2,
+      "headline": "Andy Cohen announces engagement on CNN New Year's Eve Live, sparking on\u2011air jokes",
+      "topic": "Culture",
+      "summary": "During CNN's New Year's Eve Live broadcast, co\u2011host Andy Cohen revealed his engagement to Kevin Sobieski. The announcement was followed by a joke from comedian Dave Chappelle that referenced Cohen's gender, prompting an awkward moment. The segment also included Cohen declaring \"MAGA is dead\" and criticizing other networks' NYE coverage. The broadcast drew attention for its mix of personal news, political commentary, and comedic controversy.",
+      "thread_id": "1588559150336712867",
+      "url": "https://pagesix.com/2026/12/31/entertainment/andy-cohen-admits-he-completely-messed-up-his-proposal-to-kevin-sobieski-during-new-years-eve-2027-show-with-anderson-cooper/",
+      "sources": [
+        "Breitbart",
+        "Daily Caller",
+        "Daily Mail",
+        "Mediaite",
+        "NY Post",
+        "Raw Story",
+        "The Daily Beast",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 71259,
+      "pool": "news",
+      "score": 35.0,
+      "outlets": 6,
+      "left": 1,
+      "center": 1,
+      "right": 4,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 6,
+      "headline": "JetBlue flight makes emergency landing in Fort Lauderdale after nose gear collapse",
+      "topic": "Culture",
+      "summary": "A JetBlue aircraft experienced a nose gear failure while landing at Fort Lauderdale-Hollywood International Airport, prompting an emergency evacuation of passengers. The Federal Aviation Administration issued a ground stop at the airport. No serious injuries were confirmed, though some reports mention minor injuries. The incident highlights safety concerns and operational disruptions at the busy Florida hub.",
+      "thread_id": "1588694846632239156",
+      "url": "https://www.rawstory.com/jetblue-florida/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "Raw Story",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 70842,
+      "pool": "news",
+      "score": 32.5,
+      "outlets": 7,
+      "left": 1,
+      "center": 2,
+      "right": 4,
+      "both": true,
+      "articles": 7,
+      "recent_outlets": 2,
+      "headline": "Louie P\u00e9rez, co\u2011founder of Los Lobos, dies at 73",
+      "topic": "Culture",
+      "summary": "Louie P\u00e9rez, co\u2011founder of the Grammy\u2011winning band Los Lobos, died at age 73. The band announced his death on New Year's Eve and posted a tribute on social media. P\u00e9rez was known for the group's hit cover of \u201cLa Bamba\u201d and a five\u2011decade music career. His passing is being noted across major news outlets.",
+      "thread_id": "1588589161722417226",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "BBC News",
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "The Daily Beast"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 71152,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "10 More Realistic New Year\u2019s Resolutions",
+      "topic": "Politics",
+      "summary": "It's that time of year again, when people set new goals they will fail miserably to achieve in the coming year. By simply setting more realistic goals, you can save yourself the inevitable disappointment.",
+      "thread_id": "1588649619666108468",
+      "url": "https://babylonbee.com/news/10-more-realistic-new-years-resolutions/",
+      "sources": [
+        "The Babylon Bee"
+      ]
+    },
+    {
+      "id": 71196,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "School Bullies Now Shaking Kids Upside Down To Get Their SpaceX Shares To Drop Out",
+      "topic": "Culture",
+      "summary": "SPRINGFIELD, OH \u2014 Local middle school administrators reported a sharp uptick in recess-related financial extortion, as traditional lunch-money bullies have begun hoisting smaller students by their ankles and shaking them vigorously until their newly acquired SpaceX shares fall out.",
+      "thread_id": "1588664808482545706",
+      "url": "https://babylonbee.com/news/school-bullies-now-shaking-kids-upside-down-to-get-their-spacex-shares-to-drop-out/",
+      "sources": [
+        "The Babylon Bee"
+      ]
+    },
+    {
+      "id": 70518,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Sweating, Crying Anderson Cooper Admits New Year\u2019s Eve Ayahuasca Was Bad Idea",
+      "topic": "Politics",
+      "summary": "NEW YORK\u2014Moments after he confused viewers by loudly counting down from 10 at 8:30 p.m., a sweating, crying Anderson Cooper admitted Thursday evening that taking ayahuasca during CNN\u2019s annual New Year\u2019s Eve Live broadcast was a bad idea. \u201cShit, shit, shit\u2014I never should have let [Andy] Cohen talk me into this,\u201d the sobbing, vomit-covered news [\u2026] The post Sweating, Crying Anderson Cooper Admits New Year\u2019s Eve Ayahuasca Was Bad Idea appeared...",
+      "thread_id": "1588559603853959180",
+      "url": "https://theonion.com/sweating-crying-anderson-cooper-admits-new-years-eve-ayahuasca-was-bad-idea/",
+      "sources": [
+        "The Onion"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 71261,
+      "headline": "U.S. and Israel Conduct Missile and Drone Strikes on Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "sources": [
+        "Axios",
+        "Bloomberg",
+        "Breitbart",
+        "Business Insider",
+        "Daily Mail",
+        "Financial Times",
+        "NBC News",
+        "OAN",
+        "PJ Media",
+        "Raw Story",
+        "The American Conservative",
+        "The Daily Wire",
+        "The Hill",
+        "The Western Journal"
+      ],
+      "outlets": 14,
+      "topic": "World",
+      "category": null,
+      "hook": "Iran Under Fire: US Strikes Escalate",
+      "thread_id": "1588709849280155772",
+      "score": 71.5,
+      "summary": "The United States and Israel carried out coordinated missile, aerial and drone attacks against multiple targets in Iran on Friday, as confirmed by President Donald Trump and Israeli officials. Explosions were reported across several Iranian cities, including Tehran. The strikes mark a significant escalation in the ongoing regional conflict and have prompted concerns about possible retaliation. Both governments say the operation targeted Iranian military assets."
+    },
+    {
+      "id": 70322,
+      "headline": "Trump appoints EPA Administrator Lee Zeldin as acting UN ambassador",
+      "url": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+      "sources": [
+        "ABC News",
+        "Breitbart",
+        "Daily Mail",
+        "NPR",
+        "OAN",
+        "Raw Story",
+        "The American Conservative",
+        "The Daily Beast",
+        "The Independent"
+      ],
+      "outlets": 9,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Trump's EPA Guy Becomes UN Envoy",
+      "thread_id": "1588317268494917723",
+      "score": 43.5,
+      "summary": "President Donald Trump announced that EPA head Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, replacing Mike Waltz. The appointment was made public on Trump\u2019s Truth Social platform. Zeldin will retain his EPA duties while taking on the diplomatic role. The move occurs amid a broader reshuffling of senior staff in the administration."
+    },
+    {
+      "id": 71036,
+      "headline": "Truck explosion in Manhattan's East Village injures eight people",
+      "url": "https://www.dailymail.com/news/article-16405911/explosion-nyc-east-village-residents-screaming.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "BBC News",
+        "Daily Mail",
+        "Mediaite",
+        "OAN",
+        "Raw Story",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The Hill",
+        "Washington Examiner"
+      ],
+      "outlets": 9,
+      "topic": "Crime",
+      "category": null,
+      "hook": "Manhattan Truck Blast Shocks Midtown",
+      "thread_id": "1588619514281726148",
+      "score": 42.5,
+      "summary": "A box truck exploded around 11:30 a.m. on New Year's Day in the East Village neighborhood of Manhattan, injuring at least eight people and causing debris and broken windows. Police say a portable stove inside the vehicle malfunctioned, and investigators are probing the incident. The blast was heard blocks away and prompted a large emergency response. The event raises concerns about safety in densely populated urban areas."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 70591,
+      "headline": "Bench-clearing brawl erupts in final minute of Texas Bowl between Missouri and Baylor",
+      "url": "https://nypost.com/2026/12/31/sports/texas-bowl-ends-in-nasty-brawl-that-sees-players-helmet-stomped-on/",
+      "sources": [
+        "Breitbart",
+        "Fox News",
+        "NY Post",
+        "RedState",
+        "The Daily Wire",
+        "The Gateway Pundit"
+      ],
+      "outlets": 6,
+      "topic": "Crime",
+      "category": "Sports meets politics",
+      "hook": "Brawl erupts in Texas Bowl's final minute",
+      "thread_id": "1588573989809422420",
+      "score": 29.0,
+      "summary": "Missouri defeated Baylor 31-28 in the Texas Bowl, but the game ended with a bench\u2011clearing brawl as eight players were ejected. Video shows a Baylor player stomping on a Missouri opponent's head area. Both teams issued apologies and the incident is under review by the conference. The brawl raises concerns about player conduct and safety in college football."
+    },
+    {
+      "id": 69584,
+      "headline": "Trump administration sets 35% tariff on Canadian cars and auto parts",
+      "url": "https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/",
+      "sources": [
+        "Breitbart",
+        "NY Post",
+        "PJ Media",
+        "Reason",
+        "RedState"
+      ],
+      "outlets": 5,
+      "topic": "Economy",
+      "category": "Politics fails & gaffes",
+      "hook": "Trump slaps 35% tariff on Canadian cars",
+      "thread_id": "1588287472024944742",
+      "score": 19.0,
+      "summary": "The White House announced a 35% tariff on passenger vehicles and automotive parts imported from Canada, replacing an earlier threat of a 50% rate. The measure is part of an ongoing trade dispute between the United States and Canada. The tariff will take effect within a week of its publication in the Federal Register. Officials say it is intended to address trade imbalances and protect U.S. industry."
+    },
+    {
+      "id": 70970,
+      "headline": "Incoming House Speaker Hakeem Jeffries urges pause on advanced AI development",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "sources": [
+        "Axios",
+        "Financial Times",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Tech",
+      "category": "Politics fails & gaffes",
+      "hook": "Jeffries pauses AI, fearing Skynet takeover",
+      "thread_id": "1588679791580676198",
+      "score": 18.5,
+      "summary": "Incoming House speaker Hakeem Jeffries said the United States should pause the deployment of advanced artificial\u2011intelligence models to protect public safety and humanity. He made the remarks as Democrats are poised to take control of Congress. Jeffries cited recent incidents of rogue AI behavior and concerns about an economic bubble. The call comes amid broader discussions about AI regulation."
+    },
+    {
+      "id": 69397,
+      "headline": "VP JD Vance pressured to comment on Trump\u2019s Cuba strikes",
+      "url": "https://nypost.com/2027/01/01/us-news/jd-vance-marco-rubio-lead-large-republican-2028-bench-jostling-to-claim-trumps-crown/",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "Raw Story",
+        "The Independent"
+      ],
+      "outlets": 4,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "V.P. Vance dodges answering on Cuba strikes",
+      "thread_id": "1588197028612284589",
+      "score": 21.0,
+      "summary": "Former Trump aide Caroline Sunshine posted a video demanding Vice President JD Vance either publicly support President Trump\u2019s recent strikes on Cuba or resign. Vance has not issued a statement, citing a desire to distance himself from the operation. The demand has sparked debate within the MAGA wing and raised questions about Vance\u2019s positioning ahead of a potential 2028 presidential run. The controversy underscores intra\u2011party tensions over foreign\u2011policy decisions."
+    },
+    {
+      "id": 70940,
+      "headline": "DWTS dancer Val Chmerkovskiy confronts masked intruders at home while nude",
+      "url": "https://pagesix.com/2027/01/01/celebrity-news/shocking-moment-dwts-star-val-chmerkovskiy-chases-down-home-intruders-while-naked/",
+      "sources": [
+        "Daily Mail",
+        "Mediaite",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "DWTS star fends off masked intruders\u2014while naked",
+      "thread_id": "1588634530011418696",
+      "score": 16.0,
+      "summary": "Val Chmerkovskiy, a professional dancer on Dancing with the Stars, reported that masked intruders entered his Los Angeles home while he was nude. He chased them away as his wife Jenna Johnson and their young son slept. The incident adds to recent reports of celebrity home invasions in the area. It highlights concerns about personal security for public figures."
+    },
+    {
+      "id": 70590,
+      "headline": "Anthropic acknowledges accidental transfer of user data to anti\u2011fraud vendor",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "sources": [
+        "Breitbart",
+        "Business Insider",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "Anthropic accidentally leaks user data to fraud firm",
+      "thread_id": "1588634464974798912",
+      "score": 14.5,
+      "summary": "Anthropic disclosed that it unintentionally sent two years of user data to Sift, a third\u2011party anti\u2011fraud vendor. The company said the error was discovered during a review of its privacy practices and it will audit its data handling and vendor relationships. The incident raises concerns about user consent and data security in AI services."
+    },
+    {
+      "id": 69276,
+      "headline": "Nirvana bassist Krist Novoselic warns youth that socialism is misunderstood",
+      "url": "https://www.foxnews.com/media/nirvana-co-founder-mocks-socialism-hipster-thing-us-activists-politicians",
+      "sources": [
+        "Breitbart",
+        "Fox News",
+        "The Gateway Pundit",
+        "Twitchy"
+      ],
+      "outlets": 4,
+      "topic": "Politics",
+      "category": "Culture war",
+      "hook": "Novak bassist slams socialism to clueless youth",
+      "thread_id": "1588272193689755837",
+      "score": 15.5,
+      "summary": "Krist Novoselic, former bassist of Nirvana, told media that many young Americans view socialism as fashionable but lack knowledge of its historical outcomes in East Germany and the Soviet Union. He expressed concern that this misunderstanding could influence political discourse. The comments were reported by several news outlets. The remarks highlight ongoing cultural debates over left\u2011wing ideas in the United States."
+    },
+    {
+      "id": 64625,
+      "headline": "Warriors trade Draymond Green to Wizards for Anthony Davis",
+      "url": "https://nypost.com/2026/12/31/sports/warriors-to-retire-draymond-greens-jersey/",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Warriors trade Draymond for Anthony Davis",
+      "thread_id": "1587547513341349949",
+      "score": 11.0,
+      "summary": "Golden State sent veteran forward Draymond Green to the Washington Wizards in exchange for All-Star big man Anthony Davis. The deal also moved Moses Moody and Kristaps Porzingis. The trade ends Green's 14-year tenure with the Warriors and adds Davis to a roster already featuring Stephen Curry. Both teams hope the move improves their chances in the Western and Eastern Conferences respectively."
+    },
+    {
+      "id": 70510,
+      "headline": "Florida man clings to SUV roof as woman drives with his children",
+      "url": "https://www.mediaite.com/media/news/watch-wild-video-of-florida-man-clinging-to-roof-off-car-with-his-kids-inside-being-driven-by-woman-he-just-met/",
+      "sources": [
+        "Mediaite",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "Florida man clings to SUV roof, kids in back",
+      "thread_id": "1588634514928967873",
+      "score": 11.0,
+      "summary": "A woman who traveled to Florida met a man and then drove off in an SUV with his children inside while he clung to the vehicle's roof. Police reported the vehicle reached about 45 mph. The incident was captured on video that quickly spread online. Authorities are investigating and the woman faces charges."
+    },
+    {
+      "id": 70642,
+      "headline": "Tesla showcases new Optimus humanoid robots in soccer demonstration",
+      "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+      "sources": [
+        "Business Insider",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "Tesla's Optimus robots play soccer for show",
+      "thread_id": "1588589264848031748",
+      "score": 11.0,
+      "summary": "Tesla released video footage of its latest Optimus Gen 3 humanoid robots performing tasks such as picking up objects, entering a vehicle, and playing a soccer match. The demonstration highlights the company's progress in advanced robotics and its potential applications. The showcase draws attention from both technology observers and investors as Tesla expands beyond electric vehicles."
+    },
+    {
+      "id": 70987,
+      "headline": "Georgia Bulldogs face BYU Cougars in College Football Playoff quarterfinal",
+      "url": "https://www.foxnews.com/outkick-sports/inside-byus-atlanta-invasion-family-football-waffle-house-dream-taking-down-georgia",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Georgia vs. BYU CFP showdown draws political hype",
+      "thread_id": "1588604375599808726",
+      "score": 11.0,
+      "summary": "The No. 1 ranked Georgia Bulldogs will play the No. 8 BYU Cougars in the Peach Bowl, a College Football Playoff quarterfinal on New Year's Day. Georgia enters as a heavy favorite due to its dominant defense, while BYU supporters travel to Atlanta hoping for an upset. The game determines which team advances to the national semifinal. The matchup draws national attention as part of the 2026-27 CFP schedule."
+    },
+    {
+      "id": 70381,
+      "headline": "Tornadoes reported in Southern California amid severe storm system",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        "BBC News",
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Southern California tornadoes freak out residents",
+      "thread_id": "1588649555329810554",
+      "score": 13.5,
+      "summary": "The National Weather Service is investigating reports of tornadoes that touched down in the Los Angeles area, including Altadena and Oxnard, as a powerful storm brings heavy rain, high winds, and flooding risk to Southern California. Multiple outlets documented video footage and damage, and emergency crews are responding to the events. The unusual occurrence of tornadoes in a region not prone to such weather highlights concerns about climate impacts and public safety."
+    },
+    {
+      "id": 69911,
+      "headline": "Schwarzenegger family tensions surface as half\u2011sibling Joseph Baza absent from holiday photos",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16403517/chris-Pratt-katherine-schwarzenegger-coparenting-anna-faris.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Schwarzenegger family drama erupts over holiday photos",
+      "thread_id": "1588227157849547025",
+      "score": 9.0,
+      "summary": "Arnold Schwarzenegger's son Joseph Baena, born from an affair with the family's former housekeeper, was not present in recent family Christmas photos shared by his half\u2011sister Katherine Schwarzenegger. The images, posted on Instagram, show Katherine and her husband Chris Pratt with other siblings, highlighting a continued rift within the family. The absence underscores ongoing personal dynamics that have attracted media attention. The story is notable for its focus on a high\u2011profile celebrity family and public interest in their private relationships."
+    },
+    {
+      "id": 69980,
+      "headline": "Travis Kelce and Taylor Swift's 2026 wedding draws mixed media coverage",
+      "url": "https://www.dailymail.com/lifestyle/love-sex/article-16405851/most-googled-celebrity-weddings-taylor-swift-travis-kelce.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Kelce\u2011Swift 2026 wedding fuels media frenzy",
+      "thread_id": "1588619465929531605",
+      "score": 8.5,
+      "summary": "NFL star Travis Kelce and pop singer Taylor Swift married on July 3, 2026. Media outlets reported differing angles on the event, including a claim that Kelce was omitted from an NFL honor and that their wedding was not the most searched in the year. The coverage highlights the couple's high public profile and the intersection of sports, entertainment, and media attention."
+    },
+    {
+      "id": 69585,
+      "headline": "States Enact New Laws on Transgender Sports, AI Oversight and Gun Regulation in 2027",
+      "url": "https://nypost.com/2027/01/01/us-news/ny-ushers-in-new-year-with-laws-imposing-oversight-of-ai-big-tech/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "States pass new laws on trans sports, AI, guns",
+      "thread_id": "1588649540322590751",
+      "score": 5.0,
+      "summary": "At the start of 2027, several states are implementing laws passed in the recent midterm elections. Measures include restrictions on transgender athletes' participation in sports, increased oversight of artificial intelligence and major tech platforms, and new gun regulations. The legislation reflects ongoing cultural and technological debates and will affect voters, athletes, tech companies, and public safety. Legal challenges are already pending in some states."
+    },
+    {
+      "id": 71259,
+      "headline": "JetBlue flight makes emergency landing in Fort Lauderdale after nose gear collapse",
+      "url": "https://www.rawstory.com/jetblue-florida/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "Raw Story",
+        "The Gateway Pundit"
+      ],
+      "outlets": 6,
+      "topic": "Culture",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1588694846632239156",
+      "score": 35.0,
+      "summary": "A JetBlue aircraft experienced a nose gear failure while landing at Fort Lauderdale-Hollywood International Airport, prompting an emergency evacuation of passengers. The Federal Aviation Administration issued a ground stop at the airport. No serious injuries were confirmed, though some reports mention minor injuries. The incident highlights safety concerns and operational disruptions at the busy Florida hub."
+    },
+    {
+      "id": 70609,
+      "headline": "Trump vows 2027 will be 'greatest year' in U.S. history in New Year's video",
+      "url": "https://nypost.com/2027/01/01/us-news/trump-pledges-to-make-2027-the-greatest-year-in-us-history-in-nye-message/",
+      "sources": [
+        "NY Post",
+        "NewsNation",
+        "OAN"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1588589256618807427",
+      "score": 12.0,
+      "summary": "President Donald Trump released a New Year's Eve video pledging to make 2027 the greatest year in American history. He promised a bold agenda to address rising healthcare costs and crime. The message comes as a new Congress, controlled by Democrats, prepares to begin its term. The pledge signals the administration's policy priorities for the upcoming year."
+    },
+    {
+      "id": 70936,
+      "headline": "U.S. intelligence chiefs warn Congress of Cuba's expanding drone program",
+      "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+      "sources": [
+        "Axios",
+        "Bloomberg",
+        "Financial Times",
+        "MS NOW",
+        "Mediaite",
+        "NewsNation",
+        "RedState",
+        "The Gateway Pundit",
+        "The Independent"
+      ],
+      "outlets": 9,
+      "topic": "Military",
+      "category": "Tech & AI",
+      "hook": "",
+      "thread_id": "1588589319298490619",
+      "score": 41.0,
+      "summary": "Four senior U.S. intelligence officials sent a declassified letter to congressional leaders outlining Cuba's accelerated development of military drones. The memo notes increased ties with China and describes the program as largely defensive but lacking advanced components. The warning follows a recent U.S. airstrike on a Havana weapons facility. The disclosure is intended to inform lawmakers about potential security implications."
+    },
+    {
+      "id": 68523,
+      "headline": "Major retailers and services announce holiday hours for New Year's Day 2027",
+      "url": "https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed/",
+      "sources": [
+        "NY Post",
+        "The Hill"
+      ],
+      "outlets": 2,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1588287394124275845",
+      "score": 7.0,
+      "summary": "Several major retailers, grocery chains, restaurants, banks and government agencies have released their opening and closing schedules for New Year's Day 2027. The information includes stores such as Walmart, Target, Costco, Whole Foods, as well as services like USPS and CVS. Consumers can use the listings to plan errands and holiday shopping. The announcements affect shoppers nationwide as they decide where to shop on the holiday."
+    },
+    {
+      "id": 71190,
+      "headline": "Lincoln and Omaha welcome first babies of 2027 at midnight",
+      "url": "https://www.1011now.com/2027/01/01/lincolns-first-baby-2027-born-bryan-medical-center/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "KETV Omaha"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1588679798333382717",
+      "score": 10.5,
+      "summary": "Bryan Medical Center in Lincoln reported the birth of the city's first baby of 2027 early Friday morning, just after midnight. In Omaha, a couple welcomed a baby boy exactly at midnight on New Year's Day. Both births were noted by local news outlets as the first deliveries of the new year in their respective cities. The events highlight local hospital activity at the start of 2027."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}

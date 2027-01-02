@@ -1,0 +1,742 @@
+{
+  "day": "2026-12-24",
+  "generated": "2026-12-24T19:06:28.613597-06:00",
+  "news": [
+    {
+      "id": 60586,
+      "pool": "news",
+      "score": 47.5,
+      "outlets": 10,
+      "left": 7,
+      "center": 2,
+      "right": 1,
+      "both": true,
+      "articles": 13,
+      "recent_outlets": 5,
+      "headline": "Trump signs $1.4\u202ftrillion farm bill, delaying SNAP cuts and expanding ethanol",
+      "topic": "Politics",
+      "summary": "President Donald Trump signed a five\u2011year farm bill worth $1.4\u202ftrillion, the first comprehensive farm bill since 2018. The legislation reauthorizes farm programs, delays planned cuts to the Supplemental Nutrition Assistance Program (SNAP) for two years, and permits year\u2011round sales of E15 ethanol gasoline. It also restores country\u2011of\u2011origin labeling for beef and includes provisions for crop insurance and farm loan limits. The bill passed with bipartisan support in Congress.",
+      "thread_id": "1585298317338738719",
+      "url": "https://www.oann.com/newsroom/trump-signs-sweeping-1-4t-farm-bill-addressing-agriculture-food-and-rural-development/",
+      "sources": [
+        "Bloomberg",
+        "CBS News",
+        "MS NOW",
+        "Mediaite",
+        "NBC News",
+        "OAN",
+        "Raw Story",
+        "The Hill",
+        "The New York Times",
+        "Truthout"
+      ]
+    },
+    {
+      "id": 57152,
+      "pool": "news",
+      "score": 47.5,
+      "outlets": 9,
+      "left": 1,
+      "center": 1,
+      "right": 7,
+      "both": true,
+      "articles": 10,
+      "recent_outlets": 7,
+      "headline": "PETA asks NORAD to remove reindeer imagery from its annual Santa Tracker",
+      "topic": "Culture",
+      "summary": "Animal rights group People for the Ethical Treatment of Animals (PETA) has publicly requested that NORAD stop depicting reindeer in its yearly Santa Tracker display and consider an electric sleigh instead. NORAD, which tracks Santa's journey each Christmas Eve, responded that inquiries about the reindeer are referred to the North Pole. The request highlights a clash between animal\u2011rights advocacy and a long\u2011standing holiday tradition. The debate raises questions about the role of symbolic animal images in public media.",
+      "thread_id": "1584210678405664819",
+      "url": "https://redstate.com/nick-arama/2026/12/24/peta-registers-a-complaint-about-the-reindeer-santa-and-the-people-of-nyc-respond-n2210831",
+      "sources": [
+        "Fox News",
+        "NY Post",
+        "OAN",
+        "Raw Story",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Western Journal",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 61406,
+      "pool": "news",
+      "score": 37.0,
+      "outlets": 9,
+      "left": 2,
+      "center": 2,
+      "right": 5,
+      "both": true,
+      "articles": 11,
+      "recent_outlets": 0,
+      "headline": "Hillary Clinton Says She Accidentally Left Daughter Chelsea Behind in Moscow",
+      "topic": "Politics",
+      "summary": "Former Secretary of State Hillary Clinton told journalist Kara Swisher that a motorcade in Moscow once departed without her daughter Chelsea, a mishap she likened to the film Home\u202fAlone. She also warned that the United States could consider military action against Cuba within weeks and described artificial intelligence as \"alien intelligence\" that needs regulation. The remarks were made during a podcast interview and have been reported by multiple outlets. The story draws attention to both a personal anecdote and Clinton's views on foreign policy and emerging technology.",
+      "thread_id": "1585418500384624725",
+      "url": "https://www.dailymail.com/news/article-16392125/hillary-clinton-left-chelsea-daughter-kremlin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "HuffPost",
+        "NY Post",
+        "NewsNation",
+        "RedState",
+        "The Hill",
+        "The Independent",
+        "Townhall",
+        "Twitchy"
+      ]
+    },
+    {
+      "id": 59457,
+      "pool": "news",
+      "score": 37.0,
+      "outlets": 8,
+      "left": 6,
+      "center": 1,
+      "right": 1,
+      "both": true,
+      "articles": 11,
+      "recent_outlets": 2,
+      "headline": "Trump administration agrees to sell historic Red Cross headquarters to presidential library foundation",
+      "topic": "Politics",
+      "summary": "The General Services Administration confirmed a deal for President Donald Trump's library foundation to purchase the American Red Cross's Washington, D.C., headquarters for $25\u202fmillion. The Red Cross says it was not consulted about the sale. Democratic lawmakers have criticized the transaction as potentially improper. The sale raises questions about federal property disposition and nonprofit asset protection.",
+      "thread_id": "1584739198802460683",
+      "url": "https://www.rawstory.com/jen-psaki-2678832916/",
+      "sources": [
+        "AlterNet",
+        "Breitbart",
+        "MS NOW",
+        "Raw Story",
+        "The Atlantic",
+        "The Daily Beast",
+        "The Hill",
+        "The Independent"
+      ]
+    },
+    {
+      "id": 62904,
+      "pool": "news",
+      "score": 31.0,
+      "outlets": 6,
+      "left": 1,
+      "center": 0,
+      "right": 5,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 4,
+      "headline": "Delta Airbus A321 slides off taxiway at Minneapolis\u2011St. Paul Airport on Christmas Eve",
+      "topic": "Politics",
+      "summary": "A Delta Air Lines Airbus A321 carrying about 196 passengers slid off an icy taxiway at Minneapolis\u2011St. Paul International Airport on the morning of Christmas Eve. The aircraft was bound for Seattle and was cleared for takeoff when the incident occurred. No injuries were reported, and the plane was safely evacuated. The event highlights the challenges of winter weather on airline operations during the holiday travel period.",
+      "thread_id": "1585750458469711935",
+      "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "The Daily Wire",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 60874,
+      "pool": "news",
+      "score": 29.5,
+      "outlets": 7,
+      "left": 2,
+      "center": 0,
+      "right": 5,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 0,
+      "headline": "Actor and director Clint Eastwood dies at 96",
+      "topic": "Culture",
+      "summary": "Clint Eastwood, the Oscar\u2011winning actor and filmmaker, died at his home in Carmel, California, at age 96. A family spokesperson confirmed the death. Eastwood's career spanned over seven decades, including iconic roles and acclaimed directing work. His passing marks the loss of a major figure in American cinema.",
+      "thread_id": "1585297375604506668",
+      "url": "https://www.thedailybeast.com/clint-eastwoods-cause-of-death-confirmed",
+      "sources": [
+        "Daily Kos",
+        "Fox News",
+        "NY Post",
+        "RealClearPolitics",
+        "The American Spectator",
+        "The Daily Beast",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 62264,
+      "pool": "news",
+      "score": 29.5,
+      "outlets": 7,
+      "left": 2,
+      "center": 0,
+      "right": 5,
+      "both": true,
+      "articles": 9,
+      "recent_outlets": 0,
+      "headline": "Miami Heat dancer collapses during halftime show, team says she is awake and alert",
+      "topic": "Culture",
+      "summary": "During a Christmas-themed halftime performance at a Miami Heat game, a dancer experienced a medical emergency and collapsed on the court. Teammates assisted her and she was taken off the floor on a stretcher. The Heat organization posted that she is now awake, alert, and under medical evaluation. The incident has drawn attention on social media and news outlets.",
+      "thread_id": "1585660340996149331",
+      "url": "https://www.dailymail.com/sport/nba/article-16392351/miami-heat-cheerleader-collapse-halftime.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "HuffPost",
+        "NY Post",
+        "The Daily Beast",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 61987,
+      "pool": "news",
+      "score": 27.5,
+      "outlets": 6,
+      "left": 1,
+      "center": 1,
+      "right": 4,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 1,
+      "headline": "CIA Director John Ratcliffe confronts FHFA chief Bill Pulte at Mar-a\u2011Lago",
+      "topic": "Politics",
+      "summary": "CIA Director John Ratcliffe and Federal Housing Finance Agency Director Bill Pulte had a heated exchange at President Trump's Mar\u2011a\u2011Lago club, witnessed by senior officials. The clash reportedly involved Ratcliffe threatening to \"destroy\" Pulte over alleged criticism of him to the president. The incident highlights internal tensions within the Trump administration. It is being reported by multiple outlets across the political spectrum.",
+      "thread_id": "1585448775940440116",
+      "url": "https://www.thedailybeast.com/trump-goons-vicious-mar-a-lago-catfight-revealed",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "NY Post",
+        "RedState",
+        "The Daily Beast",
+        "The Hill"
+      ]
+    },
+    {
+      "id": 62235,
+      "pool": "news",
+      "score": 27.5,
+      "outlets": 6,
+      "left": 4,
+      "center": 1,
+      "right": 1,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 1,
+      "headline": "Federal judge dismisses lawsuit challenging Trump presidential library in Miami",
+      "topic": "Politics",
+      "summary": "A federal judge in Florida ruled that Miami residents and a local nonprofit lack standing to sue over a state land donation for a planned Trump presidential library and museum. The decision clears the way for construction of a 47\u2011story tower on the site. The case highlights procedural hurdles for community groups seeking to block development projects. The outcome may affect future challenges to government\u2011backed projects.",
+      "thread_id": "1585661363748085871",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+      "sources": [
+        "ABC News",
+        "Breitbart",
+        "HuffPost",
+        "MS NOW",
+        "The Hill",
+        "The New York Times"
+      ]
+    },
+    {
+      "id": 62446,
+      "pool": "news",
+      "score": 26.5,
+      "outlets": 6,
+      "left": 3,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 1,
+      "headline": "Former Senator Ben Sasse Responds to Trump's Graveyard Post Amid Cancer Treatment",
+      "topic": "Politics",
+      "summary": "Former Nebraska Republican Senator Ben Sasse, who announced he has terminal stage\u20114 cancer, posted a sarcastic reply on X after President Donald Trump shared an AI\u2011generated image depicting Sasse among a \"graveyard\" of political rivals. Sasse's response referenced his ongoing participation in a clinical trial for an experimental cancer drug. The exchange highlights tensions between Trump and members of his own party who have criticized him. It also draws public attention to Sasse's health situation and the use of AI imagery in political attacks.",
+      "thread_id": "1585661405678276689",
+      "url": "https://www.mediaite.com/online/ben-sasse-fires-back-in-long-holiday-message-after-trump-puts-him-in-graveyard-post-not-dead-yet/",
+      "sources": [
+        "Mediaite",
+        "NY Post",
+        "The Daily Beast",
+        "The Independent",
+        "Twitchy",
+        "Washington Examiner"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 62291,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Member of Congress Lovingly Fills Family\u2019s Stockings With Insider Trading Tips",
+      "topic": "Politics",
+      "summary": "Continue reading this gem The post Member of Congress Lovingly Fills Family\u2019s Stockings With Insider Trading Tips appeared first on HARDTIMES . Mikemark Hibbens (R-Texas) is stuffing his family\u2019s stockings with this year\u2019s hottest gift\u2014 insider stock tips\u2014sources confirmed.",
+      "thread_id": "1585661417808335001",
+      "url": "https://thehardtimes.net/news/member-of-congress-lovingly-fills-familys-stockings-with-insider-trading-tips/",
+      "sources": [
+        "The Hard Times"
+      ]
+    },
+    {
+      "id": 62292,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Man Visiting Parents for Holidays Excited to See How Much Fox News Hosts Have Aged",
+      "topic": "Politics",
+      "summary": "Read more nonsense The post Man Visiting Parents for Holidays Excited to See How Much Fox News Hosts Have Aged appeared first on HARDTIMES . TAMPA, Fla. \u2014 Colorado resident Colin Hoffman, who is visiting his parents\u2019 home in Florida for the holidays, is excited to see...",
+      "thread_id": "1585661423755730977",
+      "url": "https://thehardtimes.net/culture/man-visiting-parents-for-holidays-excited-to-see-how-much-fox-news-hosts-have-aged/",
+      "sources": [
+        "The Hard Times"
+      ]
+    },
+    {
+      "id": 62416,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "A Holiday Gift from TBR!",
+      "topic": "Politics",
+      "summary": "Warning: This post contains photos of cute dogs.",
+      "thread_id": "1585661431158931477",
+      "url": "https://www.borowitzreport.com/p/a-holiday-gift-from-tbr",
+      "sources": [
+        "The Borowitz Report"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 60586,
+      "headline": "Trump signs $1.4\u202ftrillion farm bill, delaying SNAP cuts and expanding ethanol",
+      "url": "https://www.oann.com/newsroom/trump-signs-sweeping-1-4t-farm-bill-addressing-agriculture-food-and-rural-development/",
+      "sources": [
+        "Bloomberg",
+        "CBS News",
+        "MS NOW",
+        "Mediaite",
+        "NBC News",
+        "OAN",
+        "Raw Story",
+        "The Hill",
+        "The New York Times",
+        "Truthout"
+      ],
+      "outlets": 10,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Farm Bill Saves SNAP, Boosts Ethanol",
+      "thread_id": "1585298317338738719",
+      "score": 47.5,
+      "summary": "President Donald Trump signed a five\u2011year farm bill worth $1.4\u202ftrillion, the first comprehensive farm bill since 2018. The legislation reauthorizes farm programs, delays planned cuts to the Supplemental Nutrition Assistance Program (SNAP) for two years, and permits year\u2011round sales of E15 ethanol gasoline. It also restores country\u2011of\u2011origin labeling for beef and includes provisions for crop insurance and farm loan limits. The bill passed with bipartisan support in Congress."
+    },
+    {
+      "id": 57152,
+      "headline": "PETA asks NORAD to remove reindeer imagery from its annual Santa Tracker",
+      "url": "https://redstate.com/nick-arama/2026/12/24/peta-registers-a-complaint-about-the-reindeer-santa-and-the-people-of-nyc-respond-n2210831",
+      "sources": [
+        "Fox News",
+        "NY Post",
+        "OAN",
+        "Raw Story",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Western Journal",
+        "Washington Examiner"
+      ],
+      "outlets": 9,
+      "topic": "Culture",
+      "category": null,
+      "hook": "PETA Demands NORAD Drop Santa Reindeer",
+      "thread_id": "1584210678405664819",
+      "score": 47.5,
+      "summary": "Animal rights group People for the Ethical Treatment of Animals (PETA) has publicly requested that NORAD stop depicting reindeer in its yearly Santa Tracker display and consider an electric sleigh instead. NORAD, which tracks Santa's journey each Christmas Eve, responded that inquiries about the reindeer are referred to the North Pole. The request highlights a clash between animal\u2011rights advocacy and a long\u2011standing holiday tradition. The debate raises questions about the role of symbolic animal images in public media."
+    },
+    {
+      "id": 61406,
+      "headline": "Hillary Clinton Says She Accidentally Left Daughter Chelsea Behind in Moscow",
+      "url": "https://www.dailymail.com/news/article-16392125/hillary-clinton-left-chelsea-daughter-kremlin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "HuffPost",
+        "NY Post",
+        "NewsNation",
+        "RedState",
+        "The Hill",
+        "The Independent",
+        "Townhall",
+        "Twitchy"
+      ],
+      "outlets": 9,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Clinton Claims She Lost Daughter in Moscow",
+      "thread_id": "1585418500384624725",
+      "score": 37.0,
+      "summary": "Former Secretary of State Hillary Clinton told journalist Kara Swisher that a motorcade in Moscow once departed without her daughter Chelsea, a mishap she likened to the film Home\u202fAlone. She also warned that the United States could consider military action against Cuba within weeks and described artificial intelligence as \"alien intelligence\" that needs regulation. The remarks were made during a podcast interview and have been reported by multiple outlets. The story draws attention to both a personal anecdote and Clinton's views on foreign policy and emerging technology."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 61615,
+      "headline": "NORAD launches live Santa tracker for Christmas Eve 2026",
+      "url": "https://www.mirror.co.uk/news/world-news/santa-norad-tracker-christmas-live-38006500",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "BBC News",
+        "Breitbart",
+        "Daily Mail",
+        "KETV Omaha",
+        "Mirror Weird News"
+      ],
+      "outlets": 6,
+      "topic": "Culture",
+      "category": "Tech & AI",
+      "hook": "NORAD rolls out live Santa tracker, because why not?",
+      "thread_id": "1585660096413700187",
+      "score": 21.5,
+      "summary": "NORAD is providing a live online tracker that shows Santa Claus's worldwide route on Christmas Eve. The service lets families follow the reported locations of Santa and his reindeer as they deliver presents. Multiple media outlets are promoting the tracker with photo galleries and live links. The feature highlights NORAD's annual public engagement tradition."
+    },
+    {
+      "id": 62264,
+      "headline": "Miami Heat dancer collapses during halftime show, team says she is awake and alert",
+      "url": "https://www.dailymail.com/sport/nba/article-16392351/miami-heat-cheerleader-collapse-halftime.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "HuffPost",
+        "NY Post",
+        "The Daily Beast",
+        "The Gateway Pundit"
+      ],
+      "outlets": 7,
+      "topic": "Culture",
+      "category": "Weird crime",
+      "hook": "Miami Heat dancer collapses, team says she's \"awake and alert\"",
+      "thread_id": "1585660340996149331",
+      "score": 29.5,
+      "summary": "During a Christmas-themed halftime performance at a Miami Heat game, a dancer experienced a medical emergency and collapsed on the court. Teammates assisted her and she was taken off the floor on a stretcher. The Heat organization posted that she is now awake, alert, and under medical evaluation. The incident has drawn attention on social media and news outlets."
+    },
+    {
+      "id": 58305,
+      "headline": "OpenAI CEO Sam Altman spends $30M on Napa Valley compound and calls for federal AI oversight",
+      "url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/",
+      "sources": [
+        "Business Insider",
+        "Daily Mail",
+        "Mediaite",
+        "NY Post",
+        "The Western Journal"
+      ],
+      "outlets": 5,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "OpenAI CEO drops $30M on Napa estate, then cries for AI oversight",
+      "thread_id": "1584573972350115902",
+      "score": 25.5,
+      "summary": "OpenAI chief Sam Altman has invested about $30\u202fmillion in a Napa Valley estate that includes a reinforced basement and other upgrades. He has also publicly urged the creation of a federal agency to regulate advanced AI systems. The spending and regulatory push have drawn attention from both media and lawmakers. The developments highlight growing concerns about AI safety and the personal security measures of tech leaders."
+    },
+    {
+      "id": 62922,
+      "headline": "Elon Musk calls Rep. Jimmy Panetta a 'traitor' over Starlink investigation request",
+      "url": "https://www.mediaite.com/media/news/elon-musk-blasts-dem-rep-as-traitor-to-the-united-states-after-demand-for-starlink-investigation/",
+      "sources": [
+        "Mediaite",
+        "The Gateway Pundit",
+        "The Hill",
+        "Twitchy"
+      ],
+      "outlets": 4,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Elon Musk calls Rep. Panetta a 'traitor' over Starlink probe",
+      "thread_id": "1585750608697233519",
+      "score": 23.5,
+      "summary": "SpaceX founder Elon Musk publicly accused Democratic Congressman Jimmy Panetta of being a traitor after Panetta urged an investigation into Starlink's use in Ukraine. Musk's remarks were made on social media on Christmas Eve. The exchange highlights tensions between the tech billionaire and a lawmaker over foreign policy and corporate accountability. The incident is drawing attention from both political sides."
+    },
+    {
+      "id": 55010,
+      "headline": "Senate passes bipartisan AI chip export control bills",
+      "url": "https://amgreatness.com/2026/12/24/morning-greatness-trump-warns-china-chip-curbs-could-force-trade-war/",
+      "sources": [
+        "American Greatness",
+        "CBS News",
+        "Financial Times",
+        "NY Post"
+      ],
+      "outlets": 4,
+      "topic": "Tech",
+      "category": "Tech & AI",
+      "hook": "Senate passes bipartisan AI chip export controls, finally",
+      "thread_id": "1584210767249678357",
+      "score": 22.0,
+      "summary": "The U.S. Senate approved a package of bills tightening export controls on advanced AI chips and related equipment. The legislation aims to limit China's access to the technology following concerns raised during a congressional hearing of Nvidia CEO Jensen Huang. The bills cleared the chamber by unanimous consent and will now move to the House for consideration. The move reflects bipartisan worries about national security and supply chain integrity."
+    },
+    {
+      "id": 62294,
+      "headline": "78-Year-Old Alabama Man Sentenced to Life After Attempted Hitman Plot",
+      "url": "https://www.1011now.com/2026/12/24/prosecutors-78-year-old-convicted-beating-wife-tried-hire-someone-finish-job/",
+      "sources": [
+        "10/11 NOW Lincoln",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Crime",
+      "category": "Weird crime",
+      "hook": "78\u2011year\u2011old Alabama man gets life for plotting hitman scheme",
+      "thread_id": "1585661379623395410",
+      "score": 12.0,
+      "summary": "Phillip Loper, 78, was sentenced to life in prison for a violent assault on his wife. Prosecutors say he later tried to hire a hitman from jail to kill her. The case highlights concerns about inmate safety and the seriousness of solicitation of murder. It underscores the legal system's response to domestic violence and murder-for-hire schemes."
+    },
+    {
+      "id": 62240,
+      "headline": "NFL Commissioner Goodell Calls Analyst Troy Aikman Over On-Air Critiques",
+      "url": "https://www.mediaite.com/media/sports/troy-aikman-says-roger-goodell-has-called-me-and-taken-exception-to-on-air-comments/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "Mediaite",
+        "NY Post"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "NFL commissioner Goodell calls out Troy Aikman on\u2011air critiques",
+      "thread_id": "1585675238002135184",
+      "score": 19.5,
+      "summary": "ESPN analyst Troy Aikman said NFL Commissioner Roger Goodell has contacted him to express concern about comments Aikman made during broadcasts. The calls relate to Aikman's criticism of officiating on Monday Night Football. The exchange highlights tension between league leadership and media commentary. It may affect Aikman's role at ESPN and the league's handling of public criticism."
+    },
+    {
+      "id": 62131,
+      "headline": "New Harry Potter TV series premieres as J.K. Rowling faces gender\u2011view controversy",
+      "url": "https://nypost.com/2026/12/23/opinion/jk-rowlings-bravery-amid-transphobe-row-should-be-as-celebrated-as-new-harry-potter/",
+      "sources": [
+        "Fox News",
+        "Mirror Weird News",
+        "NY Post",
+        "Townhall"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "New Harry Potter series sparks gender\u2011view controversy",
+      "thread_id": "1585660604838842430",
+      "score": 17.5,
+      "summary": "HBO released a multi\u2011episode adaptation of J.K. Rowling's first novel, \"Harry Potter and the Philosopher's Stone,\" debuting this Christmas. The launch coincides with renewed public debate over Rowling's statements on gender issues. Media coverage highlights both the show's production and the surrounding cultural discussion. The controversy may affect audience perception and viewership of the series."
+    },
+    {
+      "id": 61987,
+      "headline": "CIA Director John Ratcliffe confronts FHFA chief Bill Pulte at Mar-a\u2011Lago",
+      "url": "https://www.thedailybeast.com/trump-goons-vicious-mar-a-lago-catfight-revealed",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "NY Post",
+        "RedState",
+        "The Daily Beast",
+        "The Hill"
+      ],
+      "outlets": 6,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Ratcliffe confronts FHFA chief at Mar\u2011a\u2011Lago, drama ensues",
+      "thread_id": "1585448775940440116",
+      "score": 27.5,
+      "summary": "CIA Director John Ratcliffe and Federal Housing Finance Agency Director Bill Pulte had a heated exchange at President Trump's Mar\u2011a\u2011Lago club, witnessed by senior officials. The clash reportedly involved Ratcliffe threatening to \"destroy\" Pulte over alleged criticism of him to the president. The incident highlights internal tensions within the Trump administration. It is being reported by multiple outlets across the political spectrum."
+    },
+    {
+      "id": 61867,
+      "headline": "SpaceX admits it limited Ukraine's Starlink access amid concerns over misuse",
+      "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+      "sources": [
+        "CBS News",
+        "NY Post",
+        "PJ Media"
+      ],
+      "outlets": 3,
+      "topic": "World",
+      "category": "Politics fails & gaffes",
+      "hook": "SpaceX admits throttling Ukraine Starlink amid misuse worries",
+      "thread_id": "1585403464350179481",
+      "score": 16.0,
+      "summary": "SpaceX announced that it had placed speed limits on Ukraine's Starlink network after detecting extensive misuse of the service. The restriction, implemented in mid\u2011October, affected the Ukrainian military's communications and drone operations against Russia. The company said the move was necessary to prevent the platform from being used for unauthorized activities. The admission has sparked debate over the role of private tech firms in wartime communications."
+    },
+    {
+      "id": 62981,
+      "headline": "Aaron Rodgers visits family for Christmas weeks after Steelers release",
+      "url": "https://www.foxnews.com/outkick-sports/aaron-rodgers-spends-christmas-week-family-tennessee-steelers-crash-playoff-chase",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "Aaron Rodgers visits family weeks after Steelers cut\u2014Christmas miracle?",
+      "thread_id": "1585765653841973439",
+      "score": 15.5,
+      "summary": "Former Pittsburgh Steelers quarterback Aaron Rodgers was seen at a family Christmas gathering in Franklin, Tennessee. The appearance comes weeks after the Steelers released him following a contentious departure. The visit highlights Rodgers' personal holiday celebrations amid ongoing media attention. It underscores the transition period for both the player and the team."
+    },
+    {
+      "id": 59310,
+      "headline": "Nike ends 19-year partnership with NBA star Kevin Durant",
+      "url": "https://www.dailymail.com/sport/nba/article-16392307/lebron-james-nike-split-rumors.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Money & economy",
+      "hook": "Nike ends 19\u2011year partnership with NBA star Kevin Durant",
+      "thread_id": "1584708758028681237",
+      "score": 12.0,
+      "summary": "Nike announced it has terminated its lifetime partnership with Kevin Durant, ending a 19-year relationship. The decision was reported after Durant's involvement with a competing youth basketball league. The split has sparked widespread discussion across sports and sneaker communities. It highlights the impact of athlete endorsements on brand strategy."
+    },
+    {
+      "id": 62705,
+      "headline": "Texans host Eagles in Thursday Night Football matchup",
+      "url": "https://nypost.com/2026/12/24/betting/prophetx-promo-code-nypbonus-trade-40-get-40-for-texans-vs-eagles/",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Texans host Eagles on Thursday Night Football\u2014politics in the stands",
+      "thread_id": "1585705439192948888",
+      "score": 12.0,
+      "summary": "The Houston Texans will play the Philadelphia Eagles on Thursday Night Football in Week 15. Both teams have losing records, with the Texans at 5-9 and the Eagles at 4-10. The game could affect Houston's slim playoff hopes and offers a late\u2011season contest for fans. Betting lines show the Texans favored by more than a touchdown."
+    },
+    {
+      "id": 62049,
+      "headline": "Samantha Markle launches fundraiser for father Thomas Markle's child pornography defense",
+      "url": "https://pagesix.com/2026/12/24/celebrity-news/meghan-markles-sister-launches-fundraiser-for-dad-thomas-child-porn-legal-battle/",
+      "sources": [
+        "NY Post",
+        "OAN"
+      ],
+      "outlets": 2,
+      "topic": "Courts & Law",
+      "category": "Weird crime",
+      "hook": "Samantha Markle launches fundraiser for dad's child\u2011porn defense",
+      "thread_id": "1585660580637704364",
+      "score": 9.0,
+      "summary": "Thomas Markle Sr., Meghan Markle's father, was arrested in Florida on federal child pornography charges and later faced additional charges in the Philippines. His half-sister Samantha Markle started an online crowdfunding campaign to help pay his legal costs. The case has drawn media attention due to the family's high profile. The fundraiser highlights the legal and financial challenges faced by defendants in federal CSAM cases."
+    },
+    {
+      "id": 62312,
+      "headline": "Obama Foundation's Kwanzaa post sparks backlash from Trump supporters",
+      "url": "https://www.thedailybeast.com/maga-nepo-baby-evita-duffy-alfonso-gets-roasted-for-bizarre-obama-stunt",
+      "sources": [
+        "Mediaite",
+        "Not the Bee",
+        "Raw Story",
+        "The Daily Beast"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Obama Foundation's Kwanzaa post fuels Trump\u2011supporter backlash",
+      "thread_id": "1585675244205510710",
+      "score": 19.5,
+      "summary": "The Obama Foundation posted an educational video about the history of Kwanzaa. Some supporters of former President Donald Trump criticized the post on social media, targeting the foundation and the daughter of Transportation Secretary Sean Duffy who responded to the video. The dispute highlights ongoing cultural and political tensions surrounding holiday observances. The incident draws attention to how political groups use cultural content to signal allegiance."
+    },
+    {
+      "id": 62626,
+      "headline": "Vivek Ramaswamy loaned $65.4M to his own Ohio governor campaign",
+      "url": "https://www.newsnationnow.com/politics/ramaswamy-ohio-governor-race-65-million-loan/",
+      "sources": [
+        "NewsNation",
+        "OAN",
+        "Raw Story"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Money & economy",
+      "hook": "Vivek Ramaswamy loans $65.4M to his own Ohio governor campaign",
+      "thread_id": "1585795761071722637",
+      "score": 18.5,
+      "summary": "Billionaire biotech entrepreneur Vivek Ramaswamy loaned $65.4 million to his own campaign for Ohio governor. The loan was disclosed in a campaign filing on Dec. 10 after he lost the November 3 election. He had previously pledged to contribute at least $30 million to the race. The disclosure raises questions about campaign financing transparency."
+    },
+    {
+      "id": 63051,
+      "headline": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
+      "url": "https://nypost.com/2026/12/24/us-news/pentagon-vows-to-go-on-offense-in-cyberwarfare-enlisting-us-companies-and-ai/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Military",
+      "category": "Money & economy",
+      "hook": "Pentagon vows offensive cyberwarfare, enlisting U.S. firms and AI",
+      "thread_id": null,
+      "score": 5.0,
+      "summary": ""
+    },
+    {
+      "id": 62832,
+      "headline": "Lincoln grocery stores see surge of last\u2011minute shoppers on Christmas Eve",
+      "url": "https://nypost.com/2026/12/24/lifestyle/what-stores-are-open-on-christmas-eve-and-christmas-day-2026/",
+      "sources": [
+        "KLKN Lincoln",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Nebraska & local",
+      "hook": "Lincoln grocery stores see last\u2011minute Christmas Eve shopper surge",
+      "thread_id": "1585826008945393690",
+      "score": 8.5,
+      "summary": "Lincoln, Nebraska grocery stores were crowded on Christmas Eve as shoppers rushed to buy a few items for holiday meals. Shoppers reported making quick trips for side dishes and cookies. The increased foot traffic highlights the demand for food supplies during the holiday season. Store hours remained largely unchanged, with many locations staying open through the evening."
+    },
+    {
+      "id": 62589,
+      "headline": "Princess Kate appears with family at Christmas carol service",
+      "url": "https://www.mirror.co.uk/news/royals/kate-middleton-prince-louis-christmas-38010303",
+      "sources": [
+        "Daily Mail",
+        "Mirror Weird News",
+        "Vanity Fair"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "",
+      "thread_id": "1585690161730297857",
+      "score": 17.5,
+      "summary": "Princess Kate and her children attended the annual Christmas Day church service at Sandringham, which was broadcast on television. The family was shown greeting each other and participating in holiday activities. The event highlights the royal family's public role during the holiday season. Media coverage focuses on the visual moments and the message of caring for one another."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}

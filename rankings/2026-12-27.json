@@ -1,0 +1,757 @@
+{
+  "day": "2026-12-27",
+  "generated": "2026-12-27T19:06:14.986510-06:00",
+  "news": [
+    {
+      "id": 65082,
+      "pool": "news",
+      "score": 76.0,
+      "outlets": 17,
+      "left": 3,
+      "center": 3,
+      "right": 11,
+      "both": true,
+      "articles": 18,
+      "recent_outlets": 10,
+      "headline": "Trump announces plan to ban U.S. money transfers to Somalia",
+      "topic": "Immigration",
+      "summary": "President Donald Trump said he will issue an executive order to block remittances from the United States to Somalia. He claims the transfers fund fraud and terrorism, citing alleged welfare fraud by Somali immigrants. The proposal would affect families who send money to relatives abroad and raises concerns about humanitarian impact. The move is part of the administration's broader focus on immigration\u2011related policy.",
+      "thread_id": "1586807349929320499",
+      "url": "https://www.rawstory.com/trump-somalia-2678862704/",
+      "sources": [
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "Breitbart",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "OAN",
+        "PJ Media",
+        "Raw Story",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Post Millennial",
+        "Townhall",
+        "Washington Examiner",
+        "Washington Times"
+      ]
+    },
+    {
+      "id": 61528,
+      "pool": "news",
+      "score": 68.5,
+      "outlets": 13,
+      "left": 3,
+      "center": 3,
+      "right": 7,
+      "both": true,
+      "articles": 13,
+      "recent_outlets": 13,
+      "headline": "Trump reverses stance, declines to sign bipartisan AI chip export bill",
+      "topic": "Politics",
+      "summary": "President Donald Trump announced he will not sign the bipartisan bill that would tighten U.S. AI chip export controls to China. The decision follows a trade truce extension between the United States and China and concerns about potential retaliation from Beijing. Lawmakers had passed the measure unanimously, and its fate now rests on a possible veto. The outcome could affect U.S.-China technology tensions and related trade policies.",
+      "thread_id": "1585660088042000445",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "sources": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "Daily Caller",
+        "Fox Business",
+        "Mediaite",
+        "NewsNation",
+        "OAN",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "Townhall",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 65002,
+      "pool": "news",
+      "score": 27.5,
+      "outlets": 7,
+      "left": 6,
+      "center": 1,
+      "right": 0,
+      "both": false,
+      "articles": 7,
+      "recent_outlets": 2,
+      "headline": "Secret Air Force Study Finds Unpreparedness in Early Iran Conflict",
+      "topic": "Military",
+      "summary": "A confidential report commissioned by the U.S. Air Force identified significant shortcomings during the initial weeks of the Iran war. The study warns that these failures could leave the United States vulnerable in future conflicts, including potential wars with China. The Pentagon has not confirmed the report, though it highlighted recent successes in meeting presidential objectives. The findings raise concerns about military readiness and strategic planning.",
+      "thread_id": "1586792360552038504",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "sources": [
+        "AlterNet",
+        "MS NOW",
+        "Mediaite",
+        "The Daily Beast",
+        "The Hill",
+        "The Independent",
+        "The New York Times"
+      ]
+    },
+    {
+      "id": 64555,
+      "pool": "news",
+      "score": 27.5,
+      "outlets": 6,
+      "left": 1,
+      "center": 1,
+      "right": 4,
+      "both": true,
+      "articles": 6,
+      "recent_outlets": 1,
+      "headline": "Dominican Republic Seizes Diesel Shipment Intended for Cuba",
+      "topic": "Politics",
+      "summary": "The Dominican Republic intercepted a shipment of diesel fuel bound for Cuba on Saturday. The seizure was carried out with assistance from U.S. authorities. Officials said the fuel was being smuggled to Cuba, a move that aligns with increased U.S. pressure on the island. The incident highlights ongoing tensions between the United States, Cuba, and regional partners over sanctions enforcement.",
+      "thread_id": "1586747468677386242",
+      "url": "https://www.huffpost.com/entry/dominican-republican-seizes-diesel-cuba-ship-trump-administration_n_6b30e502e4b03813b7a72855",
+      "sources": [
+        "Daily Caller",
+        "HuffPost",
+        "NY Post",
+        "NewsNation",
+        "RedState",
+        "The Gateway Pundit"
+      ]
+    },
+    {
+      "id": 64300,
+      "pool": "news",
+      "score": 26.0,
+      "outlets": 6,
+      "left": 4,
+      "center": 2,
+      "right": 0,
+      "both": false,
+      "articles": 7,
+      "recent_outlets": 3,
+      "headline": "Bipartisan Lawmakers Oppose Trump Administration's Possible Military Action Against Cuba",
+      "topic": "Politics",
+      "summary": "Lawmakers from both parties have publicly warned President Donald Trump against launching a military operation targeting Cuba. They argue that such action would lack congressional approval and could be unconstitutional. The debate comes as the administration intensifies rhetoric and conducts military exercises near the island. The opposition highlights concerns over escalation and the justification for U.S. force.",
+      "thread_id": "1586520581854073025",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+      "sources": [
+        "CBS News",
+        "NBC News",
+        "NPR",
+        "NewsNation",
+        "The Hill",
+        "The New York Times"
+      ]
+    },
+    {
+      "id": 64544,
+      "pool": "news",
+      "score": 25.0,
+      "outlets": 7,
+      "left": 0,
+      "center": 0,
+      "right": 7,
+      "both": false,
+      "articles": 8,
+      "recent_outlets": 0,
+      "headline": "Federal prosecutors issue at least 80 subpoenas in investigation of Rep. Ilhan Omar",
+      "topic": "Politics",
+      "summary": "The Department of Justice and Homeland Security have issued at least 80 grand jury subpoenas as part of a criminal probe into Rep. Ilhan Omar's immigration history. The subpoenas target individuals connected to Omar, including a woman identified as Ilhan Nur Said Elmi. The investigation focuses on possible immigration fraud allegations. The case has drawn significant media attention across the political spectrum.",
+      "thread_id": "1586747144659013764",
+      "url": "https://thenationalpulse.com/2026/12/27/feds-reportedly-issue-at-least-80-subpoenas-in-ilhan-omar-probe/",
+      "sources": [
+        "RedState",
+        "The Daily Wire",
+        "The Gateway Pundit",
+        "The National Pulse",
+        "The Western Journal",
+        "Townhall",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 65143,
+      "pool": "news",
+      "score": 22.5,
+      "outlets": 4,
+      "left": 1,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 4,
+      "recent_outlets": 3,
+      "headline": "\u2018Making the Band\u2019 alum Denosh Bennett dies at 50 after cancer battle",
+      "topic": "Culture",
+      "summary": "Singer and dancer Denosh Bennett, a former contestant on MTV's \"Making the Band,\" died on Christmas Eve at age 50 following a battle with cancer. Her husband, Greg Sieradzan, announced her death on Instagram. The news was reported by multiple outlets across the political spectrum. The story highlights the personal impact of cancer on public figures.",
+      "thread_id": "1586852729672966217",
+      "url": "https://pagesix.com/2026/12/27/celebrity-news/making-the-band-star-denosh-bennett-dead-at-50/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post",
+        "The Daily Beast"
+      ]
+    },
+    {
+      "id": 64483,
+      "pool": "news",
+      "score": 21.5,
+      "outlets": 5,
+      "left": 1,
+      "center": 0,
+      "right": 4,
+      "both": true,
+      "articles": 5,
+      "recent_outlets": 0,
+      "headline": "Israel airstrike targets Hezbollah chief of staff Bilal Abu Issa near Beirut",
+      "topic": "Military",
+      "summary": "The Israeli Defense Forces carried out an airstrike south of Beirut, aiming at Bilal Abu Issa, Hezbollah's chief of staff. Israeli officials said the operation was intended to neutralize an immediate threat. The strike is the first against a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office. The incident raises concerns about further escalation in the region.",
+      "thread_id": "1586505458154471435",
+      "url": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/",
+      "sources": [
+        "Breitbart",
+        "Fox News",
+        "NBC News",
+        "NY Post",
+        "Washington Examiner"
+      ]
+    },
+    {
+      "id": 64635,
+      "pool": "news",
+      "score": 19.5,
+      "outlets": 4,
+      "left": 1,
+      "center": 0,
+      "right": 3,
+      "both": true,
+      "articles": 4,
+      "recent_outlets": 1,
+      "headline": "MS NOW hosts Kwanzaa founder Maulana Karenga without mentioning his criminal conviction",
+      "topic": "Culture",
+      "summary": "MS NOW aired an interview with Maulana Karenga, the creator of the Kwanzaa holiday. Host Jacob Soboroff did not reference Karenga's past violent felony conviction during the segment. The omission has drawn criticism from both left- and right-leaning commentators. The discussion raises questions about media responsibility when covering public figures with controversial histories.",
+      "thread_id": "1586747497311903856",
+      "url": "https://www.mediaite.com/opinion/ms-now-celebrates-kwanzaa-creator-fails-to-mention-his-violent-criminal-past/",
+      "sources": [
+        "Mediaite",
+        "The Daily Wire",
+        "Townhall",
+        "Twitchy"
+      ]
+    },
+    {
+      "id": 63808,
+      "pool": "news",
+      "score": 19.0,
+      "outlets": 5,
+      "left": 0,
+      "center": 0,
+      "right": 5,
+      "both": false,
+      "articles": 5,
+      "recent_outlets": 1,
+      "headline": "Sen. Mitch McConnell's wife shares solo Christmas photo as his health draws attention",
+      "topic": "Politics",
+      "summary": "Elaine Chao posted a Christmas Eve picture showing herself beside a decorated tree, with Senator Mitch McConnell absent from the frame. The photo has sparked online discussion about the 84-year-old senator's health as he approaches retirement from the Senate. The post also led to the removal of comment options on the social media platform. The story highlights public interest in the personal lives of senior political figures during a pivotal moment in their careers.",
+      "thread_id": "1586445063012225209",
+      "url": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "National Review",
+        "OAN",
+        "The Daily Wire"
+      ]
+    }
+  ],
+  "satire": [
+    {
+      "id": 65356,
+      "pool": "satire",
+      "score": 5.0,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 1,
+      "headline": "BREAKING: Cuba Identifies as Epstein Island So Trump Administration Will Completely Ignore It",
+      "topic": "Politics",
+      "summary": "The post BREAKING: Cuba Identifies as Epstein Island So Trump Administration Will Completely Ignore It appeared first on Genesius Times . HAVANA / WASHINGTON \u2014 The government of Cuba announced Sunday that the island nation now...",
+      "thread_id": "1586898055033126926",
+      "url": "https://genesiustimes.com/breaking-cuba-identifies-as-epstein-island-so-trump-administration-completely-ignores-it/",
+      "sources": [
+        "Genesius Times"
+      ]
+    },
+    {
+      "id": 64696,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Little Marco Doesn\u2019t Want You to Read This",
+      "topic": "Politics",
+      "summary": "",
+      "thread_id": "1586747539078647953",
+      "url": "https://www.borowitzreport.com/p/little-marco-doesnt-want-you-to-read",
+      "sources": [
+        "The Borowitz Report"
+      ]
+    },
+    {
+      "id": 64731,
+      "pool": "satire",
+      "score": 3.5,
+      "outlets": 1,
+      "left": 0,
+      "center": 0,
+      "right": 0,
+      "both": false,
+      "articles": 1,
+      "recent_outlets": 0,
+      "headline": "Study Concludes Porn Fosters Dangerously Unrealistic Expectations of How Quickly a Hired Laborer Will Arrive at Your House",
+      "topic": "Politics",
+      "summary": "Read the full masterpiece The post Study Concludes Porn Fosters Dangerously Unrealistic Expectations of How Quickly a Hired Laborer Will Arrive at Your House appeared first on HARDTIMES . WASHINGTON \u2014 Researchers at the Brookings Institute discovered a conclusive link between the amount of porn one watches and the impracticality of...",
+      "thread_id": "1586747544480915689",
+      "url": "https://thehardtimes.net/culture/study-concludes-porn-fosters-dangerously-unrealistic-expectations-of-how-quickly-a-hired-laborer-will-arrive-at-your-house/",
+      "sources": [
+        "The Hard Times"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": 65082,
+      "headline": "Trump announces plan to ban U.S. money transfers to Somalia",
+      "url": "https://www.rawstory.com/trump-somalia-2678862704/",
+      "sources": [
+        "Axios",
+        "BBC News",
+        "Bloomberg",
+        "Breitbart",
+        "Fox News",
+        "Mediaite",
+        "NY Post",
+        "OAN",
+        "PJ Media",
+        "Raw Story",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "The Post Millennial",
+        "Townhall",
+        "Washington Examiner",
+        "Washington Times"
+      ],
+      "outlets": 17,
+      "topic": "Immigration",
+      "category": null,
+      "hook": "Trump Bans Money Transfers to Somalia",
+      "thread_id": "1586807349929320499",
+      "score": 76.0,
+      "summary": "President Donald Trump said he will issue an executive order to block remittances from the United States to Somalia. He claims the transfers fund fraud and terrorism, citing alleged welfare fraud by Somali immigrants. The proposal would affect families who send money to relatives abroad and raises concerns about humanitarian impact. The move is part of the administration's broader focus on immigration\u2011related policy."
+    },
+    {
+      "id": 61528,
+      "headline": "Trump reverses stance, declines to sign bipartisan AI chip export bill",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "sources": [
+        "Axios",
+        "BBC News",
+        "CBS News",
+        "Daily Caller",
+        "Fox Business",
+        "Mediaite",
+        "NewsNation",
+        "OAN",
+        "RedState",
+        "The Gateway Pundit",
+        "The Hill",
+        "Townhall",
+        "Washington Examiner"
+      ],
+      "outlets": 13,
+      "topic": "Politics",
+      "category": null,
+      "hook": "Trump Snubs Bipartisan AI Chip Bill",
+      "thread_id": "1585660088042000445",
+      "score": 68.5,
+      "summary": "President Donald Trump announced he will not sign the bipartisan bill that would tighten U.S. AI chip export controls to China. The decision follows a trade truce extension between the United States and China and concerns about potential retaliation from Beijing. Lawmakers had passed the measure unanimously, and its fate now rests on a possible veto. The outcome could affect U.S.-China technology tensions and related trade policies."
+    },
+    {
+      "id": 65002,
+      "headline": "Secret Air Force Study Finds Unpreparedness in Early Iran Conflict",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "sources": [
+        "AlterNet",
+        "MS NOW",
+        "Mediaite",
+        "The Daily Beast",
+        "The Hill",
+        "The Independent",
+        "The New York Times"
+      ],
+      "outlets": 7,
+      "topic": "Military",
+      "category": null,
+      "hook": "Air Force Warns: Iran War Unprepared",
+      "thread_id": "1586792360552038504",
+      "score": 27.5,
+      "summary": "A confidential report commissioned by the U.S. Air Force identified significant shortcomings during the initial weeks of the Iran war. The study warns that these failures could leave the United States vulnerable in future conflicts, including potential wars with China. The Pentagon has not confirmed the report, though it highlighted recent successes in meeting presidential objectives. The findings raise concerns about military readiness and strategic planning."
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": 65097,
+      "headline": "College gymnast Livvy Dunne and MLB pitcher Paul Skenes announce engagement",
+      "url": "https://www.dailymail.com/sport/mlb/article-16396341/Livvy-Dunne-Paul-Skenes-ENGAGED-LSU.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Breitbart",
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Dominican Republic seizes diesel meant for Cuba \u2013 sanctions on steroids",
+      "thread_id": "1586807455784894537",
+      "score": 16.0,
+      "summary": "Livvy Dunne and Paul Skenes confirmed they are engaged after three years of dating. The proposal took place on a rooftop in New York City on Dec. 21. Both are former LSU athletes, with Dunne known for gymnastics and Skenes for baseball. Their engagement draws public interest as they become a high\u2011profile sports couple."
+    },
+    {
+      "id": 65151,
+      "headline": "Jets quarterback Geno Smith leaves game after low hit by Patriots defender",
+      "url": "https://nypost.com/2026/12/27/sports/jets-geno-smith-exits-with-injury-after-low-hit-by-patriots-milton-williams/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Sports meets politics",
+      "hook": "Geno Smith exits after Patriots hit \u2013 quarterback drama meets NFL drama",
+      "thread_id": "1586837762836013184",
+      "score": 16.0,
+      "summary": "Jets QB Geno Smith exited early in the first quarter after a low hit by New England Patriots defensive end Milton Williams. The injury forced the Jets to rely on rookie backup Cade Klubnik for the remainder of the game. The incident sparked on\u2011field tension and could affect the Jets' season outlook. Both teams are dealing with the fallout as the game continued."
+    },
+    {
+      "id": 64635,
+      "headline": "MS NOW hosts Kwanzaa founder Maulana Karenga without mentioning his criminal conviction",
+      "url": "https://www.mediaite.com/opinion/ms-now-celebrates-kwanzaa-creator-fails-to-mention-his-violent-criminal-past/",
+      "sources": [
+        "Mediaite",
+        "The Daily Wire",
+        "Townhall",
+        "Twitchy"
+      ],
+      "outlets": 4,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "Kwanzaa founder on MS NOW, no mention of his conviction",
+      "thread_id": "1586747497311903856",
+      "score": 19.5,
+      "summary": "MS NOW aired an interview with Maulana Karenga, the creator of the Kwanzaa holiday. Host Jacob Soboroff did not reference Karenga's past violent felony conviction during the segment. The omission has drawn criticism from both left- and right-leaning commentators. The discussion raises questions about media responsibility when covering public figures with controversial histories."
+    },
+    {
+      "id": 64564,
+      "headline": "Chiefs defeat 49ers in Sunday game as Taylor Swift absent from stadium",
+      "url": "https://pagesix.com/2026/12/27/entertainment/how-to-watch-49ers-vs-chiefs-for-free-time-taylor-swift-intel/",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Chiefs win, Swift missing \u2013 NFL drama without the pop star",
+      "thread_id": "1586822531145539799",
+      "score": 15.5,
+      "summary": "The Kansas City Chiefs beat the San Francisco 49ers in a Sunday afternoon matchup. The game featured star tight end Travis Kelce, whose wife Taylor Swift was not seen at Arrowhead Stadium. The victory improves the Chiefs' playoff positioning. Media coverage highlighted the on-field result and Swift's absence."
+    },
+    {
+      "id": 63808,
+      "headline": "Sen. Mitch McConnell's wife shares solo Christmas photo as his health draws attention",
+      "url": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
+      "sources": [
+        "Daily Mail",
+        "NY Post",
+        "National Review",
+        "OAN",
+        "The Daily Wire"
+      ],
+      "outlets": 5,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "McConnell\u2019s wife posts solo Christmas pic as his health flops",
+      "thread_id": "1586445063012225209",
+      "score": 19.0,
+      "summary": "Elaine Chao posted a Christmas Eve picture showing herself beside a decorated tree, with Senator Mitch McConnell absent from the frame. The photo has sparked online discussion about the 84-year-old senator's health as he approaches retirement from the Senate. The post also led to the removal of comment options on the social media platform. The story highlights public interest in the personal lives of senior political figures during a pivotal moment in their careers."
+    },
+    {
+      "id": 65168,
+      "headline": "Former Rep. Lauren Boebert says she served as doula for Matt Gaetz's newborn",
+      "url": "https://www.thedailybeast.com/boebert-reveals-unlikely-role-in-birth-of-matt-gaetzs-baby",
+      "sources": [
+        "Mediaite",
+        "NY Post",
+        "The Daily Beast"
+      ],
+      "outlets": 3,
+      "topic": "Politics",
+      "category": "Politics fails & gaffes",
+      "hook": "Boebert claims doula duties for Gaetz\u2019s newborn \u2013 absurdity overload",
+      "thread_id": "1586852841006436483",
+      "score": 19.0,
+      "summary": "Lauren Boebert, who lost her congressional seat in the recent midterms, told Fox News she acted as a doula during the birth of former Rep. Matt Gaetz's son. Boebert said she plans to continue offering pro bono doula services. The revelation links two Republican lawmakers who have faced separate controversies. The story highlights Boebert's post\u2011Congressional activities and the personal connections among GOP figures."
+    },
+    {
+      "id": 64556,
+      "headline": "Statue of Baby Jesus stolen and smashed from NYC church nativity on Christmas Day",
+      "url": "https://nypost.com/2026/12/27/us-news/grinch-smashes-baby-jesus-from-nyc-church-nativity-scene-in-christmas-day-vandalism/",
+      "sources": [
+        "Breitbart",
+        "NY Post",
+        "The Post Millennial"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Weird crime",
+      "hook": "Baby Jesus statue stolen, smashed on Christmas \u2013 holy vandalism",
+      "thread_id": "1586852776921534495",
+      "score": 13.5,
+      "summary": "A person stole a baby Jesus statue from a nativity display outside a historic New York City church early on Christmas Day and later smashed it on the street, according to police and surveillance video. The incident was captured on security footage and is being investigated as a vandalism case. Authorities are reviewing the video to identify the suspect. The event has drawn attention due to the religious symbolism and timing."
+    },
+    {
+      "id": 64823,
+      "headline": "Quest Diagnostics data breach exposes personal data of 2.45 million patients",
+      "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients",
+      "sources": [
+        "Breitbart",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Health",
+      "category": "Tech & AI",
+      "hook": "Quest Diagnostics breach leaks 2.45\u202fmillion patients\u2019 data",
+      "thread_id": "1586882971686670377",
+      "score": 13.5,
+      "summary": "Quest Diagnostics reported that a hacker accessed its Quanum system for nine days, compromising Social Security numbers and lab results of 2.45 million individuals. The breach highlights vulnerabilities in health data security and raises concerns about patient privacy. Authorities and the company are investigating the incident and notifying affected patients."
+    },
+    {
+      "id": 51815,
+      "headline": "Sportsbooks Release Promotional Bonuses for Upcoming NBA and NFL Games",
+      "url": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
+      "sources": [
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "Sportsbooks roll out massive bonuses for upcoming games",
+      "thread_id": "1583124035892551722",
+      "score": 12.0,
+      "summary": "Several right\u2011leaning media outlets reported that major online sportsbooks have launched bonus codes offering up to $1,500 in first\u2011bet coverage or $1,000 in match\u2011up credits for upcoming NBA matchups and Thursday Night Football. The promotions are tied to specific games such as the Spurs\u2011Cavaliers, Nuggets\u2011Trail Blazers, Celtics\u2011Wizards, and Chargers\u201149ers contests. These offers aim to attract new users by providing free picks and cash matches. The coverage highlights the growing integration of betting incentives with major sports events."
+    },
+    {
+      "id": 64612,
+      "headline": "Colts quarterback Anthony Richardson struggles with turnovers in loss to Bengals",
+      "url": "https://nypost.com/2026/12/26/sports/bengals-stay-atop-afc-north-and-help-jets-in-process/",
+      "sources": [
+        "ABC News",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Colts QB Richardson\u2019s turnover spree fuels Bengals win",
+      "thread_id": "1586747491825614969",
+      "score": 11.0,
+      "summary": "Anthony Richardson threw multiple interceptions and lost a fumble as the Indianapolis Colts fell 41-23 to the Cincinnati Bengals. He also suffered a left elbow injury during the game. Colts head coach Shane Steichen said he will keep Richardson as the starter for the final two weeks of the season. The performance raises questions about the team's quarterback situation heading into next season."
+    },
+    {
+      "id": 64302,
+      "headline": "US State Department alerts travelers to Maldives Christmas celebration ban",
+      "url": "https://pjmedia.com/catherinesalgado/2026/12/27/maldives-bans-christmas-so-america-should-revoke-money-n4960820",
+      "sources": [
+        "Breitbart",
+        "NY Post",
+        "PJ Media"
+      ],
+      "outlets": 3,
+      "topic": "World",
+      "category": "Politics fails & gaffes",
+      "hook": "State Dept. bans Maldives Christmas celebrations \u2013 travel alert absurdity",
+      "thread_id": "1586490457213378601",
+      "score": 10.5,
+      "summary": "The Maldives government issued a directive that restricts public Christmas celebrations across the island nation. The U.S. State Department, through Under Secretary Sarah B. Rogers, announced it will provide consular assistance to American tourists affected by the directive. The warning highlights concerns for travelers' safety and the impact on tourism. The situation underscores tensions between local religious regulations and international visitor expectations."
+    },
+    {
+      "id": 64860,
+      "headline": "NFL star Bucky Irving says he will not play for the Buccaneers again",
+      "url": "https://www.dailymail.com/sport/nfl/article-16396035/Buccaneers-star-Bucky-Irving-announces-Tampa-Bay-latest-Instagram.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "Fox News",
+        "NY Post"
+      ],
+      "outlets": 3,
+      "topic": "Culture",
+      "category": "Sports meets politics",
+      "hook": "Bucky Irving quits Buccaneers \u2013 NFL drama meets ego clash",
+      "thread_id": "1586762227489447989",
+      "score": 10.5,
+      "summary": "Bucky Irving posted on Instagram that he will not return to the Tampa Bay Buccaneers. The post was later deleted after weeks of speculation about his retirement. Irving's decision ends his 2026 season with the team and raises questions about his future in the NFL. The announcement has drawn attention from fans and media across the league."
+    },
+    {
+      "id": 65293,
+      "headline": "Trump says he will let China AI chip restriction bill become law without signing it",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
+      "sources": [
+        "Bloomberg",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Tech & AI",
+      "hook": "Trump lets China AI chip restriction bill become law without signing",
+      "thread_id": "1586867968057544806",
+      "score": 10.0,
+      "summary": "President Donald Trump announced he will allow a bill that restricts China's access to artificial intelligence chips to proceed and become law, but he will not sign it himself. He described the legislation as hostile and insulting to China. The move signals continued U.S. pressure on Chinese technology firms and has implications for U.S.-China trade relations."
+    },
+    {
+      "id": 65328,
+      "headline": "Chiefs' Travis Kelce makes obscene gesture toward 49ers' Nick Bosa during game",
+      "url": "https://www.dailymail.com/sport/nfl/article-16396597/travis-kelce-nick-bosa-gesture.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "sources": [
+        "Daily Mail",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Weird crime",
+      "hook": "Travis Kelce flashes obscene gesture at Nick Bosa \u2013 NFL profanity",
+      "thread_id": "1586883023033335831",
+      "score": 10.0,
+      "summary": "During the first quarter of the Kansas City Chiefs vs. San Francisco 49ers matchup, a scuffle broke out after a failed pass to Kelce. Kelce responded by giving Nick Bosa an obscene hand gesture. The incident was captured on broadcast and sparked discussion about player conduct. It highlights tensions in high\u2011stakes NFL games and the league's disciplinary policies."
+    },
+    {
+      "id": 62131,
+      "headline": "HBO launches new Harry Potter series amid debate over author\u2019s views",
+      "url": "https://pjmedia.com/matt-margolis/2026/12/27/what-the-left-doesnt-get-about-jk-rowling-n4960821",
+      "sources": [
+        "NY Post",
+        "PJ Media"
+      ],
+      "outlets": 2,
+      "topic": "Culture",
+      "category": "Culture war",
+      "hook": "HBO launches Harry Potter series amid author controversy",
+      "thread_id": "1585660604838842430",
+      "score": 8.5,
+      "summary": "HBO premiered the first two episodes of its eight\u2011part adaptation of \"Harry Potter and the Philosopher\u2019s Stone\" on Christmas Day. The series features a new cast and creative direction, with input from J.K. Rowling. Coverage highlights both the show's production details and the controversy surrounding Rowling\u2019s gender\u2011identity statements. The launch is notable for its cultural impact and the media attention it has drawn."
+    },
+    {
+      "id": 64686,
+      "headline": "Hackers exploit Coinbase deposit bug to steal corporate cash on Christmas Day",
+      "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says",
+      "sources": [
+        "Fark",
+        "Fox Business"
+      ],
+      "outlets": 2,
+      "topic": "Economy",
+      "category": "Tech & AI",
+      "hook": "Hackers exploit Coinbase bug, steal corporate cash on Christmas",
+      "thread_id": "1586852797855301668",
+      "score": 8.5,
+      "summary": "Coinbase reported that a software bug in its deposit processing system was used by hackers to take a small amount of corporate cash on December 25. The exchange said customer funds remained unaffected. The incident highlights security risks for cryptocurrency platforms. Coinbase is investigating the breach and working with authorities."
+    },
+    {
+      "id": 64555,
+      "headline": "Dominican Republic Seizes Diesel Shipment Intended for Cuba",
+      "url": "https://www.huffpost.com/entry/dominican-republican-seizes-diesel-cuba-ship-trump-administration_n_6b30e502e4b03813b7a72855",
+      "sources": [
+        "Daily Caller",
+        "HuffPost",
+        "NY Post",
+        "NewsNation",
+        "RedState",
+        "The Gateway Pundit"
+      ],
+      "outlets": 6,
+      "topic": "Politics",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1586747468677386242",
+      "score": 27.5,
+      "summary": "The Dominican Republic intercepted a shipment of diesel fuel bound for Cuba on Saturday. The seizure was carried out with assistance from U.S. authorities. Officials said the fuel was being smuggled to Cuba, a move that aligns with increased U.S. pressure on the island. The incident highlights ongoing tensions between the United States, Cuba, and regional partners over sanctions enforcement."
+    },
+    {
+      "id": 64679,
+      "headline": "President Trump says decision on possible Cuba strike will come within weeks",
+      "url": "https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/",
+      "sources": [
+        "Breitbart",
+        "NY Post"
+      ],
+      "outlets": 2,
+      "topic": "Politics",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1586867903653871740",
+      "score": 8.5,
+      "summary": "President Donald Trump told NBC News that the United States will decide within the next couple of weeks whether military action against Cuba is needed. He cited concerns that the communist-run island could possess weapons threatening the U.S. The comment has sparked debate among Republican lawmakers about the merits of a strike. The issue highlights tensions over U.S. policy toward Cuba and potential military escalation."
+    },
+    {
+      "id": 64300,
+      "headline": "Bipartisan Lawmakers Oppose Trump Administration's Possible Military Action Against Cuba",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+      "sources": [
+        "CBS News",
+        "NBC News",
+        "NPR",
+        "NewsNation",
+        "The Hill",
+        "The New York Times"
+      ],
+      "outlets": 6,
+      "topic": "Politics",
+      "category": "Nebraska & local",
+      "hook": "",
+      "thread_id": "1586520581854073025",
+      "score": 26.0,
+      "summary": "Lawmakers from both parties have publicly warned President Donald Trump against launching a military operation targeting Cuba. They argue that such action would lack congressional approval and could be unconstitutional. The debate comes as the administration intensifies rhetoric and conducts military exercises near the island. The opposition highlights concerns over escalation and the justification for U.S. force."
+    },
+    {
+      "id": 64018,
+      "headline": "Corporate CFOs Forecast Higher Price Increases for 2026",
+      "url": "https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/",
+      "sources": [
+        "NY Post"
+      ],
+      "outlets": 1,
+      "topic": "Economy",
+      "category": "Money & economy",
+      "hook": "",
+      "thread_id": "1586852754326814721",
+      "score": 5.0,
+      "summary": "Chief financial officers say they expect to raise prices by about 6% on average in 2026, up from earlier forecasts of 3.6%. The outlook reflects companies' anticipation of higher costs and a belief that consumers will continue to spend despite higher prices. The forecast marks the steepest projected price hike since 2022. This trend could affect household budgets and inflation expectations."
+    }
+  ],
+  "prep_engine": "openai/gpt-oss-120b"
+}
